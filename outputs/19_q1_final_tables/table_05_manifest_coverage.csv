@@ -1,0 +1,5 @@
+manifest_path,exists,rows,columns
+outputs/12_swebench_expanded/e3_50_plan/e3_target50_manifest_balanced.csv,True,50,instance_id | repo | already_completed | problem_statement | e3_status | target_phase
+outputs/12_swebench_expanded/e3_50_plan/e3_target50_manifest.csv,True,50,instance_id | repo | already_completed | problem_statement | e3_status | target_phase
+outputs/12_swebench_expanded/e3_50_plan/e3_next30_selected_instances_balanced.csv,True,30,instance_id | repo | already_completed | problem_statement | e3_status | target_phase
+outputs/12_swebench_expanded/e3_50_plan/e3_next30_selected_instances.csv,True,30,instance_id | repo | already_completed | problem_statement | e3_status | target_phase

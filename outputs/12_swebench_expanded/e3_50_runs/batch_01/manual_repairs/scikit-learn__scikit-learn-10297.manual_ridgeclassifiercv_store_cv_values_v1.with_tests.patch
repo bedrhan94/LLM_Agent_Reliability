@@ -1,0 +1,41 @@
+diff --git a/sklearn/linear_model/ridge.py b/sklearn/linear_model/ridge.py
+index 911c74ae3..b1fccc2e9 100644
+--- a/sklearn/linear_model/ridge.py
++++ b/sklearn/linear_model/ridge.py
+@@ -1333,10 +1333,11 @@ class RidgeClassifierCV(LinearClassifierMixin, _BaseRidgeCV):
+     advantage of the multi-variate response support in Ridge.
+     """
+     def __init__(self, alphas=(0.1, 1.0, 10.0), fit_intercept=True,
+-                 normalize=False, scoring=None, cv=None, class_weight=None):
++                 normalize=False, scoring=None, cv=None, class_weight=None,
++                 store_cv_values=False):
+         super(RidgeClassifierCV, self).__init__(
+             alphas=alphas, fit_intercept=fit_intercept, normalize=normalize,
+-            scoring=scoring, cv=cv)
++            scoring=scoring, cv=cv, store_cv_values=store_cv_values)
+         self.class_weight = class_weight
+ 
+     def fit(self, X, y, sample_weight=None):
+diff --git a/sklearn/linear_model/tests/test_ridge.py b/sklearn/linear_model/tests/test_ridge.py
+index ee44da5d5..136cc38be 100644
+--- a/sklearn/linear_model/tests/test_ridge.py
++++ b/sklearn/linear_model/tests/test_ridge.py
+@@ -574,6 +574,18 @@ def test_class_weights_cv():
+     assert_array_equal(reg.predict([[-.2, 2]]), np.array([-1]))
+ 
+ 
++
++def test_ridge_classifier_cv_store_cv_values():
++    n_samples = 8
++    alphas = [1e-1, 1e0, 1e1]
++    X = np.arange(n_samples * 5).reshape(n_samples, 5)
++    y = np.array([0, 1] * (n_samples // 2))
++
++    clf = RidgeClassifierCV(alphas=alphas, store_cv_values=True)
++    clf.fit(X, y)
++
++    assert_equal(clf.cv_values_.shape, (n_samples, 1, len(alphas)))
++
+ def test_ridgecv_store_cv_values():
+     # Test _RidgeCV's store_cv_values attribute.
+     rng = rng = np.random.RandomState(42)

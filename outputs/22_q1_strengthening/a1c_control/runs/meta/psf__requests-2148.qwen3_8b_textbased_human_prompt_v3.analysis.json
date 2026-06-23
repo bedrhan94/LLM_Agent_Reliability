@@ -1,0 +1,9 @@
+{
+  "instance_id": "psf__requests-2148",
+  "condition": "a1c_control",
+  "model_tag": "qwen3_8b_textbased_human_prompt_v3",
+  "has_patch": false,
+  "has_complete_marker": true,
+  "interrupted": true,
+  "patch_lines": 0
+}

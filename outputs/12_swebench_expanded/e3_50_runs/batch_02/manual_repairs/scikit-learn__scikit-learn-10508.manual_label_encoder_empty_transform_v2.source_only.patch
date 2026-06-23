@@ -1,0 +1,13 @@
+diff --git a/sklearn/preprocessing/label.py b/sklearn/preprocessing/label.py
+index 61b8d4a21..8cd31ea7a 100644
+--- a/sklearn/preprocessing/label.py
++++ b/sklearn/preprocessing/label.py
+@@ -132,6 +132,8 @@ class LabelEncoder(BaseEstimator, TransformerMixin):
+             diff = np.setdiff1d(classes, self.classes_)
+             raise ValueError(
+                     "y contains previously unseen labels: %s" % str(diff))
++        if y.size == 0:
++            return np.array([], dtype=np.int64)
+         return np.searchsorted(self.classes_, y)
+ 
+     def inverse_transform(self, y):

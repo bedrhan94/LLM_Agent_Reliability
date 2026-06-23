@@ -1,0 +1,5 @@
+benchmark,task_count,model,run_label,adapter,passed_count,failed_count,pass_at_1,avg_elapsed_sec,notes
+HumanEval-20,20,qwen3:8b,v1_simple_adapter,initial body-cleaning,17,3,0.85,,best observed qwen3 run; retained as adapter sensitivity evidence
+HumanEval-20,20,qwen3:8b,v3_compile_checked,compile-checked postprocess,14,6,0.70,,intermediate adapter result
+HumanEval-20,20,qwen3:8b,v4_normalized,aggressive normalization,7,13,0.35,0.64205,adapter over-normalization / prompt sensitivity
+HumanEval-20,20,qwen2.5-coder:7b,v1_chat_adapter,same generation/eval workflow,18,2,0.90,1.21405,best HumanEval-20 result in current mini baseline

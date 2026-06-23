@@ -1,0 +1,13 @@
+diff --git a/xarray/core/concat.py b/xarray/core/concat.py
+index ecae2566..791ac7cd 100644
+--- a/xarray/core/concat.py
++++ b/xarray/core/concat.py
+@@ -12,7 +12,7 @@ def concat(
+     dim,
+     data_vars="all",
+     coords="different",
+-    compat="equals",
++    compat="outer",
+     positions=None,
+     fill_value=dtypes.NA,
+     join="outer",

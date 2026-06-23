@@ -1,0 +1,13 @@
+diff --git a/lib/matplotlib/widgets.py b/lib/matplotlib/widgets.py
+index da5b40a5ef..c492f2d2b2 100644
+--- a/lib/matplotlib/widgets.py
++++ b/lib/matplotlib/widgets.py
+@@ -912,7 +912,7 @@ class RangeSlider(SliderBase):
+             xy[4] = val[0], .25
+         self.poly.xy = xy
+         self.valtext.set_text(self._format(val))
+-        if self.drawon:
++##        if self.drawon:
+             self.ax.figure.canvas.draw_idle()
+         self.val = val
+         if self.eventson:</output>

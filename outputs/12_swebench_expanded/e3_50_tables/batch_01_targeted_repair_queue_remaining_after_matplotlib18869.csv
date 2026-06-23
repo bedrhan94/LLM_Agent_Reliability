@@ -1,0 +1,5 @@
+repair_priority,instance_id,repo,general_outcome,primary_failure_type,traj_path,notes
+1,pytest-dev__pytest-11143,pytest-dev,empty_diff_loop,empty_diff_loop,outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/pytest-dev__pytest-11143.qwen3_8b_general.traj.json,git_diff_count=3; no_tool_warning_count=6; no patch produced
+2,sphinx-doc__sphinx-10325,sphinx-doc,wrong_file_irrelevant_patch,wrong_file_focus,outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/sphinx-doc__sphinx-10325.qwen3_8b_general.traj.json,searched inherited-members/autodoc files but produced irrelevant tox.ini/test command patch; not evaluated
+3,pydata__xarray-3364,pydata,empty_diff_loop,empty_diff_loop,outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/pydata__xarray-3364.qwen3_8b_general.traj.json,git_diff_count=36; no_tool_warning_count=17; no patch produced
+4,psf__requests-2674,psf,empty_diff_loop,empty_diff_loop,outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/psf__requests-2674.qwen3_8b_general.traj.json,git_diff_count=3; no_tool_warning_count=4; no patch produced

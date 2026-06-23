@@ -1,0 +1,4 @@
+instance_id,repo,resolved,repair_needed,repair_attempts,notes
+sympy__sympy-11870,sympy,false,targeted_repair_required,,batch_02_general_audit: patch_lines=0; flags=empty_patch; targeted manual repair required
+django__django-11001,django,false,targeted_repair_required,,batch_02_general_audit: patch_lines=0; flags=empty_patch; targeted manual repair required
+matplotlib__matplotlib-22835,matplotlib,false,targeted_repair_required,,batch_02_general_audit: patch_lines=0; flags=empty_patch; targeted manual repair required

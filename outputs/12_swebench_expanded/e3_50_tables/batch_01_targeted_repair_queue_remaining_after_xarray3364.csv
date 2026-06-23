@@ -1,0 +1,2 @@
+instance_id,repo,general_outcome,primary_failure_type,traj_path,notes
+psf__requests-2674,psf,empty_diff_loop,empty_diff_loop,outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/psf__requests-2674.qwen3_8b_general.traj.json,git_diff_count=3; no_tool_warning_count=4; no patch produced

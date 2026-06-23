@@ -1,0 +1,4 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,error,interpretation
+matplotlib__matplotlib-25498,ollama_chat/qwen3:8b,general_prompt,0,0,0,1,"General prompt run identified likely files but entered an empty git diff loop without editing."
+matplotlib__matplotlib-25498,manual_repaired_mpl25498_autoscale,repair_v1,1,0,1,0,"Unconditional mappable.autoscale_None() fixed the target behavior but caused regressions in existing colorbar tests."
+matplotlib__matplotlib-25498,manual_repaired_mpl25498_autoscale_v2,repair_v2,1,1,0,0,"Conditional autoscale only when mappable.get_array() is not None passed SWE-bench."

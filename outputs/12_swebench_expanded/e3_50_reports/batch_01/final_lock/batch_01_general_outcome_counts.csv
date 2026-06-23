@@ -1,0 +1,4 @@
+general_outcome,count
+empty_diff_loop,8
+patch_produced_interrupted_no_submit,1
+wrong_file_irrelevant_patch,1

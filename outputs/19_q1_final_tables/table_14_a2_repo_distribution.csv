@@ -1,0 +1,13 @@
+repo,instances
+astropy,6
+django,6
+matplotlib,6
+psf,6
+mwaskom,4
+pydata,4
+pallets,3
+pylint-dev,3
+pytest-dev,3
+scikit-learn,3
+sphinx-doc,3
+sympy,3

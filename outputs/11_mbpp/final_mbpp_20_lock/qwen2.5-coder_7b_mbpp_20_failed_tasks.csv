@@ -1,0 +1,62 @@
+task_id,model,elapsed_sec,error,passed,result,prompt,raw_response,code,tests
+20,qwen2.5-coder:7b,0.824,,False,"Traceback (most recent call last):
+  File ""/tmp/tmplglydjpt.py"", line 11, in <module>
+    assert is_woodall(383) == True
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError",Write a function to check if the given number is woodball or not.,"def is_woodall(n):
+    if n <= 1:
+        return False
+    k = 1
+    while (k * (2 ** k - 1)) < n:
+        k += 1
+    return (k * (2 ** k - 1)) == n","def is_woodall(n):
+    if n <= 1:
+        return False
+    k = 1
+    while (k * (2 ** k - 1)) < n:
+        k += 1
+    return (k * (2 ** k - 1)) == n","[""assert is_woodall(383) == True"", ""assert is_woodall(254) == False"", ""assert is_woodall(200) == False""]"
+63,qwen2.5-coder:7b,0.433,,False,"Traceback (most recent call last):
+  File ""/tmp/tmpbs46c6k0.py"", line 7, in <module>
+    assert max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) == 7
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/tmp/tmpbs46c6k0.py"", line 4, in max_difference
+    res = max(abs(sub) for sub in test_list)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/tmp/tmpbs46c6k0.py"", line 4, in <genexpr>
+    res = max(abs(sub) for sub in test_list)
+              ^^^^^^^^
+TypeError: bad operand type for abs(): 'tuple'",Write a function to find the maximum difference between available pairs in the given tuple list.,"```python
+def max_difference(test_list):
+    res = max(abs(sub) for sub in test_list)
+    return res
+```","def max_difference(test_list):
+    res = max(abs(sub) for sub in test_list)
+    return res","[""assert max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) == 7"", ""assert max_difference([(4, 6), (2, 17), (9, 13), (11, 12)]) == 15"", ""assert max_difference([(12, 35), (21, 27), (13, 23), (41, 22)]) == 23""]"
+67,qwen2.5-coder:7b,1.802,,False,timeout,Write a function to find the number of ways to partition a set of Bell numbers.,"```python
+def bell_number(n):
+    B = [0] * (n + 1)
+    B[0] = 1
+    for i in range(1, n + 1):
+        B[i] = sum(B[j] * binomial_coefficient(i - 1, j) for j in range(i))
+    return B[n]
+
+def binomial_coefficient(n, k):
+    if k > n:
+        return 0
+    if k == 0 or k == n:
+        return 1
+    return binomial_coefficient(n - 1, k - 1) + binomial_coefficient(n - 1, k)
+```","def bell_number(n):
+    B = [0] * (n + 1)
+    B[0] = 1
+    for i in range(1, n + 1):
+        B[i] = sum(B[j] * binomial_coefficient(i - 1, j) for j in range(i))
+    return B[n]
+
+def binomial_coefficient(n, k):
+    if k > n:
+        return 0
+    if k == 0 or k == n:
+        return 1
+    return binomial_coefficient(n - 1, k - 1) + binomial_coefficient(n - 1, k)","[""assert bell_number(2)==2"", ""assert bell_number(10)==115975"", ""assert bell_number(56)==6775685320645824322581483068371419745979053216268760300""]"

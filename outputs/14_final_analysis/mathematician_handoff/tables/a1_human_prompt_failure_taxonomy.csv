@@ -1,0 +1,5 @@
+failure_or_outcome_type,count,percentage,description
+no_patch,37,0.74,Agent produced no non-empty patch/prediction; often no-tool-call or empty-diff behavior.
+unresolved,11,0.22,"Agent produced a patch, but SWE-bench evaluation remained unresolved."
+resolved,1,0.02,Patch passed SWE-bench evaluation.
+patch_eval_error,1,0.02,Patch/prediction could not be evaluated successfully due to patch/evaluation error.

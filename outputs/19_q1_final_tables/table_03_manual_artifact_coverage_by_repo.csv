@@ -1,0 +1,10 @@
+repo_prefix,manual_artifacts
+matplotlib,5
+django,4
+pydata,4
+pylint-dev,4
+pytest-dev,4
+scikit-learn,4
+sphinx-doc,4
+sympy,4
+psf,3

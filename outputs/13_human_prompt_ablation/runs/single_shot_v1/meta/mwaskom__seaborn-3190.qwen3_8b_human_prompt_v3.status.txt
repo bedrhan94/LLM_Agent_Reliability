@@ -1,0 +1,10 @@
+INSTANCE_ID=mwaskom__seaborn-3190
+MODEL_TAG=qwen3_8b_human_prompt_v3
+START_TIME=2026-06-07T13:37:48+03:00
+LOG_PATH=outputs/13_human_prompt_ablation/runs/single_shot_v1/raw_logs/mwaskom__seaborn-3190.qwen3_8b_human_prompt_v3.log
+TRAJ_PATH=outputs/13_human_prompt_ablation/runs/single_shot_v1/raw_trajs/mwaskom__seaborn-3190.qwen3_8b_human_prompt_v3.traj.json
+RUN_TIMEOUT_SECONDS=900
+Cleaning old minisweagent containers...
+Running human-prompt mini-extra swebench-single...
+RUN_EXIT=124
+END_TIME=2026-06-07T13:52:48+03:00

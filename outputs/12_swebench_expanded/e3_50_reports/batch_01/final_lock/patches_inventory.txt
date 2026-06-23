@@ -1,0 +1,10 @@
+outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/django__django-10914.qwen3_8b_general.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/django__django-10924.qwen3_8b_general.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/matplotlib__matplotlib-18869.qwen3_8b_general.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/psf__requests-2674.qwen3_8b_general.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/pydata__xarray-3364.qwen3_8b_general.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/pylint-dev__pylint-5859.qwen3_8b_general.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/pytest-dev__pytest-11143.qwen3_8b_general.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/scikit-learn__scikit-learn-10297.qwen3_8b_general.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/sphinx-doc__sphinx-10325.qwen3_8b_general.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/sympy__sympy-11400.qwen3_8b_general.patch

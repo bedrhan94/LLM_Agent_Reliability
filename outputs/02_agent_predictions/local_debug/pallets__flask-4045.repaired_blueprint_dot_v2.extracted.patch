@@ -1,0 +1,23 @@
+diff --git a/src/flask/blueprints.py b/src/flask/blueprints.py
+index 5fb84d86..0f2c2827 100644
+--- a/src/flask/blueprints.py
++++ b/src/flask/blueprints.py
+@@ -181,6 +181,9 @@ class Blueprint(Scaffold):
+         root_path: t.Optional[str] = None,
+         cli_group: t.Optional[str] = _sentinel,  # type: ignore
+     ):
++        if "." in name:
++            raise ValueError("'name' may not contain a dot '.' character.")
++
+         super().__init__(
+             import_name=import_name,
+             static_folder=static_folder,
+@@ -360,8 +363,6 @@ class Blueprint(Scaffold):
+         """Like :meth:`Flask.add_url_rule` but for a blueprint.  The endpoint for
+         the :func:`url_for` function is prefixed with the name of the blueprint.
+         """
+-        if endpoint:
+-            assert "." not in endpoint, "Blueprint endpoints should not contain dots"
+         if view_func and hasattr(view_func, "__name__"):
+             assert (
+                 "." not in view_func.__name__

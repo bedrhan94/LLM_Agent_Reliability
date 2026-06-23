@@ -1,0 +1,54 @@
+task_id,model,elapsed_sec,error,raw_response,completion_gen,completion_eval,result,passed
+HumanEval/6,qwen3:8b,1.413,,"def parse_nested_parens(paren_string: str) -> List[int]:
+    groups = paren_string.split()
+    result = []
+    for group in groups:
+        max_depth = 0
+        current_depth = 0
+        for char in group:
+            if char == '(':
+                current_depth += 1
+                max_depth = max(max_depth, current_depth)
+            elif char == ')':
+                current_depth -= 1
+        result.append(max_depth)
+    return result","
+    str) -> List[int]:
+","
+    str) -> List[int]:
+","failed: unmatched ')' (<string>, line 13)",False
+HumanEval/17,qwen3:8b,1.101,,"def parse_music(music_string: str) -> List[int]:
+    notes = music_string.split()
+    result = []
+    for note in notes:
+        if note == 'o':
+            result.append(4)
+        elif note == 'o|':
+            result.append(2)
+        elif note == '.|':
+            result.append(1)
+    return result","
+    str) -> List[int]:
+","
+    str) -> List[int]:
+","failed: unmatched ')' (<string>, line 18)",False
+HumanEval/18,qwen3:8b,0.546,,"while True:
+    start = string.find(substring)
+    if start == -1:
+        break
+    string = string[start + 1:]
+    yield 1","
+    while True:
+    start = string.find(substring)
+    if start == -1:
+        break
+    string = string[start + 1:]
+    yield 1
+","
+    while True:
+    start = string.find(substring)
+    if start == -1:
+        break
+    string = string[start + 1:]
+    yield 1
+","failed: expected an indented block after 'while' statement on line 13 (<string>, line 14)",False

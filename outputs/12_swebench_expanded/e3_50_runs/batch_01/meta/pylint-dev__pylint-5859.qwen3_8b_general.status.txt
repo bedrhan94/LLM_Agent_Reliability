@@ -1,0 +1,9 @@
+INSTANCE_ID=pylint-dev__pylint-5859
+START_TIME=2026-05-10T17:18:21+03:00
+LOG_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_logs/pylint-dev__pylint-5859.qwen3_8b_general.log
+TRAJ_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/pylint-dev__pylint-5859.qwen3_8b_general.traj.json
+RUN_TIMEOUT_SECONDS=900
+Cleaning old minisweagent containers...
+Running mini-extra swebench-single...
+RUN_EXIT=124
+END_TIME=2026-05-10T17:33:21+03:00

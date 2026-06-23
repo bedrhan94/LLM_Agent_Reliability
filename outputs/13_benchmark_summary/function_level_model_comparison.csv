@@ -1,0 +1,5 @@
+benchmark,model,score
+HumanEval-20,qwen3:8b best observed,0.85
+HumanEval-20,qwen2.5-coder:7b,0.9
+MBPP-20,qwen3:8b,0.8
+MBPP-20,qwen2.5-coder:7b,0.85

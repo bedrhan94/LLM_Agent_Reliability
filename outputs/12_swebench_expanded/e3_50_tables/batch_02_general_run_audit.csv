@@ -1,0 +1,11 @@
+instance_id,log_exists,pred_exists,patch_exists,patch_lines,general_outcome_guess,flags,log_path,patch_path
+matplotlib__matplotlib-22711,True,True,True,0,empty_patch_or_not_finished,"empty_patch,no_tool_call,completed_marker,sed_edit",outputs/12_swebench_expanded/e3_50_runs/batch_02/raw_logs/matplotlib__matplotlib-22711.qwen3_8b_general.log,outputs/12_swebench_expanded/e3_50_runs/batch_02/patches/matplotlib__matplotlib-22711.qwen3_8b_general.patch
+psf__requests-3362,True,False,False,0,empty_patch_or_not_finished,"empty_patch,no_tool_call,completed_marker",outputs/12_swebench_expanded/e3_50_runs/batch_02/raw_logs/psf__requests-3362.qwen3_8b_general.log,
+pydata__xarray-4094,False,False,False,0,empty_patch_or_not_finished,empty_patch,,
+pylint-dev__pylint-6506,False,False,False,0,empty_patch_or_not_finished,empty_patch,,
+pytest-dev__pytest-11148,False,False,False,0,empty_patch_or_not_finished,empty_patch,,
+scikit-learn__scikit-learn-10508,False,False,False,0,empty_patch_or_not_finished,empty_patch,,
+sphinx-doc__sphinx-10451,False,False,False,0,empty_patch_or_not_finished,empty_patch,,
+sympy__sympy-11870,False,False,False,0,empty_patch_or_not_finished,empty_patch,,
+django__django-11001,False,False,False,0,empty_patch_or_not_finished,empty_patch,,
+matplotlib__matplotlib-22835,False,False,False,0,empty_patch_or_not_finished,empty_patch,,

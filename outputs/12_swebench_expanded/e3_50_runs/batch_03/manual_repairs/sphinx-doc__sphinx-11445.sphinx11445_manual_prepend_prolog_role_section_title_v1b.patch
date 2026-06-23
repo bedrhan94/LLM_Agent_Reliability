@@ -1,0 +1,29 @@
+diff --git a/sphinx/util/rst.py b/sphinx/util/rst.py
+index 7a1538325..44aeca20a 100644
+--- a/sphinx/util/rst.py
++++ b/sphinx/util/rst.py
+@@ -75,12 +75,24 @@ def default_role(docname: str, name: str) -> Generator[None, None, None]:
+     docutils.unregister_role('')
+ 
+ 
++def _looks_like_section_underline(line: str) -> bool:
++    """Return True if *line* looks like an reST section underline."""
++    line = line.strip()
++    return (
++        len(line) >= 3
++        and len(set(line)) == 1
++        and line[0] in SECTIONING_CHARS
++    )
++
++
+ def prepend_prolog(content: StringList, prolog: str) -> None:
+     """Prepend a string to content body as prolog."""
+     if prolog:
+         pos = 0
+         for line in content:
+             if docinfo_re.match(line):
++                if pos + 1 < len(content) and _looks_like_section_underline(content[pos + 1]):
++                    break
+                 pos += 1
+             else:
+                 break

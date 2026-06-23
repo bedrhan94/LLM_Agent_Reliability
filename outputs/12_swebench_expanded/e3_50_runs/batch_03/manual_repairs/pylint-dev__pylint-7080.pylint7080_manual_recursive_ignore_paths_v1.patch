@@ -1,0 +1,22 @@
+diff --git a/pylint/lint/expand_modules.py b/pylint/lint/expand_modules.py
+index 5cacc037..94a50fe0 100644
+--- a/pylint/lint/expand_modules.py
++++ b/pylint/lint/expand_modules.py
+@@ -52,14 +52,16 @@ def _is_ignored_file(
+     ignore_list_re: list[Pattern[str]],
+     ignore_list_paths_re: list[Pattern[str]],
+ ) -> bool:
++    element = os.path.normpath(element)
+     basename = os.path.basename(element)
++    rel_element = os.path.normpath(os.path.relpath(element))
+     return (
+         basename in ignore_list
+         or _is_in_ignore_list_re(basename, ignore_list_re)
+         or _is_in_ignore_list_re(element, ignore_list_paths_re)
++        or _is_in_ignore_list_re(rel_element, ignore_list_paths_re)
+     )
+ 
+-
+ def expand_modules(
+     files_or_modules: Sequence[str],
+     ignore_list: list[str],

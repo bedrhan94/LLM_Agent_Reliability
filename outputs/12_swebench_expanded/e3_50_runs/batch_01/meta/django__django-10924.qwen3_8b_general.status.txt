@@ -1,0 +1,9 @@
+INSTANCE_ID=django__django-10924
+START_TIME=2026-05-10T18:14:11+03:00
+LOG_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_logs/django__django-10924.qwen3_8b_general.log
+TRAJ_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/django__django-10924.qwen3_8b_general.traj.json
+RUN_TIMEOUT_SECONDS=900
+Cleaning old minisweagent containers...
+Running mini-extra swebench-single...
+RUN_EXIT=1
+END_TIME=2026-05-10T18:17:01+03:00

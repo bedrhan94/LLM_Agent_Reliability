@@ -1,0 +1,17 @@
+diff --git a/lib/matplotlib/__init__.py b/lib/matplotlib/__init__.py
+index c268a56724..8bfa7e8d0f 100644
+--- a/lib/matplotlib/__init__.py
++++ b/lib/matplotlib/__init__.py
+@@ -1087,7 +1087,11 @@ def rc_context(rc=None, fname=None):
+              plt.plot(x, y)  # uses 'print.rc'
+ 
+     """
+-    orig = rcParams.copy()
++    orig = dict(rcParams.copy())
++    # The backend is global process state. Restoring it from inside
++    # rc_context() can force backend resolution later and unexpectedly clear
++    # pyplot's figure registry, so leave it untouched.
++    orig.pop("backend", None)
+     try:
+         if fname:
+             rc_file(fname)

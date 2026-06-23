@@ -1,0 +1,10 @@
+CONDITION=a1c_control
+INSTANCE_ID=pytest-dev__pytest-5103
+MODEL_TAG=qwen3_8b_textbased_human_prompt_v3
+MODEL_NAME=ollama_chat/qwen3:8b
+CONFIG=configs/mini_swebench_ollama_qwen3_8b_textbased_human_prompt_v3.yaml
+START_TIME=2026-06-18T08:05:39+03:00
+RUN_EXIT=124
+END_TIME=2026-06-18T08:19:03+03:00
+RUN_EXIT=124
+END_TIME=2026-06-18T08:20:39+03:00

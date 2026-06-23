@@ -1,0 +1,8 @@
+experiment_phase,benchmark,task_count,model_or_method,passed_or_resolved,failed_or_unresolved,score,score_type,notes,score_numeric
+E1,HumanEval-20,20,qwen3:8b v1 simple adapter,17.0,3.0,0.85,pass@1,best observed qwen3 HumanEval adapter run,0.85
+E1,HumanEval-20,20,qwen3:8b v3 compile checked,14.0,6.0,0.7,pass@1,adapter-sensitive run,0.7
+E1,HumanEval-20,20,qwen3:8b v4 normalized,7.0,13.0,0.35,pass@1,over-normalized adapter run,0.35
+E1,HumanEval-20,20,qwen2.5-coder:7b,18.0,2.0,0.9,pass@1,best HumanEval-20 mini baseline,0.9
+E2,MBPP-20,20,qwen3:8b,16.0,4.0,0.8,pass@1,problem-level coding baseline,0.8
+E2,MBPP-20,20,qwen2.5-coder:7b,17.0,3.0,0.85,pass@1,best MBPP-20 mini baseline,0.85
+Faz5,SWE-bench Lite Pilot,20,targeted/manual repair,20.0,0.0,1.0,resolved_rate,20/20 resolved after targeted/manual repair,1.0

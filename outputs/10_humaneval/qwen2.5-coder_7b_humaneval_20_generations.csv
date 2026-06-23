@@ -1,0 +1,383 @@
+task_id,model,elapsed_sec,error,postprocess_status,postprocess_error,raw_response,completion
+HumanEval/0,qwen2.5-coder:7b,5.82,,compile_ok,,"```python
+for i in range(len(numbers)):
+    for j in range(i + 1, len(numbers)):
+        if abs(numbers[i] - numbers[j]) < threshold:
+            return True
+return False
+```","
+    for i in range(len(numbers)):
+        for j in range(i + 1, len(numbers)):
+            if abs(numbers[i] - numbers[j]) < threshold:
+                return True
+    return False
+"
+HumanEval/1,qwen2.5-coder:7b,1.317,,compile_ok,,"```python
+def separate_paren_groups(paren_string: str) -> List[str]:
+    result = []
+    current_group = []
+    depth = 0
+
+    for char in paren_string.replace("" "", """"):
+        if char == '(':
+            depth += 1
+        elif char == ')':
+            depth -= 1
+        current_group.append(char)
+
+        if depth == 0:
+            result.append(''.join(current_group))
+            current_group = []
+
+    return result
+```","
+def separate_paren_groups(paren_string: str) -> List[str]:
+    result = []
+    current_group = []
+    depth = 0
+
+    for char in paren_string.replace("" "", """"):
+        if char == '(':
+            depth += 1
+        elif char == ')':
+            depth -= 1
+        current_group.append(char)
+
+        if depth == 0:
+            result.append(''.join(current_group))
+            current_group = []
+
+    return result
+"
+HumanEval/2,qwen2.5-coder:7b,0.212,,compile_ok,,"```python
+return number - int(number)
+```","
+    return number - int(number)
+"
+HumanEval/3,qwen2.5-coder:7b,0.677,,compile_ok,,"```python
+def below_zero(operations: List[int]) -> bool:
+    balance = 0
+    for operation in operations:
+        balance += operation
+        if balance < 0:
+            return True
+    return False
+```","
+def below_zero(operations: List[int]) -> bool:
+    balance = 0
+    for operation in operations:
+        balance += operation
+        if balance < 0:
+            return True
+    return False
+"
+HumanEval/4,qwen2.5-coder:7b,1.895,,compile_ok,,"```python
+from typing import List
+
+
+def mean_absolute_deviation(numbers: List[float]) -> float:
+    """""" For a given list of input numbers, calculate Mean Absolute Deviation
+    around the mean of this dataset.
+    Mean Absolute Deviation is the average absolute difference between each
+    element and a centerpoint (mean in this case):
+    MAD = average | x - x_mean |
+    >>> mean_absolute_deviation([1.0, 2.0, 3.0, 4.0])
+    1.0
+    """"""
+    mean = sum(numbers) / len(numbers)
+    mad = sum(abs(x - mean) for x in numbers) / len(numbers)
+    return mad
+```","
+from typing import List
+
+
+def mean_absolute_deviation(numbers: List[float]) -> float:
+    """""" For a given list of input numbers, calculate Mean Absolute Deviation
+    around the mean of this dataset.
+    Mean Absolute Deviation is the average absolute difference between each
+    element and a centerpoint (mean in this case):
+    MAD = average | x - x_mean |
+    >>> mean_absolute_deviation([1.0, 2.0, 3.0, 4.0])
+    1.0
+    """"""
+    mean = sum(numbers) / len(numbers)
+    mad = sum(abs(x - mean) for x in numbers) / len(numbers)
+    return mad
+"
+HumanEval/5,qwen2.5-coder:7b,0.821,,compile_ok,,"```python
+def intersperse(numbers: List[int], delimeter: int) -> List[int]:
+    result = []
+    for i, num in enumerate(numbers):
+        result.append(num)
+        if i < len(numbers) - 1:
+            result.append(delimeter)
+    return result
+```","
+def intersperse(numbers: List[int], delimeter: int) -> List[int]:
+    result = []
+    for i, num in enumerate(numbers):
+        result.append(num)
+        if i < len(numbers) - 1:
+            result.append(delimeter)
+    return result
+"
+HumanEval/6,qwen2.5-coder:7b,1.138,,compile_ok,,"def parse_nested_parens(paren_string: str) -> List[int]:
+    result = []
+    for group in paren_string.split():
+        max_depth = depth = 0
+        for char in group:
+            if char == '(':
+                depth += 1
+                max_depth = max(max_depth, depth)
+            elif char == ')':
+                depth -= 1
+        result.append(max_depth)
+    return result","
+def parse_nested_parens(paren_string: str) -> List[int]:
+    result = []
+    for group in paren_string.split():
+        max_depth = depth = 0
+        for char in group:
+            if char == '(':
+                depth += 1
+                max_depth = max(max_depth, depth)
+            elif char == ')':
+                depth -= 1
+        result.append(max_depth)
+    return result
+"
+HumanEval/7,qwen2.5-coder:7b,0.284,,compile_ok,,"```python
+return [s for s in strings if substring in s]
+```","
+    return [s for s in strings if substring in s]
+"
+HumanEval/8,qwen2.5-coder:7b,1.561,,compile_ok,,"def sum_product(numbers: List[int]) -> Tuple[int, int]:
+    """""" For a given list of integers, return a tuple consisting of a sum and a product of all the integers in a list.
+    Empty sum should be equal to 0 and empty product should be equal to 1.
+    >>> sum_product([])
+    (0, 1)
+    >>> sum_product([1, 2, 3, 4])
+    (10, 24)
+    """"""
+    return (sum(numbers), reduce(lambda x, y: x * y, numbers, 1))","
+def sum_product(numbers: List[int]) -> Tuple[int, int]:
+    """""" For a given list of integers, return a tuple consisting of a sum and a product of all the integers in a list.
+    Empty sum should be equal to 0 and empty product should be equal to 1.
+    >>> sum_product([])
+    (0, 1)
+    >>> sum_product([1, 2, 3, 4])
+    (10, 24)
+    """"""
+    return (sum(numbers), reduce(lambda x, y: x * y, numbers, 1))
+"
+HumanEval/9,qwen2.5-coder:7b,0.932,,compile_ok,,"```python
+from typing import List
+
+
+def rolling_max(numbers: List[int]) -> List[int]:
+    if not numbers:
+        return []
+    
+    result = []
+    current_max = float('-inf')
+    for number in numbers:
+        current_max = max(current_max, number)
+        result.append(current_max)
+    
+    return result
+```","
+from typing import List
+
+
+def rolling_max(numbers: List[int]) -> List[int]:
+    if not numbers:
+        return []
+    
+    result = []
+    current_max = float('-inf')
+    for number in numbers:
+        current_max = max(current_max, number)
+        result.append(current_max)
+    
+    return result
+"
+HumanEval/10,qwen2.5-coder:7b,2.055,,compile_ok,,"def make_palindrome(string: str) -> str:
+    """""" Find the shortest palindrome that begins with a supplied string.
+    Algorithm idea is simple:
+    - Find the longest postfix of supplied string that is a palindrome.
+    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.
+    >>> make_palindrome('')
+    ''
+    >>> make_palindrome('cat')
+    'catac'
+    >>> make_palindrome('cata')
+    'catac'
+    """"""
+    if is_palindrome(string):
+        return string
+    for i in range(len(string), -1, -1):
+        if is_palindrome(string[i:]):
+            prefix = string[:i]
+            break
+    return string + prefix[::-1]","
+def make_palindrome(string: str) -> str:
+    """""" Find the shortest palindrome that begins with a supplied string.
+    Algorithm idea is simple:
+    - Find the longest postfix of supplied string that is a palindrome.
+    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.
+    >>> make_palindrome('')
+    ''
+    >>> make_palindrome('cat')
+    'catac'
+    >>> make_palindrome('cata')
+    'catac'
+    """"""
+    if is_palindrome(string):
+        return string
+    for i in range(len(string), -1, -1):
+        if is_palindrome(string[i:]):
+            prefix = string[:i]
+            break
+    return string + prefix[::-1]
+"
+HumanEval/11,qwen2.5-coder:7b,0.395,,compile_ok,,"```python
+return ''.join(str(int(x) ^ int(y)) for x, y in zip(a, b))
+```","
+    return ''.join(str(int(x) ^ int(y)) for x, y in zip(a, b))
+"
+HumanEval/12,qwen2.5-coder:7b,0.485,,compile_ok,,"```python
+def longest(strings: List[str]) -> Optional[str]:
+    if not strings:
+        return None
+    return max(strings, key=len)
+```","
+def longest(strings: List[str]) -> Optional[str]:
+    if not strings:
+        return None
+    return max(strings, key=len)
+"
+HumanEval/13,qwen2.5-coder:7b,0.536,,compile_ok,,"def greatest_common_divisor(a: int, b: int) -> int:
+    while b != 0:
+        a, b = b, a % b
+    return a","
+def greatest_common_divisor(a: int, b: int) -> int:
+    while b != 0:
+        a, b = b, a % b
+    return a
+"
+HumanEval/14,qwen2.5-coder:7b,0.377,,compile_ok,,"```python
+return [string[:i] for i in range(1, len(string) + 1)]
+```","
+    return [string[:i] for i in range(1, len(string) + 1)]
+"
+HumanEval/15,qwen2.5-coder:7b,0.28,,compile_ok,,return ' '.join(str(i) for i in range(n + 1)),"
+    return ' '.join(str(i) for i in range(n + 1))
+"
+HumanEval/16,qwen2.5-coder:7b,0.209,,compile_ok,,"```python
+return len(set(string.lower()))
+```","
+    return len(set(string.lower()))
+"
+HumanEval/17,qwen2.5-coder:7b,2.879,,compile_ok,,"```python
+def parse_music(music_string: str) -> List[int]:
+    """""" Input to this function is a string representing musical notes in a special ASCII format.
+    Your task is to parse this string and return list of integers corresponding to how many beats does each
+    not last.
+
+    Here is a legend:
+    'o' - whole note, lasts four beats
+    'o|' - half note, lasts two beats
+    '.|' - quater note, lasts one beat
+
+    >>> parse_music('o o| .| o| o| .| .| .| .| o o')
+    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]
+    """"""
+    notes = music_string.split()
+    beats = []
+    for note in notes:
+        if note == 'o':
+            beats.append(4)
+        elif note == 'o|':
+            beats.append(2)
+        elif note == '.|':
+            beats.append(1)
+    return beats
+```","
+def parse_music(music_string: str) -> List[int]:
+    """""" Input to this function is a string representing musical notes in a special ASCII format.
+    Your task is to parse this string and return list of integers corresponding to how many beats does each
+    not last.
+
+    Here is a legend:
+    'o' - whole note, lasts four beats
+    'o|' - half note, lasts two beats
+    '.|' - quater note, lasts one beat
+
+    >>> parse_music('o o| .| o| o| .| .| .| .| o o')
+    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]
+    """"""
+    notes = music_string.split()
+    beats = []
+    for note in notes:
+        if note == 'o':
+            beats.append(4)
+        elif note == 'o|':
+            beats.append(2)
+        elif note == '.|':
+            beats.append(1)
+    return beats
+"
+HumanEval/18,qwen2.5-coder:7b,0.956,,compile_ok,,"```python
+def how_many_times(string: str, substring: str) -> int:
+    count = 0
+    start = 0
+    while True:
+        start = string.find(substring, start)
+        if start == -1:
+            break
+        count += 1
+        start += 1
+    return count
+```","
+def how_many_times(string: str, substring: str) -> int:
+    count = 0
+    start = 0
+    while True:
+        start = string.find(substring, start)
+        if start == -1:
+            break
+        count += 1
+        start += 1
+    return count
+"
+HumanEval/19,qwen2.5-coder:7b,1.452,,compile_ok,,"def sort_numbers(numbers: str) -> str:
+    num_map = {
+        ""zero"": 0,
+        ""one"": 1,
+        ""two"": 2,
+        ""three"": 3,
+        ""four"": 4,
+        ""five"": 5,
+        ""six"": 6,
+        ""seven"": 7,
+        ""eight"": 8,
+        ""nine"": 9
+    }
+    sorted_numbers = sorted(numbers.split(), key=lambda x: num_map[x])
+    return ' '.join(sorted_numbers)","
+def sort_numbers(numbers: str) -> str:
+    num_map = {
+        ""zero"": 0,
+        ""one"": 1,
+        ""two"": 2,
+        ""three"": 3,
+        ""four"": 4,
+        ""five"": 5,
+        ""six"": 6,
+        ""seven"": 7,
+        ""eight"": 8,
+        ""nine"": 9
+    }
+    sorted_numbers = sorted(numbers.split(), key=lambda x: num_map[x])
+    return ' '.join(sorted_numbers)
+"

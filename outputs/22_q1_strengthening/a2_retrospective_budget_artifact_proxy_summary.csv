@@ -1,0 +1,12 @@
+metric,value
+total_a2_rows,50
+rows_with_any_filename_matched_artifact,50
+rows_with_patch_or_diff_files,50
+rows_with_eval_or_status_files,50
+rows_with_trajectory_files,50
+rows_with_no_matching_artifacts_by_filename,0
+evidence_level::patch_plus_eval_artifacts_found,50
+patch_or_diff_count_bin::0,0
+patch_or_diff_count_bin::1,0
+patch_or_diff_count_bin::2-3,3
+patch_or_diff_count_bin::4+,47

@@ -1,0 +1,9 @@
+{
+  "batch": "batch_01",
+  "total_instances": 10,
+  "resolved_true": 10,
+  "resolved_false": 0,
+  "manual_repaired_count": 9,
+  "remaining_targeted_repair": 0,
+  "batch_status": "complete"
+}

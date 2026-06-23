@@ -1,0 +1,6 @@
+{
+  "batch": "batch_03",
+  "instance_id": "pydata__xarray-4493",
+  "container": "inspect_xarray_4493",
+  "image": "swebench/sweb.eval.x86_64.pydata_1776_xarray-4493:latest"
+}

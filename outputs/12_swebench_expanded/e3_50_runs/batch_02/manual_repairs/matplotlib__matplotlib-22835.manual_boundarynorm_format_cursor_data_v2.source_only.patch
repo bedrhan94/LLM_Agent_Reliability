@@ -1,0 +1,22 @@
+diff --git a/lib/matplotlib/artist.py b/lib/matplotlib/artist.py
+index 1f33b9d3ec..d989f114c9 100644
+--- a/lib/matplotlib/artist.py
++++ b/lib/matplotlib/artist.py
+@@ -1304,8 +1304,15 @@ class Artist:
+             normed = self.norm(data)
+             if np.isfinite(normed):
+                 # Midpoints of neighboring color intervals.
+-                neighbors = self.norm.inverse(
+-                    (int(self.norm(data) * n) + np.array([0, 1])) / n)
++                from matplotlib import colors as mcolors
++                if isinstance(self.norm, mcolors.BoundaryNorm):
++                    boundaries = self.norm.boundaries
++                    index = np.searchsorted(boundaries, data)
++                    index = np.clip(index, 1, len(boundaries) - 1)
++                    neighbors = np.array([boundaries[index - 1], boundaries[index]])
++                else:
++                    neighbors = self.norm.inverse(
++                        (int(self.norm(data) * n) + np.array([0, 1])) / n)
+                 delta = abs(neighbors - data).max()
+                 g_sig_digits = cbook._g_sig_digits(data, delta)
+             else:

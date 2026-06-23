@@ -1,0 +1,10 @@
+CONDITION=a1c_control
+INSTANCE_ID=pydata__xarray-4493
+MODEL_TAG=qwen3_8b_textbased_human_prompt_v3
+MODEL_NAME=ollama_chat/qwen3:8b
+CONFIG=configs/mini_swebench_ollama_qwen3_8b_textbased_human_prompt_v3.yaml
+START_TIME=2026-06-18T07:35:38+03:00
+RUN_EXIT=124
+END_TIME=2026-06-18T07:49:02+03:00
+RUN_EXIT=124
+END_TIME=2026-06-18T07:50:38+03:00

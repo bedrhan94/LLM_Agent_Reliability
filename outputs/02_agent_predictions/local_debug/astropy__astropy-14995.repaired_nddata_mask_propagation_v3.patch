@@ -1,0 +1,21 @@
+diff --git a/astropy/nddata/mixins/ndarithmetic.py b/astropy/nddata/mixins/ndarithmetic.py
+index 4153dfccb..be9e23aff 100644
+--- a/astropy/nddata/mixins/ndarithmetic.py
++++ b/astropy/nddata/mixins/ndarithmetic.py
+@@ -523,7 +523,15 @@ class NDArithmeticMixin:
+         elif operand is None:
+             return deepcopy(self.mask)
+         else:
+-            # Now lets calculate the resulting mask (operation enforces copy)
++            # Now lets calculate the resulting mask (operation enforces copy).
++            # If only one operand has a mask, propagate that mask instead of
++            # passing None to callables such as np.bitwise_or.
++            if self.mask is None and operand.mask is None:
++                return None
++            if self.mask is None:
++                return deepcopy(operand.mask)
++            if operand.mask is None:
++                return deepcopy(self.mask)
+             return handle_mask(self.mask, operand.mask, **kwds)
+ 
+     def _arithmetic_wcs(self, operation, operand, compare_wcs, **kwds):

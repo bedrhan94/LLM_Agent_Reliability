@@ -1,0 +1,8 @@
+metadata_item,availability,current_value_or_note,reported_as_numeric_result
+Resolved status per instance,available,50/50 resolved according to verified merged A2 evidence table,yes
+A2 provenance block,available,20 pilot manual/targeted evaluation-report rows + 30 expanded E3 patch-level rows,yes
+Patch-level repaired artifact,partially available,30/50 expanded E3 rows have patch-level artifacts; 20/50 pilot rows have resolved evaluation evidence without fully recoverable repaired patch files,yes
+Exact per-instance iteration count,not reconstructable from current retrospective artifacts,Do not report numeric iteration distribution unless manually reconstructed from logs.,no
+Exact human time per instance,not reconstructable from current retrospective artifacts,Do not report human-minute estimates without original time logs.,no
+Exact token usage / API cost,not reconstructable from current retrospective artifacts,Local model use and retrospective artifacts do not provide reliable token/cost accounting.,no
+Patch authorship split: model vs human vs mixed,not reliably reconstructable for all 50 rows,Report A2 as guided HITL repair. Do not claim model-only patch authorship.,no

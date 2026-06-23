@@ -1,0 +1,1 @@
+{"instance_id": "psf__requests-863", "model_name_or_path": "inspect_bootstrap_noop", "model_patch": "diff --git a/requests/hooks.py b/requests/hooks.py\n--- a/requests/hooks.py\n+++ b/requests/hooks.py\n@@ -1,3 +1,4 @@\n+# SWE-bench inspect bootstrap no-op patch.\n \"\"\"\n requests.hooks\n ~~~~~~~~~~~~~~\n"}

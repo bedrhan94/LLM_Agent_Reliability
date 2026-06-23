@@ -1,0 +1,39 @@
+diff --git a/src/_pytest/assertion/rewrite.py b/src/_pytest/assertion/rewrite.py
+index 157903faf..c9570f2c2 100644
+--- a/src/_pytest/assertion/rewrite.py
++++ b/src/_pytest/assertion/rewrite.py
+@@ -742,8 +742,11 @@ class AssertionRewriter(ast.NodeVisitor):
+                     nodes.append(field)
+ 
+     @staticmethod
+-    def is_rewrite_disabled(docstring: str) -> bool:
+-        return "PYTEST_DONT_REWRITE" in docstring
++    def is_rewrite_disabled(docstring: object) -> bool:
++        return (
++            isinstance(docstring, str)
++            and "PYTEST_DONT_REWRITE" in docstring
++        )
+ 
+     def variable(self) -> str:
+         """Get a new variable."""
+diff --git a/testing/test_assertrewrite.py b/testing/test_assertrewrite.py
+index d01803204..8f8f6cffb 100644
+--- a/testing/test_assertrewrite.py
++++ b/testing/test_assertrewrite.py
+@@ -2042,3 +2042,16 @@ class TestReprSizeVerbosity:
+         self.create_test_file(pytester, DEFAULT_REPR_MAX_SIZE * 10)
+         result = pytester.runpytest("-vv")
+         result.stdout.no_fnmatch_line("*xxx...xxx*")
++
++
++def test_rewrite_first_expression_number(pytester: Pytester) -> None:
++    pytester.makepyfile(
++        """
++        1
++
++        def test_ok():
++            assert 1 == 1
++        """
++    )
++    result = pytester.runpytest("-q")
++    result.assert_outcomes(passed=1)

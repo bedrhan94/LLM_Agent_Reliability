@@ -1,0 +1,6 @@
+outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/matplotlib__matplotlib-18869.qwen3_8b_general.stale_wrong_instance.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/matplotlib__matplotlib-18869.qwen3_8b_general.stale_wrong_instance.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/sphinx-doc__sphinx-10325.bad_or_irrelevant.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/sphinx-doc__sphinx-10325.bad_or_irrelevant.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/sphinx-doc__sphinx-10325.wrong_file_tox_ini.patch
+outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/sphinx-doc__sphinx-10325.wrong_file_tox_ini.predictions.jsonl

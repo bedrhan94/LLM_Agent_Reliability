@@ -1,0 +1,4 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,empty_patch,error,interpretation
+mwaskom__seaborn-2848,ollama_chat/qwen3:8b,general_prompt,0,0,0,0,1,"General prompt initially failed to produce structured tool calls, then only performed limited repository inspection before manual repair was used."
+mwaskom__seaborn-2848,manual_repaired_seaborn2848_pairplot_hue_order_subset,repair_v1,1,0,1,0,0,"Filtering PairGrid data by hue_order was wrong localization; target failure remained in scatterplot hue mapping."
+mwaskom__seaborn-2848,manual_repaired_seaborn2848_huemapping_missing_level_v2,repair_v2,1,1,0,0,0,"HueMapping now handles categorical hue values excluded by hue_order by mapping them to transparent color; SWE-bench passed."

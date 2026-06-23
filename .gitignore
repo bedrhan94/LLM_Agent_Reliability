@@ -1,0 +1,39 @@
+# --- Environments ---
+.venv/
+.venv_q1_docx/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# --- Secrets ---
+.env
+*.env
+.env.*
+!.env.example
+
+# --- Editor / AI assistant local config (not part of the released artifact) ---
+.vscode/
+.claude/
+CLAUDE.md
+.idea/
+
+# --- Third-party vendored clone (install via pip instead, see README) ---
+benchmarks/SWE-bench/
+
+# --- Large raw harness logs / trajectories (path-dependent, not needed to verify results) ---
+logs/
+outputs/**/raw_logs/
+outputs/**/raw_trajs/
+
+# --- Manuscript / submission package (not released in this repository) ---
+outputs/20_q1_manuscript/
+outputs/21_q1_submission_package/
+
+# --- Cached public dataset copies (regenerable, see README) ---
+data/processed/*.jsonl
+
+# --- OS / misc ---
+.DS_Store
+*.log

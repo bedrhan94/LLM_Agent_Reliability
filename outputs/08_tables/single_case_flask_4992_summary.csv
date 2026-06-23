@@ -1,0 +1,5 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,empty_patch,error,interpretation
+pallets__flask-4992,ollama_chat/qwen3:8b,general_prompt,0,0,0,0,1,"General prompt initially failed structured tool-call behavior, then found src/flask/config.py but entered an empty git diff loop without editing."
+pallets__flask-4992,manual_repaired_flask4992_config_from_file_mode_v1,repair_v1,0,0,0,1,0,"First repair targeted a signature with a different type annotation and did not apply, resulting in an empty patch."
+pallets__flask-4992,manual_repaired_flask4992_config_from_file_mode_v2,repair_v2,1,0,1,0,0,"Adding mode='t' and opening with f'r{mode}' passed local smoke tests but failed hidden SWE-bench expectations."
+pallets__flask-4992,manual_repaired_flask4992_config_from_file_text_v3,repair_v3,1,1,0,0,0,"Using text=True/text=False and opening with 'r' or 'rb' satisfied the expected API and SWE-bench passed."

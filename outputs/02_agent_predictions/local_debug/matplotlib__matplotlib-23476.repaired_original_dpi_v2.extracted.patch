@@ -1,0 +1,16 @@
+diff --git a/lib/matplotlib/figure.py b/lib/matplotlib/figure.py
+index c55864243a..48a94c3bae 100644
+--- a/lib/matplotlib/figure.py
++++ b/lib/matplotlib/figure.py
+@@ -3020,6 +3020,11 @@ class Figure(FigureBase):
+         # re-attached to another.
+         state.pop("canvas")
+ 
++        # If the figure dpi was scaled by a device pixel ratio, pickle the
++        # original dpi so that unpickling does not repeatedly apply scaling.
++        if "_original_dpi" in state:
++            state["_dpi"] = state["_original_dpi"]
++
+         # Set cached renderer to None -- it can't be pickled.
+         state["_cachedRenderer"] = None
+ 

@@ -1,0 +1,8 @@
+diff --git a/requests/hooks.py b/requests/hooks.py
+--- a/requests/hooks.py
++++ b/requests/hooks.py
+@@ -1,3 +1,4 @@
++# SWE-bench inspect bootstrap no-op patch.
+ """
+ requests.hooks
+ ~~~~~~~~~~~~~~

@@ -1,0 +1,10 @@
+INSTANCE_ID=pallets__flask-4992
+MODEL_TAG=qwen25coder_7b_human_prompt_v3
+START_TIME=2026-06-17T22:12:38+03:00
+LOG_PATH=outputs/16_q1_multimodel_runs/qwen25coder_7b/runs/raw_logs/pallets__flask-4992.qwen25coder_7b_human_prompt_v3.log
+TRAJ_PATH=outputs/16_q1_multimodel_runs/qwen25coder_7b/runs/raw_trajs/pallets__flask-4992.qwen25coder_7b_human_prompt_v3.traj.json
+RUN_TIMEOUT_SECONDS=900
+Cleaning old minisweagent containers...
+Running qwen2.5-coder:7b via Ollama...
+RUN_EXIT=124
+END_TIME=2026-06-17T22:27:38+03:00

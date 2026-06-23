@@ -1,0 +1,3 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,error,interpretation
+astropy__astropy-12907,ollama_chat/qwen3:8b,general_prompt,0,0,0,1,"General prompt identified astropy/modeling/separable.py but entered an empty git diff loop without editing."
+astropy__astropy-12907,manual_repaired_astropy12907_cstack_right_matrix,repair_v1,1,1,0,0,"Replacing the right nested block fill value from 1 to the actual right separability matrix preserved nested CompoundModel separability and passed SWE-bench."

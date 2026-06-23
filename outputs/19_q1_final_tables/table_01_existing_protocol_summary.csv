@@ -1,0 +1,4 @@
+protocol,model,completed,resolved,success_rate,patch_produced_count,main_failures,source_file
+,,10,0,0.0,2,,outputs/14_final_analysis/tables/a0_a1_a2_final_comparison.csv
+,,50,1,0.02,13,,outputs/14_final_analysis/tables/a0_a1_a2_final_comparison.csv
+,,50,50,1.0,50,,outputs/14_final_analysis/tables/a0_a1_a2_final_comparison.csv

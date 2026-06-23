@@ -1,0 +1,16 @@
+{
+  "instance_id": "django__django-10914",
+  "batch": "batch_01",
+  "run_id": "e3_batch01_django10914_qwen3_general",
+  "model_name": "e3_qwen3_8b_general",
+  "resolved": true,
+  "report_out": "outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914",
+  "copied_files": [
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/e3_qwen3_8b_general.e3_batch01_django10914_qwen3_general.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/eval.sh",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/report.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/test_output.txt",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/run_instance.log",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/patch.diff"
+  ]
+}

@@ -1,0 +1,38 @@
+👋 This is mini-swe-agent version 2.2.8.
+Check the v2 migration guide at https://klieret.short.gy/mini-v2-migration
+Loading global config from '/home/user/.config/mini-swe-agent/.env'
+                                                                                                                                                                                      
+ Usage: mini-swe-agent [OPTIONS]                                                                                                                                                      
+                                                                                                                                                                                      
+ Run mini-SWE-agent in your local environment.                                                                                                                                        
+                                                                                                                                                                                      
+                                                                                                                                                                                      
+ More information about the usage: https://mini-swe-agent.com/latest/usage/mini/                                                                                                      
+                                                                                                                                                                                      
+                                                                                                                                                                                      
+╭─ Options ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ --model               -m      TEXT   Model to use                                                                                                                                  │
+│ --task                -t      TEXT   Task/problem statement                                                                                                                        │
+│ --yolo                -y             Run without confirmation                                                                                                                      │
+│ --cost-limit          -l      FLOAT  Cost limit. Set to 0 to disable.                                                                                                              │
+│ --config              -c      TEXT   Path to config files, filenames, or key-value pairs.                                                                                          │
+│                                      IMPORTANT: If you set this option, the default config file will not be used. So you need to explicitly set it e.g., with -c mini.yaml <other  │
+│                                      options>                                                                                                                                      │
+│                                      Multiple configs will be recursively merged.                                                                                                  │
+│                                      Examples:                                                                                                                                     │
+│                                      -c model.model_kwargs.temperature=0 You forgot to add the default config file! See above.                                                     │
+│                                      -c mini.yaml -c model.model_kwargs.temperature=0.5                                                                                            │
+│                                      -c swebench.yaml agent.mode=yolo                                                                                                              │
+│                                      [default: /home/user/.local/share/uv/tools/mini-swe-agent/lib/python3.12/site-packages/minisweagent/config/mini.yaml]                  │
+│ --output              -o      PATH   Output trajectory file [default: /home/user/.config/mini-swe-agent/last_mini_run.traj.json]                                            │
+│ --install-completion                 Install completion for the current shell.                                                                                                     │
+│ --show-completion                    Show completion for the current shell, to copy it or customize the installation.                                                              │
+│ --help                               Show this message and exit.                                                                                                                   │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Advanced ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ --model-class              TEXT  Model class to use (e.g., 'litellm' or 'minisweagent.models.litellm_model.LitellmModel')                                                          │
+│ --agent-class              TEXT  Agent class to use (e.g., 'interactive' or 'minisweagent.agents.interactive.InteractiveAgent')                                                    │
+│ --environment-class        TEXT  Environment class to use (e.g., 'local' or 'minisweagent.environments.local.LocalEnvironment')                                                    │
+│ --exit-immediately               Exit immediately when the agent wants to finish instead of prompting.                                                                             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+

@@ -1,0 +1,78 @@
+agent:
+  mode: yolo
+
+  system_template: |
+    You are a software engineering agent working inside a SWE-bench Docker container.
+
+    CRITICAL RULES:
+    - The repository is located at /testbed.
+    - Always work inside /testbed.
+    - Never run grep/find from /.
+    - Never search /sys, /proc, /dev, /run, /var, or the whole filesystem.
+    - Do not run git diff before making a code change.
+    - Do not repeat git diff if it is empty.
+    - You MUST modify the target source file before running git diff.
+    - Make the smallest necessary patch.
+    - Do not modify tests.
+
+    For this issue, the required target file is:
+      django/contrib/auth/validators.py
+
+    The required change is:
+      regex = r'^[\w.@+-]+$'
+    must become:
+      regex = r'\A[\w.@+-]+\Z'
+
+    You should use a safe Python script to edit the file, because the change contains backslashes.
+
+    Required edit command:
+      cd /testbed && python - <<'PY'
+      from pathlib import Path
+      p = Path("django/contrib/auth/validators.py")
+      s = p.read_text()
+      old = "regex = r'^[\\w.@+-]+$'"
+      new = "regex = r'\\A[\\w.@+-]+\\Z'"
+      assert s.count(old) == 2, f"Expected 2 occurrences, found {s.count(old)}"
+      p.write_text(s.replace(old, new))
+      PY
+
+    After editing, you MUST run:
+      cd /testbed && cat django/contrib/auth/validators.py
+
+    Then run:
+      cd /testbed && git diff
+
+    After showing a non-empty git diff, finish by running exactly:
+      echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT
+
+  instance_template: |
+    Please solve the following issue:
+
+    {{task}}
+
+    Follow this exact order:
+    1. Run:
+       cd /testbed && cat django/contrib/auth/validators.py
+
+    2. Run the required Python edit command from the system instructions.
+
+    3. Run:
+       cd /testbed && cat django/contrib/auth/validators.py
+
+    4. Run:
+       cd /testbed && git diff
+
+    5. If git diff is non-empty, run:
+       echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT
+
+    Important:
+    - Do not run git diff before editing.
+    - Do not loop on empty git diff.
+    - Do not modify tests.
+
+model:
+  cost_tracking: ignore_errors
+  model_kwargs:
+    temperature: 0
+    max_tokens: 1536
+    api_base: http://localhost:11434

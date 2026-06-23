@@ -1,0 +1,8 @@
+CONDITION=a1c_control
+INSTANCE_ID=matplotlib__matplotlib-18869
+MODEL_TAG=qwen3_8b_textbased_human_prompt_v3
+MODEL_NAME=ollama_chat/qwen3:8b
+CONFIG=configs/mini_swebench_ollama_qwen3_8b_textbased_human_prompt_v3.yaml
+START_TIME=2026-06-18T02:21:20+03:00
+RUN_EXIT=124
+END_TIME=2026-06-18T02:36:20+03:00

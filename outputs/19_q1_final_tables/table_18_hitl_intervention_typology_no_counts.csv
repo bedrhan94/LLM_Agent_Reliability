@@ -1,0 +1,6 @@
+intervention_type,operational_definition,allowed_in_a2,numeric_count_available
+failure_inspection,"Human inspects failed test output, traceback, evaluation report, or model trajectory to identify the likely failure mode.",yes,no
+localization_guidance,Human narrows the suspected file/function/behavioral area to guide subsequent repair.,yes,no
+prompt_refinement,Human creates or revises the next model instruction using observed failure evidence.,yes,no
+targeted_patch_construction,Human and/or model output is used to construct a candidate patch targeted at the observed failure.,yes,not reliably separable for all 50 rows
+validation_and_submission,Candidate patch is validated through available tests and SWE-bench evaluation; resolved evidence is recorded.,yes,"yes for final resolved status, no for full attempt sequence"

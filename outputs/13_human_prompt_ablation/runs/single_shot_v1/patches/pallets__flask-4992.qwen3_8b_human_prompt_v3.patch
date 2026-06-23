@@ -1,0 +1,31 @@
+diff --git a/src/flask/config.py b/src/flask/config.py
+index d4fc310f..4dda7581 100644
+--- a/src/flask/config.py
++++ b/src/flask/config.py
+@@ -181,7 +181,7 @@ class Config(dict):
+         d = types.ModuleType("config")
+         d.__file__ = filename
+         try:
+-            with open(filename, mode="rb") as config_file:
++with open(filename, mode) as f:
+                 exec(compile(config_file.read(), filename, "exec"), d.__dict__)
+         except OSError as e:
+             if silent and e.errno in (errno.ENOENT, errno.EISDIR, errno.ENOTDIR):
+@@ -229,7 +229,7 @@ class Config(dict):
+             if key.isupper():
+                 self[key] = getattr(obj, key)
+ 
+-    def from_file(
++def from_file(self, filename, load_func, mode="r"):
+         self,
+         filename: str,
+         load: t.Callable[[t.IO[t.Any]], t.Mapping],
+@@ -261,7 +261,7 @@ class Config(dict):
+         filename = os.path.join(self.root_path, filename)
+ 
+         try:
+-            with open(filename) as f:
++with open(filename, mode) as f:
+                 obj = load(f)
+         except OSError as e:
+             if silent and e.errno in (errno.ENOENT, errno.EISDIR):

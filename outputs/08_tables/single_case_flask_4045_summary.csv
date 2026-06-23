@@ -1,0 +1,5 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,error,interpretation
+pallets__flask-4045,ollama_chat/qwen3:8b,general_prompt,0,0,0,1,"General prompt found blueprint-related files but entered an empty git diff loop without producing a valid patch."
+pallets__flask-4045,manual_repaired_flask4045_blueprint_dot,repair_v1,1,0,1,0,"Blueprint name dot validation passed one target test, but endpoint-related target behavior remained unresolved."
+pallets__flask-4045,manual_repaired_flask4045_blueprint_dot_v2,repair_v2,1,0,1,0,"Removing endpoint dot validation was too broad and still failed the target endpoint test."
+pallets__flask-4045,manual_repaired_flask4045_blueprint_dot_v3,repair_v3,1,1,0,0,"Blueprint name validation plus explicit ValueError handling for endpoint/view function dot cases passed SWE-bench."

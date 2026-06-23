@@ -1,0 +1,9 @@
+experiment_phase,benchmark,task_count,model_or_method,passed_or_resolved,failed_or_unresolved,score,score_type,notes
+E1,HumanEval-20,20,qwen3:8b v1 simple adapter,17,3,0.85,pass@1,best observed qwen3 HumanEval adapter run
+E1,HumanEval-20,20,qwen3:8b v3 compile checked,14,6,0.70,pass@1,adapter-sensitive run
+E1,HumanEval-20,20,qwen3:8b v4 normalized,7,13,0.35,pass@1,over-normalized adapter run
+E1,HumanEval-20,20,qwen2.5-coder:7b,18,2,0.90,pass@1,best HumanEval-20 mini baseline
+E2,MBPP-20,20,qwen3:8b,16,4,0.80,pass@1,problem-level coding baseline
+E2,MBPP-20,20,qwen2.5-coder:7b,17,3,0.85,pass@1,best MBPP-20 mini baseline
+Faz5,SWE-bench Lite Pilot,20,targeted/manual repair,20,0,1.00,resolved_rate,20/20 resolved after targeted/manual repair
+Faz5,SWE-bench Lite Pilot,20,qwen3:8b general agent,N/A,N/A,N/A,qualitative,general agent showed no-tool-call empty-diff shallow-inspection and hidden-test mismatch failures

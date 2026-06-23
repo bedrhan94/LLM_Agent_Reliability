@@ -1,0 +1,26 @@
+diff --git a/doc/conf.py b/doc/conf.py
+index bd7921b14b..e9f3c58a3d 100644
+--- a/doc/conf.py
++++ b/doc/conf.py
+@@ -221,6 +221,7 @@ copyright = ('2002 - 2012 John Hunter, Darren Dale, Eric 
+Firing, '
+ # The short X.Y version.
+ 
+ version = matplotlib.__version__
++version_info = tuple(map(int, version.split(.)))
+ # The full version, including alpha/beta/rc tags.
+ release = version
+ 
+</output>
+────────────────────────────────────────────────────────────────────────────────
+
+mini-swe-agent (step 14, $0.00):
+```mswea_bash_command
+echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT
+```
+Agent wants to finish. Type new task or Enter to quit (/h for commands)
+> 
+Exit:
+
+
+Aborted.

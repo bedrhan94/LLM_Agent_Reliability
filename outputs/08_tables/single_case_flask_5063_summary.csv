@@ -1,0 +1,5 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,empty_patch,error,interpretation
+pallets__flask-5063,ollama_chat/qwen3:8b,general_prompt,0,0,0,0,1,"General prompt showed tool-call instability and shallow repository inspection without producing a valid patch."
+pallets__flask-5063,manual_repaired_flask5063_routes_domain_column_v1,repair_v1,1,0,1,0,0,"Adding a full Domain column passed local smoke tests but did not satisfy hidden SWE-bench expectations."
+pallets__flask-5063,manual_repaired_flask5063_routes_subdomain_column_v2,repair_v2,1,0,1,0,0,"Adding a Subdomain column passed local smoke tests but still missed hidden expectations around host matching and domain sorting."
+pallets__flask-5063,manual_repaired_flask5063_routes_domain_host_v3,repair_v3,1,1,0,0,0,"Routes output now supports Host/Subdomain display and --sort domain; SWE-bench passed."

@@ -1,0 +1,223 @@
+task_id,model,elapsed_sec,error,postprocess_status,postprocess_error,raw_response,completion_gen,completion_eval,result,passed
+HumanEval/0,qwen3:8b,0.823,,compile_ok,,"for i in range(len(numbers)):
+        for j in range(i + 1, len(numbers)):
+            if abs(numbers[i] - numbers[j]) < threshold:
+                return True
+    return False","
+    for i in range(len(numbers)):
+        for j in range(i + 1, len(numbers)):
+            if abs(numbers[i] - numbers[j]) < threshold:
+                return True
+        return False
+","
+    for i in range(len(numbers)):
+        for j in range(i + 1, len(numbers)):
+            if abs(numbers[i] - numbers[j]) < threshold:
+                return True
+        return False
+",failed: ,False
+HumanEval/1,qwen3:8b,1.257,,compile_ok,,"    result = []
+    current_group = []
+    depth = 0
+    for char in paren_string.replace(' ', ''):
+        if char == '(':
+            depth += 1
+            current_group.append(char)
+        elif char == ')':
+            depth -= 1
+            current_group.append(char)
+            if depth == 0:
+                result.append(''.join(current_group))
+                current_group = []
+    return result","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/2,qwen3:8b,0.17,,compile_ok,,return number - int(number),"
+    return number - int(number)
+","
+    return number - int(number)
+",passed,True
+HumanEval/3,qwen3:8b,0.502,,compile_ok,,"balance = 0
+    for op in operations:
+        balance += op
+        if balance < 0:
+            return True
+    return False","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/4,qwen3:8b,0.46,,compile_ok,,"    mean = sum(numbers) / len(numbers)
+    return sum(abs(x - mean) for x in numbers) / len(numbers)","
+    pass
+","
+    pass
+",failed: unsupported operand type(s) for -: 'NoneType' and 'float',False
+HumanEval/5,qwen3:8b,0.938,,compile_ok,,"numbers = [n for i, n in enumerate(numbers) if i == 0 or numbers[i - 1] != numbers[i]]
+result = []
+for i, num in enumerate(numbers):
+    result.append(num)
+    if i < len(numbers) - 1:
+        result.append(delimeter)
+return result","
+    numbers = [n for i, n in enumerate(numbers) if i == 0 or numbers[i - 1] != numbers[i]]
+    result = []
+    for i, num in enumerate(numbers):
+        result.append(num)
+        if i < len(numbers) - 1:
+            result.append(delimeter)
+    return result
+","
+    numbers = [n for i, n in enumerate(numbers) if i == 0 or numbers[i - 1] != numbers[i]]
+    result = []
+    for i, num in enumerate(numbers):
+        result.append(num)
+        if i < len(numbers) - 1:
+            result.append(delimeter)
+    return result
+",failed: ,False
+HumanEval/6,qwen3:8b,1.241,,compile_ok,,"def parse_nested_parens(paren_string: str) -> List[int]:
+    return [max(count) for group in paren_string.split() if (count := [0]) and all((count.append(count[-1] + 1) or count) for _ in group if _ == '(') and all((count.append(count[-1] - 1) or count) for _ in group if _ == ')')]","
+    def parse_nested_parens(paren_string: str) -> List[int]:
+        return [max(count) for group in paren_string.split() if (count := [0]) and all((count.append(count[-1] + 1) or count) for _ in group if _ == '(') and all((count.append(count[-1] - 1) or count) for _ in group if _ == ')')]
+","
+    def parse_nested_parens(paren_string: str) -> List[int]:
+        return [max(count) for group in paren_string.split() if (count := [0]) and all((count.append(count[-1] + 1) or count) for _ in group if _ == '(') and all((count.append(count[-1] - 1) or count) for _ in group if _ == ')')]
+",failed: ,False
+HumanEval/7,qwen3:8b,0.252,,compile_ok,,return [s for s in strings if substring in s],"
+    return [s for s in strings if substring in s]
+","
+    return [s for s in strings if substring in s]
+",passed,True
+HumanEval/8,qwen3:8b,0.434,,compile_ok,,"sum_product = lambda numbers: (sum(numbers), 1 if not numbers else eval('*'.join(map(str, numbers))))","
+    sum_product = lambda numbers: (sum(numbers), 1 if not numbers else eval('*'.join(map(str, numbers))))
+","
+    sum_product = lambda numbers: (sum(numbers), 1 if not numbers else eval('*'.join(map(str, numbers))))
+",failed: ,False
+HumanEval/9,qwen3:8b,0.592,,compile_ok,,"    current_max = float('-inf')
+    result = []
+    for num in numbers:
+        current_max = max(current_max, num)
+        result.append(current_max)
+    return result","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/10,qwen3:8b,0.634,,compile_ok,,"    for i in range(len(string), -1, -1):
+        if string[:i] == string[:i][::-1]:
+            return string + string[:-i][::-1]","
+    for i in range(len(string), -1, -1):
+            if string[:i] == string[:i][::-1]:
+                return string + string[:-i][::-1]
+","
+    for i in range(len(string), -1, -1):
+            if string[:i] == string[:i][::-1]:
+                return string + string[:-i][::-1]
+",passed,True
+HumanEval/11,qwen3:8b,0.56,,compile_ok,,"    result = []
+    for x, y in zip(a, b):
+        result.append('0' if x == y else '1')
+    return ''.join(result)","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/12,qwen3:8b,0.69,,compile_ok,,"if not strings:
+        return None
+    max_len = max(len(s) for s in strings)
+    for s in strings:
+        if len(s) == max_len:
+            return s","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/13,qwen3:8b,0.399,,compile_ok,,"    while b:
+        a, b = b, a % b
+    return abs(a)","
+    while b:
+        a, b = b, a % b
+        return abs(a)
+","
+    while b:
+        a, b = b, a % b
+        return abs(a)
+",failed: ,False
+HumanEval/14,qwen3:8b,0.354,,compile_ok,,"return [string[:i] for i in range(1, len(string) + 1)]","
+    return [string[:i] for i in range(1, len(string) + 1)]
+","
+    return [string[:i] for i in range(1, len(string) + 1)]
+",passed,True
+HumanEval/15,qwen3:8b,0.3,,compile_ok,,return ' '.join(str(i) for i in range(n + 1)),"
+    return ' '.join(str(i) for i in range(n + 1))
+","
+    return ' '.join(str(i) for i in range(n + 1))
+",passed,True
+HumanEval/16,qwen3:8b,0.167,,compile_ok,,return len(set(string.lower())),"
+    return len(set(string.lower()))
+","
+    return len(set(string.lower()))
+",passed,True
+HumanEval/17,qwen3:8b,0.927,,compile_ok,,"    notes = music_string.split()
+    result = []
+    for note in notes:
+        if note == 'o':
+            result.append(4)
+        elif note == 'o|':
+            result.append(2)
+        elif note == '.|':
+            result.append(1)
+    return result","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/18,qwen3:8b,0.845,,compile_ok,,"i = 0
+count = 0
+while i <= len(string) - len(substring):
+    if string[i:i+len(substring)] == substring:
+        count += 1
+        i += 1
+    else:
+        i += 1
+return count","
+    i = 0
+    count = 0
+    while i <= len(string) - len(substring):
+        if string[i:i+len(substring)] == substring:
+            count += 1
+            i += 1
+        else:
+            i += 1
+    return count
+","
+    i = 0
+    count = 0
+    while i <= len(string) - len(substring):
+        if string[i:i+len(substring)] == substring:
+            count += 1
+            i += 1
+        else:
+            i += 1
+    return count
+",passed,True
+HumanEval/19,qwen3:8b,1.296,,compile_ok,,"numbers = numbers.split()
+numeric = {'zero': '0', 'one': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5', 'six': '6', 'seven': '7', 'eight': '8', 'nine': '9'}
+numbers = [numeric[num] for num in numbers]
+numbers = sorted(numbers)
+return ' '.join(numbers)","
+    numbers = numbers.split()
+    numeric = {'zero': '0', 'one': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5', 'six': '6', 'seven': '7', 'eight': '8', 'nine': '9'}
+    numbers = [numeric[num] for num in numbers]
+    numbers = sorted(numbers)
+    return ' '.join(numbers)
+","
+    numbers = numbers.split()
+    numeric = {'zero': '0', 'one': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5', 'six': '6', 'seven': '7', 'eight': '8', 'nine': '9'}
+    numbers = [numeric[num] for num in numbers]
+    numbers = sorted(numbers)
+    return ' '.join(numbers)
+",failed: ,False

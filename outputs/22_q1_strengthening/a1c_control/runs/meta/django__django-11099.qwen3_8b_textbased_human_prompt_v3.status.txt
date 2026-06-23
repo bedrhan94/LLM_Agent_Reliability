@@ -1,0 +1,10 @@
+CONDITION=a1c_control
+INSTANCE_ID=django__django-11099
+MODEL_TAG=qwen3_8b_textbased_human_prompt_v3
+MODEL_NAME=ollama_chat/qwen3:8b
+CONFIG=configs/mini_swebench_ollama_qwen3_8b_textbased_human_prompt_v3.yaml
+START_TIME=2026-06-18T10:36:09+03:00
+RUN_EXIT=124
+END_TIME=2026-06-18T10:49:31+03:00
+RUN_EXIT=124
+END_TIME=2026-06-18T10:51:08+03:00

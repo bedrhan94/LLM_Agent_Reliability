@@ -1,0 +1,14 @@
+{
+  "batch": "batch_01",
+  "total_instances": 10,
+  "completed": 10,
+  "resolved_true": 1,
+  "resolved_false": 9,
+  "patch_candidates_eval_required": 0,
+  "general_success_rate": 0.1,
+  "outcome_counts": {
+    "empty_diff_loop": 8,
+    "patch_produced_interrupted_no_submit": 1,
+    "wrong_file_irrelevant_patch": 1
+  }
+}

@@ -1,0 +1,8 @@
+CONDITION=a1_run2
+INSTANCE_ID=psf__requests-863
+MODEL_TAG=qwen3_8b_human_prompt_v3_run2
+MODEL_NAME=ollama_chat/qwen3:8b
+CONFIG=configs/mini_swebench_ollama_qwen3_8b_human_prompt_v3.yaml
+START_TIME=2026-06-19T05:16:48+03:00
+RUN_EXIT=124
+END_TIME=2026-06-19T05:31:48+03:00

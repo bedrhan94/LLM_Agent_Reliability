@@ -1,0 +1,13 @@
+{
+  "instance_id": "sympy__sympy-11897",
+  "model_tag": "qwen3_8b_human_prompt_v3",
+  "run_exit": "124",
+  "log_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/raw_logs/sympy__sympy-11897.qwen3_8b_human_prompt_v3.log",
+  "traj_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/raw_trajs/sympy__sympy-11897.qwen3_8b_human_prompt_v3.traj.json",
+  "patch_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/patches/sympy__sympy-11897.qwen3_8b_human_prompt_v3.patch",
+  "prediction_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/predictions/sympy__sympy-11897.qwen3_8b_human_prompt_v3.predictions.jsonl",
+  "has_patch": false,
+  "patch_line_count": 0,
+  "has_complete_marker": false,
+  "has_no_tool_warning": true
+}

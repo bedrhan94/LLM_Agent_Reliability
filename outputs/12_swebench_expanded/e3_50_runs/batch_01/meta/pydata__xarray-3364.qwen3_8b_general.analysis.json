@@ -1,0 +1,17 @@
+{
+  "instance_id": "pydata__xarray-3364",
+  "batch": "batch_01",
+  "model_tag": "qwen3_8b_general",
+  "run_exit": "",
+  "log_path": "outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_logs/pydata__xarray-3364.qwen3_8b_general.log",
+  "traj_path": "outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/pydata__xarray-3364.qwen3_8b_general.traj.json",
+  "patch_path": "outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/pydata__xarray-3364.qwen3_8b_general.patch",
+  "prediction_path": "outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/pydata__xarray-3364.qwen3_8b_general.predictions.jsonl",
+  "has_patch": false,
+  "has_complete_marker": false,
+  "has_no_tool_warning": false,
+  "interrupted": false,
+  "general_outcome": "no_patch_produced",
+  "primary_failure_type": "no_patch",
+  "patch_line_count": 0
+}

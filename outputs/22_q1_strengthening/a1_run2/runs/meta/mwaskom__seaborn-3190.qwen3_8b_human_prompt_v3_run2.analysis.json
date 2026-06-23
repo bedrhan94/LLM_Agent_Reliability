@@ -1,0 +1,9 @@
+{
+  "instance_id": "mwaskom__seaborn-3190",
+  "condition": "a1_run2",
+  "model_tag": "qwen3_8b_human_prompt_v3_run2",
+  "has_patch": false,
+  "has_complete_marker": true,
+  "interrupted": true,
+  "patch_lines": 0
+}

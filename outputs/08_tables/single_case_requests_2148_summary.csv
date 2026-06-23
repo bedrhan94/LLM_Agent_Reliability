@@ -1,0 +1,4 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,empty_patch,error,interpretation
+psf__requests-2148,ollama_chat/qwen3:8b,general_prompt,0,0,0,0,1,"General prompt repeatedly failed to produce structured tool calls and did not inspect the repository."
+psf__requests-2148,manual_repaired_requests2148_socket_error_connectionerror_v1,repair_v1,0,0,0,1,0,"First repair targeted a ReadTimeoutError block that did not exist in this older Requests version, resulting in an empty patch."
+psf__requests-2148,manual_repaired_requests2148_socket_error_connectionerror_v2,repair_v2,1,1,0,0,0,"Response.iter_content now catches socket.error during raw streaming and wraps it as requests.exceptions.ConnectionError; SWE-bench passed."

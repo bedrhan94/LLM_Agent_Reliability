@@ -1,0 +1,17 @@
+{
+  "instance_id": "matplotlib__matplotlib-18869",
+  "batch": "batch_01",
+  "manual_repair": "manual_version_info_v1",
+  "resolved": true,
+  "repair_attempts": 1,
+  "run_id": "e3_batch01_matplotlib18869_manual_version_info_v1",
+  "model_name": "e3_manual_repaired_matplotlib_version_info_v1",
+  "copied_files": [
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/e3_manual_repaired_matplotlib_version_info_v1.e3_batch01_matplotlib18869_manual_version_info_v1.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/eval.sh",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/report.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/test_output.txt",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/run_instance.log",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/patch.diff"
+  ]
+}

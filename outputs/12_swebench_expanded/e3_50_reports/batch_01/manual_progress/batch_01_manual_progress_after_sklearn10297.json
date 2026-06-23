@@ -1,0 +1,12 @@
+{
+  "batch": "batch_01",
+  "total_instances": 10,
+  "currently_resolved_true": 4,
+  "currently_resolved_false": 6,
+  "remaining_targeted_repair": 6,
+  "manual_resolved_instances": [
+    "pylint-dev__pylint-5859",
+    "scikit-learn__scikit-learn-10297",
+    "django__django-10924"
+  ]
+}

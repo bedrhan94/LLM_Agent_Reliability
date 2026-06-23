@@ -1,0 +1,8 @@
+CONDITION=a1_run2
+INSTANCE_ID=astropy__astropy-14995
+MODEL_TAG=qwen3_8b_human_prompt_v3_run2
+MODEL_NAME=ollama_chat/qwen3:8b
+CONFIG=configs/mini_swebench_ollama_qwen3_8b_human_prompt_v3.yaml
+START_TIME=2026-06-19T07:51:11+03:00
+RUN_EXIT=124
+END_TIME=2026-06-19T08:06:11+03:00

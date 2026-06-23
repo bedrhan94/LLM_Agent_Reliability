@@ -1,0 +1,13 @@
+diff --git a/sympy/printing/latex.py b/sympy/printing/latex.py
+index 1edc712358..e0203f7bb5 100644
+--- a/sympy/printing/latex.py
++++ b/sympy/printing/latex.py
+@@ -232,6 +232,8 @@ def _needs_mul_brackets(self, expr, first=False, last=False):
+             return True
+         elif expr.is_Relational:
+             return True
++        elif expr.is_Piecewise:
++            return True
+         elif expr.is_Mul:
+             if not first and _coeff_isneg(expr):
+                 return True

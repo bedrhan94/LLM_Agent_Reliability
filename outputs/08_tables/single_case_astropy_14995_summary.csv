@@ -1,0 +1,5 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,empty_patch,error,interpretation
+astropy__astropy-14995,ollama_chat/qwen3:8b,general_prompt,0,0,0,0,1,"General prompt inspected nddata.py but drifted into repository-level setup files and did not locate the arithmetic mask propagation logic."
+astropy__astropy-14995,manual_repaired_astropy14995_nddata_mask_propagation,repair_v1,0,0,0,1,0,"First repair attempt produced an empty patch in the SWE-bench prediction path."
+astropy__astropy-14995,manual_repaired_astropy14995_nddata_mask_propagation_v2,repair_v2,1,0,1,0,0,"Patch was non-empty but introduced an indentation error, causing broad test collection failure."
+astropy__astropy-14995,manual_repaired_astropy14995_nddata_mask_propagation_v3,repair_v3,1,1,0,0,0,"Correctly indented mask propagation logic copied the existing mask when the other operand had no mask and passed SWE-bench."

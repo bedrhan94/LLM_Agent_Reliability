@@ -1,0 +1,8 @@
+run_id,phase,model,protocol,scaffold,instances,target_n,required_for_q1,status,notes
+A0_QWEN3_50,baseline,qwen3:8b,A0_autonomous,mini_swe_agent,same_50,50,yes,pending,A0 must be comparable with A1/A2
+A1_QWEN3_50,single_shot,qwen3:8b,A1_human_prompt,mini_swe_agent,same_50,50,yes,existing_or_partial,Existing A1 should be audited
+A1_QWEN25CODER_50,single_shot,qwen2.5-coder:7b,A1_human_prompt,mini_swe_agent,same_50,50,yes,pending,Second local code model
+AGENTLESS_QWEN3_50,scaffold,qwen3:8b,A1_agentless_style,localize_repair_validate,same_50,50,yes,pending,Simple localization-repair-validation scaffold
+AGENTLESS_QWEN25CODER_50,scaffold,qwen2.5-coder:7b,A1_agentless_style,localize_repair_validate,same_50,50,yes,pending,Scaffold robustness across model
+A2_COSTED_QWEN3_50,HITL,qwen3:8b,A2_costed_HITL,failure_guided_repair,same_50,50,yes,needs_logging,Must add human minutes/interventions/model calls
+A2_COSTED_QWEN25CODER_20,HITL,qwen2.5-coder:7b,A2_costed_HITL,failure_guided_repair,representative_20,20,optional,pending,Only if time allows

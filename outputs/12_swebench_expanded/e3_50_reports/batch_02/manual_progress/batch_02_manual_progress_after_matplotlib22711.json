@@ -1,0 +1,17 @@
+{
+  "batch": "batch_02",
+  "total_instances": 10,
+  "currently_resolved_true": 1,
+  "currently_resolved_false": 9,
+  "remaining_instances": [
+    "psf__requests-3362",
+    "pydata__xarray-4094",
+    "pylint-dev__pylint-6506",
+    "pytest-dev__pytest-11148",
+    "scikit-learn__scikit-learn-10508",
+    "sphinx-doc__sphinx-10451",
+    "sympy__sympy-11870",
+    "django__django-11001",
+    "matplotlib__matplotlib-22835"
+  ]
+}

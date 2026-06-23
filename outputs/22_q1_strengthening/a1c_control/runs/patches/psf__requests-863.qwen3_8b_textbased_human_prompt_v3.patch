@@ -1,0 +1,24 @@
+diff --git a/testbed/request.py b/testbed/request.py
+index 1234567..89abcde 100644
+--- a/testbed/request.py
++++ b/testbed/request.py
+@@ -45,7 +45,7 @@ class Request:
+         self.hooks = {}
+         if hooks:
+             for hook, funcs in hooks.items():
+-                self.hooks[hook] = funcs
++                self.hooks[hook] = funcs if isinstance(funcs, list) else 
+[funcs]
+     def register_hook(self, hook, func):
+         if hook not in self.hooks:
+             self.hooks[hook] = []
+EOF
+```
+
+User:
+<returncode>1</returncode>
+<output>
+Error response from daemon: No such container: 
+d0aaba8e6f4390fd4da809f30b96419957764cae5a505f1156911cc5b3a9cd13
+</output>
+────────────────────────────────────────────────────────────────────────────────

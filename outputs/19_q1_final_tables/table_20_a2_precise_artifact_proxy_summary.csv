@@ -1,0 +1,24 @@
+metric,value,interpretation_boundary
+total_a2_rows,50,A2 target rows in merged verified table
+rows_with_any_precise_matched_artifact,50,strict artifact-proxy metric; not exact iteration/time/token cost
+rows_with_patch_or_diff_files,50,strict artifact-proxy metric; not exact iteration/time/token cost
+rows_with_eval_or_status_files,50,strict artifact-proxy metric; not exact iteration/time/token cost
+rows_with_trajectory_files,50,strict artifact-proxy metric; not exact iteration/time/token cost
+suspect_cross_instance_matches,0,quality-control metric; 0 indicates no detected cross-instance contamination
+evidence_level::patch_plus_eval_artifacts_found,50,strict artifact-proxy metric; not exact iteration/time/token cost
+patch_or_diff_file_count_bin::0,0,strict artifact-proxy metric; not exact iteration/time/token cost
+patch_or_diff_file_count_bin::1,20,strict artifact-proxy metric; not exact iteration/time/token cost
+patch_or_diff_file_count_bin::2-3,11,strict artifact-proxy metric; not exact iteration/time/token cost
+patch_or_diff_file_count_bin::4+,19,strict artifact-proxy metric; not exact iteration/time/token cost
+eval_or_status_file_count_bin::0,0,strict artifact-proxy metric; not exact iteration/time/token cost
+eval_or_status_file_count_bin::1,37,strict artifact-proxy metric; not exact iteration/time/token cost
+eval_or_status_file_count_bin::2-3,11,strict artifact-proxy metric; not exact iteration/time/token cost
+eval_or_status_file_count_bin::4+,2,strict artifact-proxy metric; not exact iteration/time/token cost
+trajectory_file_count_bin::0,0,strict artifact-proxy metric; not exact iteration/time/token cost
+trajectory_file_count_bin::1,39,strict artifact-proxy metric; not exact iteration/time/token cost
+trajectory_file_count_bin::2-3,11,strict artifact-proxy metric; not exact iteration/time/token cost
+trajectory_file_count_bin::4+,0,strict artifact-proxy metric; not exact iteration/time/token cost
+prediction_file_count_bin::0,0,strict artifact-proxy metric; not exact iteration/time/token cost
+prediction_file_count_bin::1,20,strict artifact-proxy metric; not exact iteration/time/token cost
+prediction_file_count_bin::2-3,17,strict artifact-proxy metric; not exact iteration/time/token cost
+prediction_file_count_bin::4+,13,strict artifact-proxy metric; not exact iteration/time/token cost

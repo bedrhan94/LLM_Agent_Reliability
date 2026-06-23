@@ -1,0 +1,11 @@
+INSTANCE_ID=django__django-10914
+START_TIME=2026-05-10T13:40:33+03:00
+LOG_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_logs/django__django-10914.qwen3_8b_general.log
+TRAJ_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/django__django-10914.qwen3_8b_general.traj.json
+Cleaning old minisweagent containers...
+Running mini-extra swebench-single...
+RUN_EXIT=1
+END_TIME=2026-05-10T13:42:24+03:00
+DEFAULT_TRAJ_NOT_FOUND=/home/user/.config/mini-swe-agent/last_mini_run.traj.json
+Recent traj files:
+/home/user/.config/mini-swe-agent/last_swebench_single_run.traj.json

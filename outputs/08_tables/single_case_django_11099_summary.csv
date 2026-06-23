@@ -1,0 +1,4 @@
+case_id,model,patch_type,completed,resolved,unresolved,error,interpretation
+django__django-11099,openrouter/google/gemini-2.5-flash,agent_failed_loop,0,0,0,1,"Agent identified the regex anchoring issue but entered a repetitive edit loop due to escaping/backslash handling and stopped after credit exhaustion."
+django__django-11099,manual_repaired_regex_anchor,manual_repaired_patch_v1,0,0,0,1,"The intended fix was correct, but the manually written patch was malformed and failed to apply."
+django__django-11099,manual_repaired_regex_anchor_v2,manual_repaired_patch_v2,1,1,0,0,"A valid unified diff changed ^...$ anchors to \\A...\\Z and passed SWE-bench."

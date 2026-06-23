@@ -1,0 +1,4 @@
+condition,model_tag,n_total,n_patch,patch_pct,n_resolved,resolved_pct,n_timeout,timeout_pct,n_complete
+a1_run2,qwen3_8b_human_prompt_v3_run2,50,10,20.0,0,0.0,49,98.0,50
+a1b_run2,qwen25coder_7b_human_prompt_v3_run2,50,2,4.0,0,0.0,36,72.0,50
+a1c_control,qwen3_8b_textbased_human_prompt_v3,50,7,14.0,0,0.0,49,98.0,50

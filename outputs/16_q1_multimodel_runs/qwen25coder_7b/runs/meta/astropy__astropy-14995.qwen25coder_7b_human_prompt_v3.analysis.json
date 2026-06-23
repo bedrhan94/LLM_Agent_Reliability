@@ -1,0 +1,14 @@
+{
+  "instance_id": "astropy__astropy-14995",
+  "model_tag": "qwen25coder_7b_human_prompt_v3",
+  "run_exit": "124",
+  "has_patch": false,
+  "has_complete_marker": false,
+  "has_no_tool_warning": false,
+  "interrupted": true,
+  "patch_line_count": 0,
+  "log_path": "outputs/16_q1_multimodel_runs/qwen25coder_7b/runs/raw_logs/astropy__astropy-14995.qwen25coder_7b_human_prompt_v3.log",
+  "traj_path": "outputs/16_q1_multimodel_runs/qwen25coder_7b/runs/raw_trajs/astropy__astropy-14995.qwen25coder_7b_human_prompt_v3.traj.json",
+  "patch_path": "outputs/16_q1_multimodel_runs/qwen25coder_7b/runs/patches/astropy__astropy-14995.qwen25coder_7b_human_prompt_v3.patch",
+  "prediction_path": "outputs/16_q1_multimodel_runs/qwen25coder_7b/runs/predictions/astropy__astropy-14995.qwen25coder_7b_human_prompt_v3.predictions.jsonl"
+}

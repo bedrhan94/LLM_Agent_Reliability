@@ -1,0 +1,11 @@
+pilot_order,instance_id,repository,provenance_block,patch_provenance_status,proxy_patch_or_diff_count,proxy_eval_or_status_count,proxy_trajectory_count,proxy_prediction_count,selection_note
+1,mwaskom__seaborn-3010,mwaskom,pilot20_manual_targeted_repairs,,1,1,1,1,pilot20 provenance block selected for budgeted rerun pilot
+2,mwaskom__seaborn-3407,mwaskom,pilot20_manual_targeted_repairs,,1,1,1,1,pilot20 provenance block selected for budgeted rerun pilot
+3,astropy__astropy-6938,astropy,pilot20_manual_targeted_repairs,,1,1,1,1,pilot20 provenance block selected for budgeted rerun pilot
+4,matplotlib__matplotlib-25498,matplotlib,pilot20_manual_targeted_repairs,,1,1,1,1,pilot20 provenance block selected for budgeted rerun pilot
+5,astropy__astropy-7746,astropy,pilot20_manual_targeted_repairs,,1,1,1,1,pilot20 provenance block selected for budgeted rerun pilot
+6,pydata__xarray-4248,pydata,expanded30_e3_batches_01_03,,4,1,1,4,expanded30/E3 provenance block selected for budgeted rerun pilot
+7,pylint-dev__pylint-7080,pylint-dev,expanded30_e3_batches_01_03,,3,1,1,2,expanded30/E3 provenance block selected for budgeted rerun pilot
+8,psf__requests-2674,psf,expanded30_e3_batches_01_03,,4,2,2,4,expanded30/E3 provenance block selected for budgeted rerun pilot
+9,sphinx-doc__sphinx-11445,sphinx-doc,expanded30_e3_batches_01_03,,2,1,1,2,expanded30/E3 provenance block selected for budgeted rerun pilot
+10,matplotlib__matplotlib-22835,matplotlib,expanded30_e3_batches_01_03,,3,1,1,3,expanded30/E3 provenance block selected for budgeted rerun pilot

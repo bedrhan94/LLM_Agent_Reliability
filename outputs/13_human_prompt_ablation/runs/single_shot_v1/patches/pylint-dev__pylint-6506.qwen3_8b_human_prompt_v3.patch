@@ -1,0 +1,20 @@
+diff --git a/config_initialization.py 
+b/config_initialization.py
+index 1234567..89abcde 100644
+--- a/config_initialization.py
++++ b/config_initialization.py
+@@ -85,7 +85,12 @@ def _config_initialization(args):
+     if unrecognized_options:
+         raise _UnrecognizedOptionError(options=unrecognized_options)
+
++    if args.help:
++        print("Usage: pylint [OPTIONS] [FILE]...")
++        print("Try 'pylint --help' for more information.")
++        sys.exit(0)
++
+     if unrecognized_options:
+-        raise _UnrecognizedOptionError(options=unrecognized_options)
++        print(f"error: unrecognized arguments: {" ".join(unrecognized_options)}")
++        print("Try 'pylint --help' for more information.")
++        sys.exit(1)```
+Tool:<returncode>128</returncode><output>fatal: ambiguous argument 'config_initialization.py': unknown revision or pathnot in the working tree.Use '--' to separate paths from revisions, like this:'git <command> [<revision>...] -- [<file>...]'

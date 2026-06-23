@@ -1,0 +1,4 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,error,interpretation
+matplotlib__matplotlib-23476,ollama_chat/qwen3:8b,general_prompt,0,0,0,1,"General prompt found likely files but entered empty git diff / wrong-path loop without producing a valid patch."
+matplotlib__matplotlib-23476,manual_repaired_mpl23476_original_dpi,repair_v1,1,0,1,0,"Preserving _original_dpi in FigureCanvasBase did not fix the target test because pickled _dpi still contained the scaled DPI."
+matplotlib__matplotlib-23476,manual_repaired_mpl23476_original_dpi_v2,repair_v2,1,1,0,0,"Writing _original_dpi into the pickle state _dpi field in Figure.__getstate__ passed SWE-bench."

@@ -1,0 +1,9 @@
+INSTANCE_ID=pytest-dev__pytest-11143
+START_TIME=2026-05-10T17:34:31+03:00
+LOG_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_logs/pytest-dev__pytest-11143.qwen3_8b_general.log
+TRAJ_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/pytest-dev__pytest-11143.qwen3_8b_general.traj.json
+RUN_TIMEOUT_SECONDS=900
+Cleaning old minisweagent containers...
+Running mini-extra swebench-single...
+RUN_EXIT=1
+END_TIME=2026-05-10T17:40:59+03:00

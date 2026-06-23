@@ -1,0 +1,98 @@
+diff --git a/xarray/core/concat.py b/xarray/core/concat.py
+index ecae2566..dcfc79d3 100644
+--- a/xarray/core/concat.py
++++ b/xarray/core/concat.py
+@@ -1,3 +1,4 @@
++import numpy as np
+ import pandas as pd
+ 
+ from . import dtypes, utils
+@@ -211,9 +212,14 @@ def _calc_concat_over(datasets, dim, dim_names, data_vars, coords, compat):
+                             equals[k] = True
+ 
+             elif opt == "all":
+-                concat_over.update(
+-                    set(getattr(datasets[0], subset)) - set(datasets[0].dims)
+-                )
++                if subset == "data_vars":
++                    concat_over.update(
++                        set().union(*(set(ds.data_vars) for ds in datasets))
++                    )
++                else:
++                    concat_over.update(
++                        set(getattr(datasets[0], subset)) - set(datasets[0].dims)
++                    )
+             elif opt == "minimal":
+                 pass
+             else:
+@@ -354,12 +360,35 @@ def _dataset_concat(
+                 var = var.set_dims(common_dims, common_shape)
+             yield var
+ 
++    def get_vars_for_concat(name):
++        if name in coord_names:
++            return [ds.variables[name] for ds in datasets]
++
++        try:
++            template = next(ds.variables[name] for ds in datasets if name in ds.variables)
++        except StopIteration:
++            raise ValueError("%r is not present in any dataset." % name)
++
++        vars = []
++        for ds, dim_len in zip(datasets, concat_dim_lengths):
++            if name in ds.variables:
++                vars.append(ds.variables[name])
++            else:
++                shape = tuple(ds.dims.get(d, dims_sizes.get(d, dim_len)) for d in template.dims)
++                if fill_value is dtypes.NA:
++                    dtype, missing_fill_value = dtypes.maybe_promote(template.dtype)
++                else:
++                    dtype, missing_fill_value = None, fill_value
++                data = np.full(shape, missing_fill_value, dtype=dtype)
++                vars.append(Variable(template.dims, data, template.attrs, template.encoding))
++        return vars
++
+     # stack up each variable to fill-out the dataset (in order)
+     # n.b. this loop preserves variable order, needed for groupby.
+-    for k in datasets[0].variables:
++    for k in dict.fromkeys(var for ds in datasets for var in ds.variables):
+         if k in concat_over:
+             try:
+-                vars = ensure_common_dims([ds.variables[k] for ds in datasets])
++                vars = ensure_common_dims(get_vars_for_concat(k))
+             except KeyError:
+                 raise ValueError("%r is not present in all datasets." % k)
+             combined = concat_vars(vars, dim, positions)
+diff --git a/xarray/tests/test_concat.py b/xarray/tests/test_concat.py
+index c7af0fc9..200196ad 100644
+--- a/xarray/tests/test_concat.py
++++ b/xarray/tests/test_concat.py
+@@ -151,6 +151,28 @@ class TestConcatDataset:
+         actual = concat(split_data[::-1], "dim1")
+         assert_identical(data, actual)
+ 
++    def test_concat_missing_data_vars(self):
++        ds1 = Dataset({"a": ("x", [1])})
++        ds2 = Dataset({"b": ("x", [2])})
++
++        actual = concat([ds1, ds2], dim="x")
++        expected = Dataset(
++            {
++                "a": ("x", [1.0, np.nan]),
++                "b": ("x", [np.nan, 2.0]),
++            }
++        )
++        assert_equal(actual, expected)
++
++        actual = concat([ds1, ds2], dim="x", fill_value=-1)
++        expected = Dataset(
++            {
++                "a": ("x", [1, -1]),
++                "b": ("x", [-1, 2]),
++            }
++        )
++        assert_equal(actual, expected)
++
+     def test_concat_autoalign(self):
+         ds1 = Dataset({"foo": DataArray([1, 2], coords=[("x", [1, 2])])})
+         ds2 = Dataset({"foo": DataArray([1, 2], coords=[("x", [1, 3])])})

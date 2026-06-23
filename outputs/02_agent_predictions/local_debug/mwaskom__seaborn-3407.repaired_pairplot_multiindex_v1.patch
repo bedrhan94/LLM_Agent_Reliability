@@ -1,0 +1,16 @@
+diff --git a/seaborn/axisgrid.py b/seaborn/axisgrid.py
+index 75349099..cb8ed2f3 100644
+--- a/seaborn/axisgrid.py
++++ b/seaborn/axisgrid.py
+@@ -1487,9 +1487,9 @@ class PairGrid(Grid):
+             else:
+                 plt.sca(ax)
+ 
+-            vector = self.data[var]
++            vector = self.data.loc[:, var]
+             if self._hue_var is not None:
+-                hue = self.data[self._hue_var]
++                hue = self.data.loc[:, self._hue_var]
+             else:
+                 hue = None
+ 

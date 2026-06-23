@@ -1,0 +1,3 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,empty_patch,error,interpretation
+psf__requests-2317,ollama_chat/qwen3:8b,general_prompt,0,0,0,0,1,"General prompt initially failed structured tool-call behavior, then found requests/sessions.py and requests/utils.py but entered an empty git diff loop without producing a valid patch."
+psf__requests-2317,manual_repaired_requests2317_bytes_method_native_string_v1,repair_v1,1,1,0,0,0,"Changed method conversion from builtin_str(method) to to_native_string(method), preventing bytes methods such as b'GET' from becoming the literal string b'GET'; SWE-bench passed."

@@ -1,0 +1,5 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,empty_patch,error,interpretation
+mwaskom__seaborn-3190,ollama_chat/qwen3:8b,general_prompt,0,0,0,0,1,"General prompt performed shallow repository inspection and then entered an empty diff loop without producing a valid patch."
+mwaskom__seaborn-3190,manual_repaired_seaborn3190_boolean_color_mapping_v1,repair_v1,1,0,1,0,0,"Changing the generic Property.default_scale boolean behavior did not solve the target failure; boolean interval scaling still failed."
+mwaskom__seaborn-3190,manual_repaired_seaborn3190_boolean_color_mapping_v2,repair_v2,0,0,0,1,0,"Second attempt did not apply a patch, producing an empty patch path."
+mwaskom__seaborn-3190,manual_repaired_seaborn3190_boolean_color_mapping_v3,repair_v3,1,1,0,0,0,"Continuous scale normalization now casts boolean vmin/vmax to float before subtraction; SWE-bench passed."

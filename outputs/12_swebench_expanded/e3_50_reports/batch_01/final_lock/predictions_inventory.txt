@@ -1,0 +1,10 @@
+outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/django__django-10914.qwen3_8b_general.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/django__django-10924.qwen3_8b_general.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/matplotlib__matplotlib-18869.qwen3_8b_general.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/psf__requests-2674.qwen3_8b_general.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/pydata__xarray-3364.qwen3_8b_general.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/pylint-dev__pylint-5859.qwen3_8b_general.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/pytest-dev__pytest-11143.qwen3_8b_general.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/scikit-learn__scikit-learn-10297.qwen3_8b_general.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/sphinx-doc__sphinx-10325.qwen3_8b_general.predictions.jsonl
+outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/sympy__sympy-11400.qwen3_8b_general.predictions.jsonl

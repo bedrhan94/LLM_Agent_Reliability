@@ -1,0 +1,20 @@
+{"task_id": "HumanEval/0", "completion": "\n    for i in range(len(numbers)):\n        for j in range(i + 1, len(numbers)):\n            if abs(numbers[i] - numbers[j]) < threshold:\n                return True\n        return False\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/1", "completion": "\n    pass\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/2", "completion": "\n    return number - int(number)\n", "result": "passed", "passed": true}
+{"task_id": "HumanEval/3", "completion": "\n    pass\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/4", "completion": "\n    pass\n", "result": "failed: unsupported operand type(s) for -: 'NoneType' and 'float'", "passed": false}
+{"task_id": "HumanEval/5", "completion": "\n    numbers = [n for i, n in enumerate(numbers) if i == 0 or numbers[i - 1] != numbers[i]]\n    result = []\n    for i, num in enumerate(numbers):\n        result.append(num)\n        if i < len(numbers) - 1:\n            result.append(delimeter)\n    return result\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/6", "completion": "\n    def parse_nested_parens(paren_string: str) -> List[int]:\n        return [max(count) for group in paren_string.split() if (count := [0]) and all((count.append(count[-1] + 1) or count) for _ in group if _ == '(') and all((count.append(count[-1] - 1) or count) for _ in group if _ == ')')]\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/7", "completion": "\n    return [s for s in strings if substring in s]\n", "result": "passed", "passed": true}
+{"task_id": "HumanEval/8", "completion": "\n    sum_product = lambda numbers: (sum(numbers), 1 if not numbers else eval('*'.join(map(str, numbers))))\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/9", "completion": "\n    pass\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/10", "completion": "\n    for i in range(len(string), -1, -1):\n            if string[:i] == string[:i][::-1]:\n                return string + string[:-i][::-1]\n", "result": "passed", "passed": true}
+{"task_id": "HumanEval/11", "completion": "\n    pass\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/12", "completion": "\n    pass\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/13", "completion": "\n    while b:\n        a, b = b, a % b\n        return abs(a)\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/14", "completion": "\n    return [string[:i] for i in range(1, len(string) + 1)]\n", "result": "passed", "passed": true}
+{"task_id": "HumanEval/15", "completion": "\n    return ' '.join(str(i) for i in range(n + 1))\n", "result": "passed", "passed": true}
+{"task_id": "HumanEval/16", "completion": "\n    return len(set(string.lower()))\n", "result": "passed", "passed": true}
+{"task_id": "HumanEval/17", "completion": "\n    pass\n", "result": "failed: ", "passed": false}
+{"task_id": "HumanEval/18", "completion": "\n    i = 0\n    count = 0\n    while i <= len(string) - len(substring):\n        if string[i:i+len(substring)] == substring:\n            count += 1\n            i += 1\n        else:\n            i += 1\n    return count\n", "result": "passed", "passed": true}
+{"task_id": "HumanEval/19", "completion": "\n    numbers = numbers.split()\n    numeric = {'zero': '0', 'one': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5', 'six': '6', 'seven': '7', 'eight': '8', 'nine': '9'}\n    numbers = [numeric[num] for num in numbers]\n    numbers = sorted(numbers)\n    return ' '.join(numbers)\n", "result": "failed: ", "passed": false}

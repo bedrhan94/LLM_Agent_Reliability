@@ -1,0 +1,25 @@
+diff --git a/requests/sessions.py b/requests/sessions.py
+index 1234567..89abcde 100644
+--- a/requests/sessions.py
++++ b/requests/sessions.py
+@@ -123,7 +123,7 @@ class Session(object):
+             method = method.upper(),
+             url = url,
+             headers = headers,
+-            files = files,
++            files = files.decode('utf-8') if isinstance(files, bytes) else 
+files,
+             data = data or {},
+EOF
+```
+
+After applying the patch, you can run the relevant local test(s) to see if the 
+issue is resolved. If not, you may need to further inspect and edit the source 
+file.
+
+User:
+<returncode>128</returncode>
+<output>
+error: corrupt patch at line 12
+</output>
+────────────────────────────────────────────────────────────────────────────────

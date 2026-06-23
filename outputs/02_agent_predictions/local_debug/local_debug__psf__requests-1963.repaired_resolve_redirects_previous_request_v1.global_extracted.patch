@@ -1,0 +1,16 @@
+diff --git a/requests/sessions.py b/requests/sessions.py
+index 425db22c..5875d5ce 100644
+--- a/requests/sessions.py
++++ b/requests/sessions.py
+@@ -180,6 +180,11 @@ class SessionRedirectMixin(object):
+ 
+             extract_cookies_to_jar(self.cookies, prepared_request, resp.raw)
+ 
++            # Use the last prepared request as the basis for the next
++            # redirect so that method changes from intermediate redirects
++            # are preserved.
++            req = prepared_request
++
+             i += 1
+             yield resp
+ 

@@ -1,0 +1,333 @@
+# Focused Q1 Existing Artifact Audit
+
+Project root: `/home/user/llm_agent_reliability`
+
+## File counts
+- csv: 68
+- json: 200
+- jsonl: 129
+- other: 101
+- patch: 156
+- text: 139
+
+## Key files detected
+- `docs/q1_expansion/failure_taxonomy_codebook.md`
+- `outputs/09_final_pilot_lock/_final_summary/pilot20_unique_resolved_summary.csv`
+- `outputs/09_final_pilot_lock/_final_summary/pilot20_unique_resolved_summary.md`
+- `outputs/09_final_pilot_lock/all_eval_reports_summary_fixed.csv`
+- `outputs/09_final_pilot_lock/eval_report_inventory.txt`
+- `outputs/09_final_pilot_lock/final_20_instance_status.md`
+- `outputs/09_final_pilot_lock/patch_files_inventory.txt`
+- `outputs/09_final_pilot_lock/pilot_case_summary.csv`
+- `outputs/09_final_pilot_lock/prediction_files_inventory.txt`
+- `outputs/09_final_pilot_lock/reliability_score_measured_v2_fixed.csv`
+- `outputs/09_final_pilot_lock/reliability_score_v2_definitions.md`
+- `outputs/12_swebench_expanded/e3_50_plan/e3_batch_plan_summary.md`
+- `outputs/12_swebench_expanded/e3_50_plan/e3_manifest_summary.md`
+- `outputs/12_swebench_expanded/e3_50_plan/e3_manifest_summary_balanced.md`
+- `outputs/12_swebench_expanded/e3_50_plan/e3_next30_instance_ids.txt`
+- `outputs/12_swebench_expanded/e3_50_plan/e3_next30_instance_ids_balanced.txt`
+- `outputs/12_swebench_expanded/e3_50_plan/e3_next30_naive_first30_django_only.csv`
+- `outputs/12_swebench_expanded/e3_50_plan/e3_next30_selected_instances.csv`
+- `outputs/12_swebench_expanded/e3_50_plan/e3_next30_selected_instances_balanced.csv`
+- `outputs/12_swebench_expanded/e3_50_plan/e3_target50_manifest.csv`
+- `outputs/12_swebench_expanded/e3_50_plan/e3_target50_manifest_balanced.csv`
+- `outputs/12_swebench_expanded/e3_50_plan/swebench_lite_test_all_instances.csv`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/batch_01_general_final_lock.zip`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/e3_eval_registration_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/e3_qwen3_8b_general.e3_batch01_django10914_qwen3_general.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10914/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10924/e3_manual_repaired_filepath_callable_v1.e3_batch01_django10924_manual_filepath_callable_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10924/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10924/manual_repair_registration_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10924/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10924/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10924/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/django__django-10924/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/bad_artifacts_inventory.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_final_report.md`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_final_status.csv`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_final_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_general_outcome_counts.csv`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_resolved_counts.csv`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_status_counts.csv`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/meta_inventory.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/patches_inventory.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/predictions_inventory.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/raw_logs_inventory.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/raw_trajs_inventory.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_report/batch_01_final_report.md`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_report/batch_01_final_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_manual_progress_after_django10924.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_manual_progress_after_matplotlib18869.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_manual_progress_after_pylint5859.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_manual_progress_after_pytest11143.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_manual_progress_after_sklearn10297.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_manual_progress_after_sphinx10325.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_manual_progress_after_sympy11400.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_manual_progress_after_xarray3364.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_manual_progress_complete.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_tracker_after_django10924.csv`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/e3_manual_repaired_matplotlib_version_info_v1.e3_batch01_matplotlib18869_manual_version_info_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/manual_repair_registration_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/matplotlib__matplotlib-18869/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/psf__requests-2674/e3_manual_repaired_requests2674_urllib3_exception_wrapping_v5.e3_batch01_requests2674_manual_urllib3_exception_wrapping_v5.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pydata__xarray-3364/e3_manual_repaired_xarray_concat_missing_data_vars_v11.e3_batch01_xarray3364_manual_concat_missing_data_vars_v11.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/e3_manual_repaired_pylint_notes_punctuation_v1.e3_batch01_pylint5859_manual_notes_punctuation_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/manual_repair_registration_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/e3_manual_repaired_pytest_rewrite_numeric_first_expr_v1.e3_batch01_pytest11143_manual_rewrite_numeric_first_expr_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/manual_repair_registration_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/e3_manual_repaired_sklearn_ridgeclassifiercv_store_cv_values_v1.e3_batch01_sklearn10297_manual_ridgeclassifiercv_store_cv_values_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/manual_repair_registration_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sphinx-doc__sphinx-10325/e3_manual_repaired_sphinx_inherited_members_multi_class_v1.e3_batch01_sphinx10325_manual_inherited_members_multi_class_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sphinx-doc__sphinx-10325/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sphinx-doc__sphinx-10325/manual_repair_registration_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sphinx-doc__sphinx-10325/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sphinx-doc__sphinx-10325/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sphinx-doc__sphinx-10325/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sphinx-doc__sphinx-10325/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/e3_manual_repaired_sympy_ccode_sinc_v4.e3_batch01_sympy11400_manual_ccode_sinc_v4.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/manual_repair_registration_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v1_unresolved/e3_manual_repaired_sympy_ccode_sinc_v1.e3_batch01_sympy11400_manual_ccode_sinc_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v1_unresolved/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v1_unresolved/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v1_unresolved/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v1_unresolved/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v1_unresolved/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v2_unresolved/e3_manual_repaired_sympy_ccode_sinc_v2.e3_batch01_sympy11400_manual_ccode_sinc_v2.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v2_unresolved/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v2_unresolved/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v2_unresolved/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v2_unresolved/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v2_unresolved/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v3_unresolved/e3_manual_repaired_sympy_ccode_sinc_v3.e3_batch01_sympy11400_manual_ccode_sinc_v3.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v3_unresolved/eval.sh`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v3_unresolved/patch.diff`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v3_unresolved/report.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v3_unresolved/run_instance.log`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/v3_unresolved/test_output.txt`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/batch_02_selection_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/django__django-11001/e3_manual_repaired_django11001_multiline_order_by_dedup_v3.e3_batch02_django11001_manual_multiline_order_by_dedup_v3.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/final_report/batch_02_final_report.md`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/final_report/batch_02_final_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/manual_progress/batch_02_manual_progress_after_django11001.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/manual_progress/batch_02_manual_progress_after_matplotlib22711.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/manual_progress/batch_02_manual_progress_after_pylint6506.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/manual_progress/batch_02_manual_progress_after_pytest11148.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/manual_progress/batch_02_manual_progress_after_requests3362.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/manual_progress/batch_02_manual_progress_after_sklearn10508.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/manual_progress/batch_02_manual_progress_after_sphinx10451.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/manual_progress/batch_02_manual_progress_after_sympy11870.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/manual_progress/batch_02_manual_progress_after_xarray4094.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/matplotlib__matplotlib-22711/e3_manual_repaired_matplotlib22711_rangeslider_handles_v4.e3_batch02_matplotlib22711_manual_rangeslider_handles_v4.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/matplotlib__matplotlib-22835/e3_manual_repaired_matplotlib22835_boundarynorm_format_cursor_data_v3.e3_batch02_matplotlib22835_manual_boundarynorm_format_cursor_data_v3.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/psf__requests-3362/e3_manual_repaired_requests3362_json_iter_content_unicode_v3.e3_batch02_requests3362_manual_json_iter_content_unicode_v3.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/pydata__xarray-4094/e3_manual_repaired_xarray4094_to_unstacked_dataset_single_dim_v1.e3_batch02_xarray4094_manual_to_unstacked_dataset_single_dim_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/pylint-dev__pylint-6506/e3_manual_repaired_pylint6506_no_traceback_unrecognized_option_v4.e3_batch02_pylint6506_manual_no_traceback_unrecognized_option_v4.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/pytest-dev__pytest-11148/e3_manual_repaired_pytest11148_importlib_reuse_existing_module_v1.e3_batch02_pytest11148_manual_importlib_reuse_existing_module_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/scikit-learn__scikit-learn-10508/e3_manual_repaired_sklearn10508_label_encoder_empty_transform_inverse_v5.e3_batch02_sklearn10508_manual_label_encoder_empty_transform_inverse_v5.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/sphinx-doc__sphinx-10451/e3_manual_repaired_sphinx10451_starargs_typehints_no_duplicate_v3.e3_batch02_sphinx10451_manual_starargs_typehints_no_duplicate_v3.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_02/sympy__sympy-11870/e3_manual_repaired_sympy11870_sinc_rewrite_piecewise_v5.e3_batch02_sympy11870_manual_sinc_rewrite_piecewise_v5.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/_final_summary/batch_03_final_summary.csv`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/_final_summary/batch_03_final_summary.md`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/django__django-11019/e3_manual_repaired_django11019_manual_media_merge_topological_v3_warning_message.e3_batch_03_django11019_manual_media_merge_topological_v3_warning_message.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/final_report/batch_03_final_report.md`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/final_report/batch_03_final_summary.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/matplotlib__matplotlib-23299/e3_manual_repaired_matplotlib23299_manual_rc_context_no_backend_reset_v1b.e3_batch_03_matplotlib23299_manual_rc_context_no_backend_reset_v1b.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/psf__requests-863/e3_manual_repaired_requests863_manual_register_hook_list_values_v2b.e3_batch_03_requests863_manual_register_hook_list_values_v2b.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/pydata__xarray-4248/e3_manual_repaired_xarray4248_manual_dataset_repr_units_custom_inline_v2.e3_batch_03_xarray4248_manual_dataset_repr_units_custom_inline_v2.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/pydata__xarray-4493/e3_manual_repaired_xarray4493_manual_dataarray_tuple_syntax_warning_v1c.e3_batch_03_xarray4493_manual_dataarray_tuple_syntax_warning_v1c.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/pylint-dev__pylint-7080/e3_manual_repaired_pylint7080_manual_recursive_ignore_paths_v1.e3_batch_03_pylint7080_manual_recursive_ignore_paths_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/pytest-dev__pytest-5103/e3_manual_repaired_pytest5103_manual_top_level_all_unroll_v1.e3_batch_03_pytest5103_manual_top_level_all_unroll_v1.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/scikit-learn__scikit-learn-10949/e3_manual_repaired_sklearn10949_manual_dataframe_warn_on_dtype_v4_mixed.e3_batch_03_sklearn10949_manual_dataframe_warn_on_dtype_v4_mixed.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/sphinx-doc__sphinx-11445/e3_manual_repaired_sphinx11445_manual_prepend_prolog_role_section_title_v1b.e3_batch_03_sphinx11445_manual_prepend_prolog_role_section_title_v1b.json`
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/sympy__sympy-11897/e3_manual_repaired_sympy11897_manual_latex_piecewise_mul_brackets_v1d.e3_batch_03_sympy11897_manual_latex_piecewise_mul_brackets_v1d.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/00_cli_probe/general_config.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/00_cli_probe/old_traj_structure.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/00_cli_probe/probe.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/00_cli_probe/run_help.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/matplotlib__matplotlib-18869.qwen3_8b_general.stale_wrong_instance.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/matplotlib__matplotlib-18869.qwen3_8b_general.stale_wrong_instance.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/sphinx-doc__sphinx-10325.bad_or_irrelevant.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/sphinx-doc__sphinx-10325.bad_or_irrelevant.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/sphinx-doc__sphinx-10325.wrong_file_tox_ini.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/bad_artifacts/sphinx-doc__sphinx-10325.wrong_file_tox_ini.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/batch_01_instance_ids.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/batch_01_manifest.csv`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/django__django-10924.manual_filepath_callable_v1.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/matplotlib__matplotlib-18869.manual_version_info_v1.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/psf__requests-2674.manual_urllib3_exception_wrapping_v4.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/psf__requests-2674.manual_urllib3_exception_wrapping_v5.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/pydata__xarray-3364.manual_concat_missing_data_vars_v10.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/pydata__xarray-3364.manual_concat_missing_data_vars_v11.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/pydata__xarray-3364.manual_concat_missing_data_vars_v2.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/pydata__xarray-3364.manual_concat_missing_data_vars_v7.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/pydata__xarray-3364.manual_concat_missing_data_vars_v8.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/pydata__xarray-3364.manual_concat_missing_data_vars_v9.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/pylint-dev__pylint-5859.manual_notes_punctuation_v1.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/pytest-dev__pytest-11143.manual_rewrite_numeric_first_expr_v1.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/scikit-learn__scikit-learn-10297.manual_ridgeclassifiercv_store_cv_values_v1.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/sphinx-doc__sphinx-10325.manual_inherited_members_multi_class_v1.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/sympy__sympy-11400.manual_ccode_sinc_v1.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/sympy__sympy-11400.manual_ccode_sinc_v2.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/sympy__sympy-11400.manual_ccode_sinc_v3.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_predictions/sympy__sympy-11400.manual_ccode_sinc_v4.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/django__django-10924.manual_filepath_callable_v1.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/django__django-10924.manual_filepath_callable_v1.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/matplotlib__matplotlib-18869.manual_version_info_v1.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/matplotlib__matplotlib-18869.manual_version_info_v1.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/psf__requests-2674.manual_urllib3_exception_wrapping_v4.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/psf__requests-2674.manual_urllib3_exception_wrapping_v5.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pydata__xarray-3364.manual_concat_missing_data_vars_v10.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pydata__xarray-3364.manual_concat_missing_data_vars_v11.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pydata__xarray-3364.manual_concat_missing_data_vars_v2.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pydata__xarray-3364.manual_concat_missing_data_vars_v2.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pydata__xarray-3364.manual_concat_missing_data_vars_v7.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pydata__xarray-3364.manual_concat_missing_data_vars_v8.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pydata__xarray-3364.manual_concat_missing_data_vars_v9.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pylint-dev__pylint-5859.manual_notes_punctuation_v1.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pylint-dev__pylint-5859.manual_notes_punctuation_v1.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pytest-dev__pytest-11143.manual_rewrite_numeric_first_expr_v1.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/pytest-dev__pytest-11143.manual_rewrite_numeric_first_expr_v1.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/scikit-learn__scikit-learn-10297.manual_ridgeclassifiercv_store_cv_values_v1.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/scikit-learn__scikit-learn-10297.manual_ridgeclassifiercv_store_cv_values_v1.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/sphinx-doc__sphinx-10325.manual_inherited_members_multi_class_v1.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/sphinx-doc__sphinx-10325.manual_inherited_members_multi_class_v1.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/sympy__sympy-11400.manual_ccode_sinc_v1.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/sympy__sympy-11400.manual_ccode_sinc_v1.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/sympy__sympy-11400.manual_ccode_sinc_v2.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/sympy__sympy-11400.manual_ccode_sinc_v2.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/sympy__sympy-11400.manual_ccode_sinc_v3.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/sympy__sympy-11400.manual_ccode_sinc_v3.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/sympy__sympy-11400.manual_ccode_sinc_v4.source_only.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/manual_repairs/sympy__sympy-11400.manual_ccode_sinc_v4.with_tests.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/django__django-10914.qwen3_8b_general.analysis.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/django__django-10914.qwen3_8b_general.status.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/django__django-10924.qwen3_8b_general.analysis.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/django__django-10924.qwen3_8b_general.status.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/matplotlib__matplotlib-18869.qwen3_8b_general.analysis.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/matplotlib__matplotlib-18869.qwen3_8b_general.status.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/psf__requests-2674.qwen3_8b_general.analysis.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/psf__requests-2674.qwen3_8b_general.status.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/pydata__xarray-3364.qwen3_8b_general.analysis.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/pydata__xarray-3364.qwen3_8b_general.status.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/pylint-dev__pylint-5859.qwen3_8b_general.analysis.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/pylint-dev__pylint-5859.qwen3_8b_general.status.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/pytest-dev__pytest-11143.qwen3_8b_general.analysis.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/pytest-dev__pytest-11143.qwen3_8b_general.status.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/scikit-learn__scikit-learn-10297.qwen3_8b_general.analysis.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/scikit-learn__scikit-learn-10297.qwen3_8b_general.status.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/sphinx-doc__sphinx-10325.qwen3_8b_general.analysis.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/sphinx-doc__sphinx-10325.qwen3_8b_general.status.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/sympy__sympy-11400.qwen3_8b_general.analysis.json`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/meta/sympy__sympy-11400.qwen3_8b_general.status.txt`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/django__django-10914.qwen3_8b_general.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/django__django-10924.qwen3_8b_general.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/matplotlib__matplotlib-18869.qwen3_8b_general.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/psf__requests-2674.qwen3_8b_general.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/pydata__xarray-3364.qwen3_8b_general.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/pylint-dev__pylint-5859.qwen3_8b_general.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/pytest-dev__pytest-11143.qwen3_8b_general.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/scikit-learn__scikit-learn-10297.qwen3_8b_general.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/sphinx-doc__sphinx-10325.qwen3_8b_general.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/sympy__sympy-11400.qwen3_8b_general.patch`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/django__django-10914.qwen3_8b_general.predictions.jsonl`
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/django__django-10924.qwen3_8b_general.predictions.jsonl`
+
+## CSV schemas detected
+- `configs/q1_expansion/run_matrix_q1.csv`: rows=7, cols=10, columns=run_id | phase | model | protocol | scaffold | instances | target_n | required_for_q1 | status | notes
+- `outputs/09_final_pilot_lock/_final_summary/pilot20_unique_resolved_summary.csv`: rows=20, cols=7, columns=instance_id | report_name | report_path | resolved_instances | unresolved_instances | empty_patch_instances | error_instances
+- `outputs/09_final_pilot_lock/all_eval_reports_summary_fixed.csv`: rows=44, cols=12, columns=report_path | report_name | total_instances | submitted_instances | completed_instances | resolved_instances | unresolved_instances | empty_patch_instances | error_instances | resolved_ids | unresolved_ids | error_ids
+- `outputs/09_final_pilot_lock/pilot_case_summary.csv`: rows=13, cols=6, columns=case_id | model_or_setting | failure_type | raw_status | repaired_or_targeted_status | key_finding
+- `outputs/09_final_pilot_lock/reliability_score_measured_v2_fixed.csv`: rows=20, cols=22, columns=instance_id | repository | general_outcome | repair_attempts | hidden_failures_before_final | patch_file | report_path | report_name | changed_files | hunks | added_lines | deleted_lines | changed_lines | risky_pattern_count | functional_correctness | agent_autonomy | patch_safety | minimality | hidden_robustness | reproducibility_evidence | reliability_score_v2 | notes
+- `outputs/12_swebench_expanded/e3_50_plan/e3_next30_naive_first30_django_only.csv`: rows=30, cols=6, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase
+- `outputs/12_swebench_expanded/e3_50_plan/e3_next30_selected_instances.csv`: rows=30, cols=6, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase
+- `outputs/12_swebench_expanded/e3_50_plan/e3_next30_selected_instances_balanced.csv`: rows=30, cols=6, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase
+- `outputs/12_swebench_expanded/e3_50_plan/e3_target50_manifest.csv`: rows=50, cols=6, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase
+- `outputs/12_swebench_expanded/e3_50_plan/e3_target50_manifest_balanced.csv`: rows=50, cols=6, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase
+- `outputs/12_swebench_expanded/e3_50_plan/swebench_lite_test_all_instances.csv`: rows=300, cols=4, columns=instance_id | repo | already_completed | problem_statement
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_final_status.csv`: rows=10, cols=21, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase | batch | e3_general_status | general_model | general_outcome | primary_failure_type | failure_tags | traj_path | prediction_path | patch_path | eval_report_path | resolved | repair_needed | repair_attempts | rs_v2_ready | notes
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_general_outcome_counts.csv`: rows=3, cols=2, columns=general_outcome | count
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_resolved_counts.csv`: rows=2, cols=2, columns=resolved | count
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_status_counts.csv`: rows=1, cols=2, columns=status | count
+- `outputs/12_swebench_expanded/e3_50_reports/batch_01/manual_progress/batch_01_tracker_after_django10924.csv`: rows=10, cols=21, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase | batch | e3_general_status | general_model | general_outcome | primary_failure_type | failure_tags | traj_path | prediction_path | patch_path | eval_report_path | resolved | repair_needed | repair_attempts | rs_v2_ready | notes
+- `outputs/12_swebench_expanded/e3_50_reports/batch_03/_final_summary/batch_03_final_summary.csv`: rows=10, cols=7, columns=instance_id | repo | resolved | repair_attempts | rs_v2_ready | notes | eval_report_path
+- `outputs/12_swebench_expanded/e3_50_runs/batch_01/batch_01_manifest.csv`: rows=10, cols=21, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase | batch | e3_general_status | general_model | general_outcome | primary_failure_type | failure_tags | traj_path | prediction_path | patch_path | eval_report_path | resolved | repair_needed | repair_attempts | rs_v2_ready | notes
+- `outputs/12_swebench_expanded/e3_50_runs/batch_02/batch_02_manifest.csv`: rows=10, cols=21, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase | batch | e3_general_status | general_model | general_outcome | primary_failure_type | failure_tags | traj_path | prediction_path | patch_path | eval_report_path | resolved | repair_needed | repair_attempts | rs_v2_ready | notes
+- `outputs/12_swebench_expanded/e3_50_runs/batch_03/batch_03_manifest.csv`: rows=10, cols=21, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase | batch | e3_general_status | general_model | general_outcome | primary_failure_type | failure_tags | traj_path | prediction_path | patch_path | eval_report_path | resolved | repair_needed | repair_attempts | rs_v2_ready | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_final_status_table.csv`: rows=10, cols=10, columns=instance_id | repo | general_outcome | primary_failure_type | resolved | repair_needed | repair_attempts | rs_v2_ready | eval_report_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_general_status_summary.csv`: rows=10, cols=21, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase | batch | e3_general_status | general_model | general_outcome | primary_failure_type | failure_tags | traj_path | prediction_path | patch_path | eval_report_path | resolved | repair_needed | repair_attempts | rs_v2_ready | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_manual_repair_summary.csv`: rows=9, cols=6, columns=instance_id | repo | resolved | repair_attempts | eval_report_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_remaining_targeted_repair_queue_final.csv`: rows=0, cols=10, columns=instance_id | repo | general_outcome | primary_failure_type | resolved | repair_needed | repair_attempts | rs_v2_ready | eval_report_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_targeted_repair_queue.csv`: rows=9, cols=8, columns=repair_priority | instance_id | repo | general_outcome | primary_failure_type | repair_strategy | traj_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_targeted_repair_queue_remaining_after_django10924.csv`: rows=8, cols=7, columns=repair_priority | instance_id | repo | general_outcome | primary_failure_type | traj_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_targeted_repair_queue_remaining_after_matplotlib18869.csv`: rows=4, cols=7, columns=repair_priority | instance_id | repo | general_outcome | primary_failure_type | traj_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_targeted_repair_queue_remaining_after_pylint5859.csv`: rows=7, cols=7, columns=repair_priority | instance_id | repo | general_outcome | primary_failure_type | traj_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_targeted_repair_queue_remaining_after_pytest11143.csv`: rows=3, cols=7, columns=repair_priority | instance_id | repo | general_outcome | primary_failure_type | traj_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_targeted_repair_queue_remaining_after_sklearn10297.csv`: rows=6, cols=7, columns=repair_priority | instance_id | repo | general_outcome | primary_failure_type | traj_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_targeted_repair_queue_remaining_after_sphinx10325.csv`: rows=2, cols=7, columns=repair_priority | instance_id | repo | general_outcome | primary_failure_type | traj_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_targeted_repair_queue_remaining_after_sympy11400.csv`: rows=5, cols=7, columns=repair_priority | instance_id | repo | general_outcome | primary_failure_type | traj_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_targeted_repair_queue_remaining_after_xarray3364.csv`: rows=1, cols=6, columns=instance_id | repo | general_outcome | primary_failure_type | traj_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_01_targeted_repair_queue_remaining_complete.csv`: rows=0, cols=6, columns=instance_id | repo | general_outcome | primary_failure_type | traj_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_final_status_table.csv`: rows=10, cols=10, columns=instance_id | repo | general_outcome | primary_failure_type | resolved | repair_needed | repair_attempts | rs_v2_ready | eval_report_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_general_run_audit.csv`: rows=10, cols=9, columns=instance_id | log_exists | pred_exists | patch_exists | patch_lines | general_outcome_guess | flags | log_path | patch_path
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_manual_repair_summary.csv`: rows=10, cols=6, columns=instance_id | repo | resolved | repair_attempts | eval_report_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_remaining_targeted_repair_queue_final.csv`: rows=0, cols=10, columns=instance_id | repo | general_outcome | primary_failure_type | resolved | repair_needed | repair_attempts | rs_v2_ready | eval_report_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_selected_instances.csv`: rows=10, cols=13, columns=instance_id | repo | batch | e3_general_status | general_model | general_outcome | primary_failure_type | resolved | repair_needed | traj_path | prediction_path | patch_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_targeted_repair_queue.csv`: rows=10, cols=6, columns=instance_id | repo | general_outcome | primary_failure_type | repair_needed | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_targeted_repair_queue_after_django11001.csv`: rows=1, cols=6, columns=instance_id | repo | resolved | repair_needed | repair_attempts | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_targeted_repair_queue_after_pylint6506.csv`: rows=6, cols=6, columns=instance_id | repo | resolved | repair_needed | repair_attempts | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_targeted_repair_queue_after_pytest11148.csv`: rows=5, cols=6, columns=instance_id | repo | resolved | repair_needed | repair_attempts | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_targeted_repair_queue_after_requests3362.csv`: rows=8, cols=6, columns=instance_id | repo | resolved | repair_needed | repair_attempts | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_targeted_repair_queue_after_sklearn10508.csv`: rows=4, cols=6, columns=instance_id | repo | resolved | repair_needed | repair_attempts | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_targeted_repair_queue_after_sphinx10451.csv`: rows=3, cols=6, columns=instance_id | repo | resolved | repair_needed | repair_attempts | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_targeted_repair_queue_after_sympy11870.csv`: rows=2, cols=6, columns=instance_id | repo | resolved | repair_needed | repair_attempts | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_02_targeted_repair_queue_after_xarray4094.csv`: rows=7, cols=6, columns=instance_id | repo | resolved | repair_needed | repair_attempts | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_03_final_status_table.csv`: rows=10, cols=10, columns=instance_id | repo | general_outcome | primary_failure_type | resolved | repair_needed | repair_attempts | rs_v2_ready | eval_report_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_03_manual_repair_summary.csv`: rows=0, cols=6, columns=instance_id | repo | resolved | repair_attempts | eval_report_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/batch_03_remaining_targeted_repair_queue_final.csv`: rows=0, cols=10, columns=instance_id | repo | general_outcome | primary_failure_type | resolved | repair_needed | repair_attempts | rs_v2_ready | eval_report_path | notes
+- `outputs/12_swebench_expanded/e3_50_tables/e3_next30_status_tracker.csv`: rows=30, cols=21, columns=instance_id | repo | already_completed | problem_statement | e3_status | target_phase | batch | e3_general_status | general_model | general_outcome | primary_failure_type | failure_tags | traj_path | prediction_path | patch_path | eval_report_path | resolved | repair_needed | repair_attempts | rs_v2_ready | notes
+- `outputs/13_human_prompt_ablation/_final_summary/human_prompt_v3_final_results_summary.csv`: rows=50, cols=16, columns=source_set | batch | instance_id | repo | model_tag | has_run | has_patch | patch_line_count | has_complete_marker | has_no_tool_warning | prediction_nonempty | eval_status | resolved | outcome | analysis_path | report_path
+- `outputs/13_human_prompt_ablation/tables/human_prompt_50_instance_manifest.csv`: rows=50, cols=6, columns=source_set | batch | instance_id | repo | repair_status | repair_report_path
+- `outputs/13_human_prompt_ablation/tables/human_prompt_v3_results_summary.csv`: rows=50, cols=16, columns=source_set | batch | instance_id | repo | model_tag | has_run | has_patch | patch_line_count | has_complete_marker | has_no_tool_warning | prediction_nonempty | eval_status | resolved | outcome | analysis_path | report_path
+- `outputs/14_final_analysis/mathematician_handoff/tables/a0_a1_a2_final_comparison.csv`: rows=3, cols=11, columns=condition | model_or_protocol | sample_scope | completed | total | resolved | success_rate | patch_produced_count | main_failure_mode | manual_repair | comparison_note
+- `outputs/14_final_analysis/mathematician_handoff/tables/a1_human_prompt_failure_taxonomy.csv`: rows=4, cols=4, columns=failure_or_outcome_type | count | percentage | description
+- `outputs/14_final_analysis/mathematician_handoff/tables/a1_vs_a2_final_comparison.csv`: rows=2, cols=8, columns=condition | model_or_protocol | completed | total | resolved | success_rate | main_failure_mode | manual_repair
+- `outputs/14_final_analysis/mathematician_handoff/tables/human_prompt_v3_final_results_summary.csv`: rows=50, cols=16, columns=source_set | batch | instance_id | repo | model_tag | has_run | has_patch | patch_line_count | has_complete_marker | has_no_tool_warning | prediction_nonempty | eval_status | resolved | outcome | analysis_path | report_path
+- `outputs/14_final_analysis/tables/a0_a1_a2_final_comparison.csv`: rows=3, cols=11, columns=condition | model_or_protocol | sample_scope | completed | total | resolved | success_rate | patch_produced_count | main_failure_mode | manual_repair | comparison_note
+- `outputs/14_final_analysis/tables/a0_general_failure_summary.csv`: rows=3, cols=3, columns=general_outcome | count | percentage
+- `outputs/14_final_analysis/tables/a1_human_prompt_failure_taxonomy.csv`: rows=4, cols=4, columns=failure_or_outcome_type | count | percentage | description
+- `outputs/14_final_analysis/tables/a1_patch_line_statistics.csv`: rows=3, cols=6, columns=outcome | patch_count | min_patch_lines | median_patch_lines | mean_patch_lines | max_patch_lines
+- `outputs/14_final_analysis/tables/a1_repo_level_outcome_summary.csv`: rows=12, cols=7, columns=repo | total | no_patch | unresolved | patch_eval_error | resolved | resolved_rate
+- `outputs/14_final_analysis/tables/a1_vs_a2_final_comparison.csv`: rows=2, cols=8, columns=condition | model_or_protocol | completed | total | resolved | success_rate | main_failure_mode | manual_repair
+- `outputs/14_final_analysis/tables/a2_batch_level_resolution_summary.csv`: rows=4, cols=4, columns=group | total | resolved | success_rate
+- `outputs/14_final_analysis/tables/experimental_condition_design.csv`: rows=3, cols=7, columns=condition | name | scope | model_or_protocol | human_intervention | purpose | important_note
+- `outputs/14_final_analysis/tables/patch_production_funnel_by_condition.csv`: rows=3, cols=9, columns=condition | sample_scope | completed | total | patch_produced_count | resolved | success_rate | patch_production_rate | resolved_given_patch_rate

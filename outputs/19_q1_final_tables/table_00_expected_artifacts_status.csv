@@ -1,0 +1,8 @@
+artifact_name,path,exists,size_bytes
+a0_a1_a2_final_comparison,outputs/14_final_analysis/tables/a0_a1_a2_final_comparison.csv,True,842
+a0_a1_a2_report,outputs/14_final_analysis/reports/a0_a1_a2_final_comparison.md,True,1387
+pilot20_summary,outputs/09_final_pilot_lock/_final_summary/pilot20_unique_resolved_summary.csv,True,6614
+batch01_status,outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_final_status.csv,True,10535
+batch01_summary,outputs/12_swebench_expanded/e3_50_reports/batch_01/final_lock/batch_01_final_summary.json,True,321
+e3_target50_manifest,outputs/12_swebench_expanded/e3_50_plan/e3_target50_manifest.csv,True,28501
+e3_target50_manifest_balanced,outputs/12_swebench_expanded/e3_50_plan/e3_target50_manifest_balanced.csv,True,28501

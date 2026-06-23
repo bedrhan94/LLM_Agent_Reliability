@@ -1,0 +1,7 @@
+category,score,type
+"HumanEval-20
+qwen2.5-coder",0.9,function-level coding
+"MBPP-20
+qwen2.5-coder",0.85,problem-level coding
+"SWE-bench-20
+targeted/manual",1.0,repository-level repair after targeted/manual intervention

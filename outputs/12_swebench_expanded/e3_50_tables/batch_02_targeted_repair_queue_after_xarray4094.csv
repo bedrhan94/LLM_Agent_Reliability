@@ -1,0 +1,8 @@
+instance_id,repo,resolved,repair_needed,repair_attempts,notes
+pylint-dev__pylint-6506,pylint-dev,false,targeted_repair_required,,batch_02_general_audit: patch_lines=0; flags=empty_patch; targeted manual repair required
+pytest-dev__pytest-11148,pytest-dev,false,targeted_repair_required,,batch_02_general_audit: patch_lines=0; flags=empty_patch; targeted manual repair required
+scikit-learn__scikit-learn-10508,scikit-learn,false,targeted_repair_required,,batch_02_general_audit: patch_lines=0; flags=empty_patch; targeted manual repair required
+sphinx-doc__sphinx-10451,sphinx-doc,false,targeted_repair_required,,batch_02_general_audit: patch_lines=0; flags=empty_patch; targeted manual repair required
+sympy__sympy-11870,sympy,false,targeted_repair_required,,batch_02_general_audit: patch_lines=0; flags=empty_patch; targeted manual repair required
+django__django-11001,django,false,targeted_repair_required,,batch_02_general_audit: patch_lines=0; flags=empty_patch; targeted manual repair required
+matplotlib__matplotlib-22835,matplotlib,false,targeted_repair_required,,batch_02_general_audit: patch_lines=0; flags=empty_patch; targeted manual repair required

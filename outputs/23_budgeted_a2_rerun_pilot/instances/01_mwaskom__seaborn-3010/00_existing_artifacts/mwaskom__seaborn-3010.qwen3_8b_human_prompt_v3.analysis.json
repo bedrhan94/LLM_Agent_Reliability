@@ -1,0 +1,13 @@
+{
+  "instance_id": "mwaskom__seaborn-3010",
+  "model_tag": "qwen3_8b_human_prompt_v3",
+  "run_exit": "124",
+  "log_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/raw_logs/mwaskom__seaborn-3010.qwen3_8b_human_prompt_v3.log",
+  "traj_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/raw_trajs/mwaskom__seaborn-3010.qwen3_8b_human_prompt_v3.traj.json",
+  "patch_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/patches/mwaskom__seaborn-3010.qwen3_8b_human_prompt_v3.patch",
+  "prediction_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/predictions/mwaskom__seaborn-3010.qwen3_8b_human_prompt_v3.predictions.jsonl",
+  "has_patch": false,
+  "patch_line_count": 0,
+  "has_complete_marker": false,
+  "has_no_tool_warning": true
+}

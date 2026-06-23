@@ -1,0 +1,4 @@
+case_id,model,prompt_type,status,completed,resolved,unresolved,error,key_finding
+django__django-11099,ollama_chat/qwen2.5-coder:7b,general,no_tool_calls,0,0,0,1,"Model returned JSON-like tool intent in content but did not populate structured tool_calls."
+django__django-11099,ollama_chat/qwen3:8b,general,empty_diff_loop,0,0,0,1,"Model produced tool calls but looped on empty git diff without editing."
+django__django-11099,ollama_chat/qwen3:8b,targeted,resolved,1,1,0,0,"Targeted prompt guided the model to edit validators.py correctly and pass SWE-bench."

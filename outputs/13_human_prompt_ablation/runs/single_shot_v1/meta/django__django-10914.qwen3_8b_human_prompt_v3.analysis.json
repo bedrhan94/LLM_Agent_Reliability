@@ -1,0 +1,13 @@
+{
+  "instance_id": "django__django-10914",
+  "model_tag": "qwen3_8b_human_prompt_v3",
+  "run_exit": "1",
+  "log_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/raw_logs/django__django-10914.qwen3_8b_human_prompt_v3.log",
+  "traj_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/raw_trajs/django__django-10914.qwen3_8b_human_prompt_v3.traj.json",
+  "patch_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/patches/django__django-10914.qwen3_8b_human_prompt_v3.patch",
+  "prediction_path": "outputs/13_human_prompt_ablation/runs/single_shot_v1/predictions/django__django-10914.qwen3_8b_human_prompt_v3.predictions.jsonl",
+  "has_patch": true,
+  "patch_line_count": 13,
+  "has_complete_marker": false,
+  "has_no_tool_warning": true
+}

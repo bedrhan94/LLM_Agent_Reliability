@@ -1,0 +1,17 @@
+{
+  "instance_id": "pylint-dev__pylint-5859",
+  "batch": "batch_01",
+  "manual_repair": "manual_notes_punctuation_v1",
+  "resolved": true,
+  "repair_attempts": 1,
+  "run_id": "e3_batch01_pylint5859_manual_notes_punctuation_v1",
+  "model_name": "e3_manual_repaired_pylint_notes_punctuation_v1",
+  "copied_files": [
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/e3_manual_repaired_pylint_notes_punctuation_v1.e3_batch01_pylint5859_manual_notes_punctuation_v1.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/eval.sh",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/report.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/test_output.txt",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/run_instance.log",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pylint-dev__pylint-5859/patch.diff"
+  ]
+}

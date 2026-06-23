@@ -1,0 +1,8 @@
+INSTANCE_ID=pydata__xarray-3364
+START_TIME=2026-05-10T14:17:37+03:00
+LOG_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_logs/pydata__xarray-3364.qwen3_8b_general.log
+TRAJ_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/pydata__xarray-3364.qwen3_8b_general.traj.json
+RUN_TIMEOUT_SECONDS=900
+Cleaning old minisweagent containers...
+Running mini-extra swebench-single...
+RUN_EXIT=1

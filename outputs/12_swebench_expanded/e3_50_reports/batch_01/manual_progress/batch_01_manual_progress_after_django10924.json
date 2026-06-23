@@ -1,0 +1,10 @@
+{
+  "batch": "batch_01",
+  "total_instances": 10,
+  "currently_resolved_true": 2,
+  "currently_resolved_false": 8,
+  "remaining_targeted_repair": 8,
+  "manual_resolved_instances": [
+    "django__django-10924"
+  ]
+}

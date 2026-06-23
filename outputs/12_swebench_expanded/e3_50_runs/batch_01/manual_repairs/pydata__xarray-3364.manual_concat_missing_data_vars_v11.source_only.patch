@@ -1,0 +1,80 @@
+diff --git a/xarray/core/concat.py b/xarray/core/concat.py
+index ecae2566..424c8b43 100644
+--- a/xarray/core/concat.py
++++ b/xarray/core/concat.py
+@@ -1,3 +1,4 @@
++import numpy as np
+ import pandas as pd
+ 
+ from . import dtypes, utils
+@@ -312,14 +313,7 @@ def _dataset_concat(
+         to_merge = {var: [] for var in variables_to_merge}
+ 
+         for ds in datasets:
+-            absent_merge_vars = variables_to_merge - set(ds.variables)
+-            if absent_merge_vars:
+-                raise ValueError(
+-                    "variables %r are present in some datasets but not others. "
+-                    % absent_merge_vars
+-                )
+-
+-            for var in variables_to_merge:
++            for var in variables_to_merge & set(ds.variables):
+                 to_merge[var].append(ds.variables[var])
+ 
+         for var in variables_to_merge:
+@@ -354,12 +348,52 @@ def _dataset_concat(
+                 var = var.set_dims(common_dims, common_shape)
+             yield var
+ 
++    def get_vars_for_concat(name):
++        if name in coord_names:
++            return [ds.variables[name] for ds in datasets]
++
++        try:
++            template = next(
++                ds.variables[name] for ds in datasets if name in ds.variables
++            )
++        except StopIteration:
++            raise ValueError("%r is not present in any dataset." % name)
++
++        vars = []
++        for ds, dim_len in zip(datasets, concat_dim_lengths):
++            if name in ds.variables:
++                vars.append(ds.variables[name])
++            else:
++                shape = tuple(
++                    ds.dims.get(d, dims_sizes.get(d, dim_len)) for d in template.dims
++                )
++                if fill_value is dtypes.NA:
++                    dtype, missing_fill_value = dtypes.maybe_promote(template.dtype)
++                else:
++                    dtype, missing_fill_value = None, fill_value
++                data = np.full(shape, missing_fill_value, dtype=dtype)
++                vars.append(
++                    Variable(template.dims, data, template.attrs, template.encoding)
++                )
++        return vars
++
++    concat_var_names = []
++    seen = set()
++    for name in datasets[0].variables:
++        concat_var_names.append(name)
++        seen.add(name)
++    for ds in datasets[1:]:
++        for name in ds.data_vars:
++            if name not in seen:
++                concat_var_names.append(name)
++                seen.add(name)
++
+     # stack up each variable to fill-out the dataset (in order)
+     # n.b. this loop preserves variable order, needed for groupby.
+-    for k in datasets[0].variables:
++    for k in concat_var_names:
+         if k in concat_over:
+             try:
+-                vars = ensure_common_dims([ds.variables[k] for ds in datasets])
++                vars = ensure_common_dims(get_vars_for_concat(k))
+             except KeyError:
+                 raise ValueError("%r is not present in all datasets." % k)
+             combined = concat_vars(vars, dim, positions)

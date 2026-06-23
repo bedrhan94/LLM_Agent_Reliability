@@ -1,0 +1,19 @@
+project_name: "RAPS"
+run_id: "pilot_v1"
+
+seed: 42
+temperature: 0.0
+top_p: 1.0
+
+dataset_name: "SWE-bench_Lite"
+split: "test"
+
+sample_size_pilot: 10
+n_repeats_pilot: 3
+
+sample_size_main: 100
+n_repeats_main: 5
+
+save_agent_trajectory: true
+save_patch_files: true
+save_raw_logs: true

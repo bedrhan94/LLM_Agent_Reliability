@@ -1,0 +1,20 @@
+diff --git a/sklearn/utils/validation.py b/sklearn/utils/validation.py
+index fe1f7236e..ccf908c02 100644
+--- a/sklearn/utils/validation.py
++++ b/sklearn/utils/validation.py
+@@ -466,6 +466,15 @@ def check_array(array, accept_sparse=False, accept_large_sparse=True,
+         # not a data type (e.g. a column named dtype in a pandas DataFrame)
+         dtype_orig = None
+ 
++    # check if the object contains several dtypes (typically a pandas
++    # DataFrame), and make this available before dtype="numeric" handling.
++    dtypes_orig = None
++    if hasattr(array, "dtypes") and hasattr(array.dtypes, "__array__"):
++        dtypes_orig = np.array(array.dtypes)
++        if all(isinstance(dtype_iter, np.dtype) for dtype_iter in dtypes_orig):
++            dtype_orig = np.result_type(*dtypes_orig)
++
++
+     if dtype_numeric:
+         if dtype_orig is not None and dtype_orig.kind == "O":
+             # if input is object, convert to float.

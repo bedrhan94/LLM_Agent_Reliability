@@ -1,0 +1,10 @@
+INSTANCE_ID=pydata__xarray-4094
+MODEL_TAG=qwen3_8b_human_prompt_v3
+START_TIME=2026-06-07T07:01:50+03:00
+LOG_PATH=outputs/13_human_prompt_ablation/runs/single_shot_v1/raw_logs/pydata__xarray-4094.qwen3_8b_human_prompt_v3.log
+TRAJ_PATH=outputs/13_human_prompt_ablation/runs/single_shot_v1/raw_trajs/pydata__xarray-4094.qwen3_8b_human_prompt_v3.traj.json
+RUN_TIMEOUT_SECONDS=900
+Cleaning old minisweagent containers...
+Running human-prompt mini-extra swebench-single...
+RUN_EXIT=124
+END_TIME=2026-06-07T07:16:50+03:00

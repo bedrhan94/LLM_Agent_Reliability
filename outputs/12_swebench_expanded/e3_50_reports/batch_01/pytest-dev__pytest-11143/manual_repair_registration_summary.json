@@ -1,0 +1,17 @@
+{
+  "instance_id": "pytest-dev__pytest-11143",
+  "batch": "batch_01",
+  "manual_repair": "manual_rewrite_numeric_first_expr_v1",
+  "resolved": true,
+  "repair_attempts": 1,
+  "run_id": "e3_batch01_pytest11143_manual_rewrite_numeric_first_expr_v1",
+  "model_name": "e3_manual_repaired_pytest_rewrite_numeric_first_expr_v1",
+  "copied_files": [
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/e3_manual_repaired_pytest_rewrite_numeric_first_expr_v1.e3_batch01_pytest11143_manual_rewrite_numeric_first_expr_v1.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/eval.sh",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/report.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/test_output.txt",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/run_instance.log",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/pytest-dev__pytest-11143/patch.diff"
+  ]
+}

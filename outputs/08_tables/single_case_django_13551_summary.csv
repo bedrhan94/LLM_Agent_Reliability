@@ -1,0 +1,4 @@
+case_id,model,patch_type,completed,resolved,unresolved,error,interpretation
+django__django-13551,openrouter/google/gemini-2.5-flash,raw_agent_patch_manual_reconstructed,1,0,1,0,"Agent understood the issue but used direct user.email access; patch failed SWE-bench."
+django__django-13551,openrouter/google/gemini-2.5-flash,repaired_patch,1,1,0,0,"Robust email field access fixed the issue and passed SWE-bench."
+django__django-13551,openrouter/google/gemini-2.5-flash_diff_enforced,raw_agent_patch_auto_extracted,1,0,1,0,"Trajectory-to-prediction pipeline worked, but the automatically extracted raw patch remained unresolved."

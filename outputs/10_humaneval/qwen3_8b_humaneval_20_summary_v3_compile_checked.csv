@@ -1,0 +1,2 @@
+benchmark,model,task_count,passed_count,failed_count,pass_at_1,avg_elapsed_sec
+HumanEval,qwen3:8b,20,14,6,0.7,0.6860499999999999

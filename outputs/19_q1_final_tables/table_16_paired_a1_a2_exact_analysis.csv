@@ -1,0 +1,2 @@
+comparison,a1_success_a2_success,a1_success_a2_fail,a1_fail_a2_success,a1_fail_a2_fail,discordant_pairs,exact_paired_binomial_p_value,risk_difference_a2_minus_a1,interpretation
+A1 vs A2 on same 50 target instances,1,0,49,0,49,3.552714e-15,0.98,"Paired exact analysis is statistically significant, but the result must be interpreted as single-shot prompting versus guided HITL repair rather than a fair autonomous-agent comparison."

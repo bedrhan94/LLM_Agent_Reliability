@@ -1,0 +1,1 @@
+instance_id,repo,base_commit,protocol,model,initial_failure_mode,iteration_count_to_resolve,human_minutes_total,model_calls_total,test_runs_total,intervention_types,final_patch_author,resolved,patch_path,notes

@@ -1,0 +1,4 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,error,interpretation
+astropy__astropy-14182,ollama_chat/qwen3:8b,general_prompt,0,0,0,1,"General prompt found relevant RST files but entered a repeated grep loop without producing a valid patch."
+astropy__astropy-14182,manual_repaired_astropy14182_rst_header_rows_v2,repair_v2,1,0,1,0,"RST writer accepted header_rows but data start line was still wrong, so dtype header was parsed as data."
+astropy__astropy-14182,manual_repaired_astropy14182_rst_header_rows_v3,repair_v3,1,1,0,0,"RST writer propagated header_rows and adjusted data.start_line according to header row count; SWE-bench passed."

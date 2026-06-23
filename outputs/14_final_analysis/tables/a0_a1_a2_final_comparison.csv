@@ -1,0 +1,4 @@
+condition,model_or_protocol,sample_scope,completed,total,resolved,success_rate,patch_produced_count,main_failure_mode,manual_repair,comparison_note
+A0_general_autonomous_baseline_clean_subset,qwen3_8b_general_autonomous_mini_swe_agent,E3 batch_01 clean general baseline subset,10,10,0,0.0,2,empty_diff_loop / interrupted_no_submit / irrelevant_patch,no,Not full 50; used as clean autonomous-general diagnostic subset.
+A1_human_prompt_single_shot,qwen3_8b_human_prompt_v3,same 50 target instances,50,50,1,0.02,13,no_patch / unresolved / patch_eval_error,no,Full 50 single-shot human-engineered prompt ablation.
+A2_failure_guided_repair_pipeline,failure-guided human-in-the-loop repair + SWE-bench validation,same 50 target instances,50,50,50,1.0,50,resolved after guided repair loop,"yes, explicitly reported",Full 50 guided repair condition.

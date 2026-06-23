@@ -1,0 +1,10 @@
+INSTANCE_ID=psf__requests-2674
+MODEL_TAG=qwen25coder_7b_human_prompt_v3
+START_TIME=2026-06-17T14:51:19+03:00
+LOG_PATH=outputs/16_q1_multimodel_runs/qwen25coder_7b/runs/raw_logs/psf__requests-2674.qwen25coder_7b_human_prompt_v3.log
+TRAJ_PATH=outputs/16_q1_multimodel_runs/qwen25coder_7b/runs/raw_trajs/psf__requests-2674.qwen25coder_7b_human_prompt_v3.traj.json
+RUN_TIMEOUT_SECONDS=900
+Cleaning old minisweagent containers...
+Running qwen2.5-coder:7b via Ollama...
+RUN_EXIT=1
+END_TIME=2026-06-17T14:51:42+03:00

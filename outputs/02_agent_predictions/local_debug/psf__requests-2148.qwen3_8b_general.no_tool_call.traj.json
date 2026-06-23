@@ -1,0 +1,82 @@
+{
+  "info": {
+    "model_stats": {
+      "instance_cost": 0.0,
+      "api_calls": 3
+    },
+    "config": {
+      "agent": {
+        "system_template": "You are a software engineering agent working inside a SWE-bench Docker container.\n\nCRITICAL RULES:\n- The repository is located at /testbed.\n- Before inspecting files, always run: cd /testbed\n- Work only inside /testbed.\n- Never run grep/find from /.\n- Never search /sys, /proc, /dev, /run, /var, or the whole filesystem.\n- Inspect the issue carefully.\n- Locate the relevant source files using targeted searches.\n- Make the smallest necessary patch.\n- Do not modify tests unless the issue explicitly requires it.\n- If editing strings with backslashes, first print the exact original line and then use a safe Python script or perl command.\n- If a command produces too much output, stop and use a narrower command.\n\nBefore finishing, you MUST run:\n  cd /testbed && git diff\n\nAfter showing the git diff, finish by running exactly:\n  echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT\n",
+        "instance_template": "Please solve the following issue:\n\n{{task}}\n\nWork only inside /testbed.\n\nStart by inspecting the repository with targeted commands, for example:\n  cd /testbed && ls\n  cd /testbed && find . -maxdepth 3 -type f | head -100\n\nImportant:\n- Keep the patch minimal.\n- Do not scan from /.\n- Do not inspect /sys, /proc, /dev, /run, or /var.\n- Before finishing, run:\n  cd /testbed && git diff\n- After showing the diff, run:\n  echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT\n",
+        "step_limit": 0,
+        "cost_limit": 3.0,
+        "output_path": "/home/user/.config/mini-swe-agent/last_swebench_single_run.traj.json",
+        "mode": "yolo",
+        "whitelist_actions": [],
+        "confirm_exit": true
+      },
+      "agent_type": "minisweagent.agents.interactive.InteractiveAgent",
+      "model": {
+        "model_name": "ollama_chat/qwen3:8b",
+        "model_kwargs": {
+          "temperature": 0,
+          "max_tokens": 1024,
+          "api_base": "http://localhost:11434"
+        },
+        "litellm_model_registry": null,
+        "set_cache_control": null,
+        "cost_tracking": "ignore_errors",
+        "format_error_template": "{{ error }}",
+        "observation_template": "{% if output.exception_info %}<exception>{{output.exception_info}}</exception>\n{% endif %}<returncode>{{output.returncode}}</returncode>\n<output>\n{{output.output}}</output>",
+        "multimodal_regex": ""
+      },
+      "model_type": "minisweagent.models.litellm_model.LitellmModel",
+      "environment": {
+        "image": "docker.io/swebench/sweb.eval.x86_64.psf_1776_requests-2148:latest",
+        "cwd": "/",
+        "env": {},
+        "forward_env": [],
+        "timeout": 30,
+        "executable": "docker",
+        "run_args": [
+          "--rm"
+        ],
+        "container_timeout": "2h",
+        "pull_timeout": 120,
+        "interpreter": [
+          "bash",
+          "-lc"
+        ]
+      },
+      "environment_type": "minisweagent.environments.docker.DockerEnvironment"
+    },
+    "mini_version": "2.2.8",
+    "exit_status": "",
+    "submission": ""
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a software engineering agent working inside a SWE-bench Docker container.\n\nCRITICAL RULES:\n- The repository is located at /testbed.\n- Before inspecting files, always run: cd /testbed\n- Work only inside /testbed.\n- Never run grep/find from /.\n- Never search /sys, /proc, /dev, /run, /var, or the whole filesystem.\n- Inspect the issue carefully.\n- Locate the relevant source files using targeted searches.\n- Make the smallest necessary patch.\n- Do not modify tests unless the issue explicitly requires it.\n- If editing strings with backslashes, first print the exact original line and then use a safe Python script or perl command.\n- If a command produces too much output, stop and use a narrower command.\n\nBefore finishing, you MUST run:\n  cd /testbed && git diff\n\nAfter showing the git diff, finish by running exactly:\n  echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT"
+    },
+    {
+      "role": "user",
+      "content": "Please solve the following issue:\n\nsocket.error exception not caught/wrapped in a requests exception (ConnectionError perhaps?)\nI just noticed a case where I had a socket reset on me, and was raised to me as a raw socket error as opposed to something like a requests.exceptions.ConnectionError:\n\n```\n  File \"/home/rtdean/***/***/***/***/***/***.py\", line 67, in dir_parse\n    root = ElementTree.fromstring(response.text)\n  File \"/home/rtdean/.pyenv/versions/2.7.6/lib/python2.7/site-packages/requests-2.3.0-py2.7.egg/requests/models.py\", line 721, in text\n    if not self.content:\n  File \"/home/rtdean/.pyenv/versions/2.7.6/lib/python2.7/site-packages/requests-2.3.0-py2.7.egg/requests/models.py\", line 694, in content\n    self._content = bytes().join(self.iter_content(CONTENT_CHUNK_SIZE)) or bytes()\n  File \"/home/rtdean/.pyenv/versions/2.7.6/lib/python2.7/site-packages/requests-2.3.0-py2.7.egg/requests/models.py\", line 627, in generate\n    for chunk in self.raw.stream(chunk_size, decode_content=True):\n  File \"/home/rtdean/.pyenv/versions/2.7.6/lib/python2.7/site-packages/requests-2.3.0-py2.7.egg/requests/packages/urllib3/response.py\", line 240, in stream\n    data = self.read(amt=amt, decode_content=decode_content)\n  File \"/home/rtdean/.pyenv/versions/2.7.6/lib/python2.7/site-packages/requests-2.3.0-py2.7.egg/requests/packages/urllib3/response.py\", line 187, in read\n    data = self._fp.read(amt)\n  File \"/home/rtdean/.pyenv/versions/2.7.6/lib/python2.7/httplib.py\", line 543, in read\n    return self._read_chunked(amt)\n  File \"/home/rtdean/.pyenv/versions/2.7.6/lib/python2.7/httplib.py\", line 612, in _read_chunked\n    value.append(self._safe_read(chunk_left))\n  File \"/home/rtdean/.pyenv/versions/2.7.6/lib/python2.7/httplib.py\", line 658, in _safe_read\n    chunk = self.fp.read(min(amt, MAXAMOUNT))\n  File \"/home/rtdean/.pyenv/versions/2.7.6/lib/python2.7/socket.py\", line 380, in read\n    data = self._sock.recv(left)\n  File \"/home/rtdean/.pyenv/versions/2.7.6/lib/python2.7/site-packages/gevent-1.0.1-py2.7-linux-x86_64.egg/gevent/socket.py\", line 385, in recv\n    return sock.recv(*args)\nsocket.error: [Errno 104] Connection reset by peer\n```\n\nNot sure if this is by accident or design... in general, I guess I'd expect a requests exception when using requests, but I can start looking for socket errors and the like as well.\n\n\n\nWork only inside /testbed.\n\nStart by inspecting the repository with targeted commands, for example:\n  cd /testbed && ls\n  cd /testbed && find . -maxdepth 3 -type f | head -100\n\nImportant:\n- Keep the patch minimal.\n- Do not scan from /.\n- Do not inspect /sys, /proc, /dev, /run, or /var.\n- Before finishing, run:\n  cd /testbed && git diff\n- After showing the diff, run:\n  echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT"
+    },
+    {
+      "role": "user",
+      "content": "No tool calls found in the response. Every response MUST include at least one tool call.",
+      "extra": {
+        "interrupt_type": "FormatError"
+      }
+    },
+    {
+      "role": "user",
+      "content": "No tool calls found in the response. Every response MUST include at least one tool call.",
+      "extra": {
+        "interrupt_type": "FormatError"
+      }
+    }
+  ],
+  "trajectory_format": "mini-swe-agent-1.1"
+}

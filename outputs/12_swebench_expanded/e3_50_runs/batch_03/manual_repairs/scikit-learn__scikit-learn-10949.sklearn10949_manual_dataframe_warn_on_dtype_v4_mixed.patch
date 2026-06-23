@@ -1,0 +1,40 @@
+diff --git a/sklearn/utils/validation.py b/sklearn/utils/validation.py
+index fe1f7236e..3b221f384 100644
+--- a/sklearn/utils/validation.py
++++ b/sklearn/utils/validation.py
+@@ -466,6 +466,17 @@ def check_array(array, accept_sparse=False, accept_large_sparse=True,
+         # not a data type (e.g. a column named dtype in a pandas DataFrame)
+         dtype_orig = None
+ 
++    # check if the object contains several dtypes (typically a pandas
++    # DataFrame), and make this available before dtype="numeric" handling.
++    dtypes_orig = None
++    dtype_orig_is_mixed = False
++    if hasattr(array, "dtypes") and hasattr(array.dtypes, "__array__"):
++        dtypes_orig = np.array(array.dtypes)
++        if all(isinstance(dtype_iter, np.dtype) for dtype_iter in dtypes_orig):
++            dtype_orig = np.result_type(*dtypes_orig)
++            dtype_orig_is_mixed = len(set(dtypes_orig)) > 1
++
++
+     if dtype_numeric:
+         if dtype_orig is not None and dtype_orig.kind == "O":
+             # if input is object, convert to float.
+@@ -573,9 +584,14 @@ def check_array(array, accept_sparse=False, accept_large_sparse=True,
+                              % (n_features, shape_repr, ensure_min_features,
+                                 context))
+ 
+-    if warn_on_dtype and dtype_orig is not None and array.dtype != dtype_orig:
+-        msg = ("Data with input dtype %s was converted to %s%s."
+-               % (dtype_orig, array.dtype, context))
++    if (warn_on_dtype and dtype_orig is not None and
++            (array.dtype != dtype_orig or dtype_orig_is_mixed)):
++        if dtypes_orig is not None:
++            msg = ("Data with input dtype %s were all converted to %s%s."
++                   % (dtype_orig, array.dtype, context))
++        else:
++            msg = ("Data with input dtype %s was converted to %s%s."
++                   % (dtype_orig, array.dtype, context))
+         warnings.warn(msg, DataConversionWarning)
+ 
+     if copy and np.may_share_memory(array, array_orig):

@@ -1,0 +1,209 @@
+task_id,model,elapsed_sec,error,postprocess_status,postprocess_error,raw_response,completion
+HumanEval/0,qwen3:8b,0.823,,compile_ok,,"numbers.sort()
+    for i in range(len(numbers) - 1):
+        if numbers[i+1] - numbers[i] < threshold:
+            return True
+    return False","
+    pass
+"
+HumanEval/1,qwen3:8b,1.319,,compile_ok,,"paren_string = paren_string.replace(' ', '')
+result = []
+current_group = ''
+balance = 0
+for char in paren_string:
+    if char == '(':
+        balance += 1
+        current_group += char
+    elif char == ')':
+        balance -= 1
+        current_group += char
+        if balance == 0:
+            result.append(current_group)
+            current_group = ''
+return result","
+    paren_string = paren_string.replace(' ', '')
+    result = []
+    current_group = ''
+    balance = 0
+    for char in paren_string:
+        if char == '(':
+            balance += 1
+            current_group += char
+        elif char == ')':
+            balance -= 1
+            current_group += char
+            if balance == 0:
+                result.append(current_group)
+                current_group = ''
+    return result
+"
+HumanEval/2,qwen3:8b,0.374,,compile_ok,,"import math
+
+def truncate_number(number: float) -> float:
+    return number - math.floor(number)","
+import math
+
+def truncate_number(number: float) -> float:
+    return number - math.floor(number)
+"
+HumanEval/3,qwen3:8b,0.502,,compile_ok,,"balance = 0
+    for op in operations:
+        balance += op
+        if balance < 0:
+            return True
+    return False","
+    pass
+"
+HumanEval/4,qwen3:8b,0.636,,compile_ok,,"import statistics
+
+def mean_absolute_deviation(numbers: List[float]) -> float:
+    mean = statistics.mean(numbers)
+    return sum(abs(x - mean) for x in numbers) / len(numbers)","
+import statistics
+
+def mean_absolute_deviation(numbers: List[float]) -> float:
+    mean = statistics.mean(numbers)
+    return sum(abs(x - mean) for x in numbers) / len(numbers)
+"
+HumanEval/5,qwen3:8b,0.732,,compile_ok,,"numbers_with_delimiter = []
+for i, num in enumerate(numbers):
+    numbers_with_delimiter.append(num)
+    if i < len(numbers) - 1:
+        numbers_with_delimiter.append(delimeter)
+return numbers_with_delimiter","
+    numbers_with_delimiter = []
+    for i, num in enumerate(numbers):
+        numbers_with_delimiter.append(num)
+        if i < len(numbers) - 1:
+            numbers_with_delimiter.append(delimeter)
+    return numbers_with_delimiter
+"
+HumanEval/6,qwen3:8b,1.282,,compile_ok,,"```python
+    groups = paren_string.split()
+    result = []
+    for group in groups:
+        max_depth = 0
+        current_depth = 0
+        for char in group:
+            if char == '(':
+                current_depth += 1
+                max_depth = max(max_depth, current_depth)
+            elif char == ')':
+                current_depth -= 1
+        result.append(max_depth)
+    return result
+```","
+    pass
+"
+HumanEval/7,qwen3:8b,0.251,,compile_ok,,return [s for s in strings if substring in s],"
+    return [s for s in strings if substring in s]
+"
+HumanEval/8,qwen3:8b,0.431,,compile_ok,,"sum_product = lambda numbers: (sum(numbers), 1 if not numbers else eval('*'.join(map(str, numbers))))","
+sum_product = lambda numbers: (sum(numbers), 1 if not numbers else eval('*'.join(map(str, numbers))))
+"
+HumanEval/9,qwen3:8b,0.657,,compile_ok,,"```python
+    result = []
+    current_max = float('-inf')
+    for num in numbers:
+        current_max = max(current_max, num)
+        result.append(current_max)
+    return result
+```","
+    pass
+"
+HumanEval/10,qwen3:8b,0.633,,compile_ok,,"    for i in range(len(string), -1, -1):
+        if string[:i] == string[:i][::-1]:
+            return string + string[:-i][::-1]","
+    for i in range(len(string), -1, -1):
+            if string[:i] == string[:i][::-1]:
+                return string + string[:-i][::-1]
+"
+HumanEval/11,qwen3:8b,0.616,,compile_ok,,"```python
+    result = []
+    for x, y in zip(a, b):
+        result.append('0' if x == y else '1')
+    return ''.join(result)
+```","
+    pass
+"
+HumanEval/12,qwen3:8b,0.618,,compile_ok,,"if not strings:
+        return None
+    max_len = max(len(s) for s in strings)
+    for s in strings:
+        if len(s) == max_len:
+            return s","
+    pass
+"
+HumanEval/13,qwen3:8b,0.546,,compile_ok,,"def greatest_common_divisor(a: int, b: int) -> int:
+    while b:
+        a, b = b, a % b
+    return a","
+def greatest_common_divisor(a: int, b: int) -> int:
+    while b:
+        a, b = b, a % b
+    return a
+"
+HumanEval/14,qwen3:8b,0.422,,compile_ok,,"```python
+    return [string[:i] for i in range(1, len(string) + 1)]
+```","
+    return [string[:i] for i in range(1, len(string) + 1)]
+"
+HumanEval/15,qwen3:8b,0.302,,compile_ok,,return ' '.join(str(i) for i in range(n + 1)),"
+    return ' '.join(str(i) for i in range(n + 1))
+"
+HumanEval/16,qwen3:8b,0.167,,compile_ok,,return len(set(string.lower())),"
+    return len(set(string.lower()))
+"
+HumanEval/17,qwen3:8b,1.104,,compile_ok,,"def parse_music(music_string: str) -> List[int]:
+    notes = music_string.split()
+    result = []
+    for note in notes:
+        if note == 'o':
+            result.append(4)
+        elif note == 'o|':
+            result.append(2)
+        elif note == '.|':
+            result.append(1)
+    return result","
+def parse_music(music_string: str) -> List[int]:
+    notes = music_string.split()
+    result = []
+    for note in notes:
+        if note == 'o':
+            result.append(4)
+        elif note == 'o|':
+            result.append(2)
+        elif note == '.|':
+            result.append(1)
+    return result
+"
+HumanEval/18,qwen3:8b,0.981,,compile_ok,,"def how_many_times(string: str, substring: str) -> int:
+    count = 0
+    start = 0
+    while True:
+        start = string.find(substring, start)
+        if start == -1:
+            break
+        count += 1
+        start += 1
+    return count","
+def how_many_times(string: str, substring: str) -> int:
+    count = 0
+    start = 0
+    while True:
+        start = string.find(substring, start)
+        if start == -1:
+            break
+        count += 1
+        start += 1
+    return count
+"
+HumanEval/19,qwen3:8b,1.325,,compile_ok,,"numbers_list = numbers.split()
+numeric_values = {'zero': 0, 'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9}
+sorted_list = sorted(numbers_list, key=lambda x: numeric_values[x])
+return ' '.join(sorted_list)","
+    numbers_list = numbers.split()
+    numeric_values = {'zero': 0, 'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9}
+    sorted_list = sorted(numbers_list, key=lambda x: numeric_values[x])
+    return ' '.join(sorted_list)
+"

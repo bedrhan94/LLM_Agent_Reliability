@@ -1,0 +1,1 @@
+{"instance_id": "pydata__xarray-4248", "model_name_or_path": "inspect_bootstrap_noop_xarray4248", "model_patch": "diff --git a/xarray/core/formatting.py b/xarray/core/formatting.py\n--- a/xarray/core/formatting.py\n+++ b/xarray/core/formatting.py\n@@ -1,3 +1,4 @@\n+# SWE-bench inspect bootstrap no-op patch.\n \"\"\"\n Formatting routines for __repr__.\n \"\"\"\n"}

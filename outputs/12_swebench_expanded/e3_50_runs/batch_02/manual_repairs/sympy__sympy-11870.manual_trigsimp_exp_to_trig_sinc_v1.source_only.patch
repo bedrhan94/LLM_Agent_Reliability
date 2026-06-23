@@ -1,0 +1,67 @@
+diff --git a/sympy/simplify/trigsimp.py b/sympy/simplify/trigsimp.py
+index 34a3bab3fc..9f66139cf5 100644
+--- a/sympy/simplify/trigsimp.py
++++ b/sympy/simplify/trigsimp.py
+@@ -425,6 +425,54 @@ def analyse_gens(gens, hints):
+ _trigs = (TrigonometricFunction, HyperbolicFunction)
+ 
+ 
++
++def _replace_sin_over_arg_with_sinc(expr):
++    """Replace sin(x)/x by sinc(x) inside multiplicative terms."""
++    from sympy.functions.elementary.trigonometric import sinc
++
++    def repl(term):
++        if not term.is_Mul:
++            return term
++
++        args = list(term.args)
++        for arg in list(args):
++            if getattr(arg, 'func', None) == sin:
++                x = arg.args[0]
++                inv = x**-1
++                if inv in args:
++                    args.remove(arg)
++                    args.remove(inv)
++                    args.append(sinc(x))
++                    return Mul(*args)
++
++        return term
++
++    return expr.replace(lambda x: x.is_Mul, repl)
++
++
++def _exp_to_trig_simplify(expr):
++    """Try a conservative exp(I*x) -> trig rewrite for trigsimp."""
++    if not expr.has(exp):
++        return expr
++
++    candidates = [expr]
++
++    for target in (sin, cos):
++        try:
++            candidate = expand_mul(expr.rewrite(target))
++            candidate = _replace_sin_over_arg_with_sinc(candidate)
++            candidates.append(candidate)
++        except Exception:
++            pass
++
++    best = min(candidates, key=count_ops)
++    if count_ops(best) <= count_ops(expr):
++        return best
++
++    return expr
++
++
++
+ def trigsimp(expr, **opts):
+     """
+     reduces expression by using known trig identities
+@@ -474,6 +522,7 @@ def trigsimp(expr, **opts):
+     from sympy.simplify.fu import fu
+ 
+     expr = sympify(expr)
++    expr = _exp_to_trig_simplify(expr)
+ 
+     try:
+         return expr._eval_trigsimp(**opts)

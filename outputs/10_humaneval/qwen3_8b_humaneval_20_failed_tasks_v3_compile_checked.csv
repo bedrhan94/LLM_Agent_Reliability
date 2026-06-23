@@ -1,0 +1,71 @@
+task_id,model,elapsed_sec,error,postprocess_status,postprocess_error,raw_response,completion_gen,completion_eval,result,passed
+HumanEval/0,qwen3:8b,0.823,,compile_ok,,"numbers.sort()
+    for i in range(len(numbers) - 1):
+        if numbers[i+1] - numbers[i] < threshold:
+            return True
+    return False","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/3,qwen3:8b,0.502,,compile_ok,,"balance = 0
+    for op in operations:
+        balance += op
+        if balance < 0:
+            return True
+    return False","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/6,qwen3:8b,1.282,,compile_ok,,"```python
+    groups = paren_string.split()
+    result = []
+    for group in groups:
+        max_depth = 0
+        current_depth = 0
+        for char in group:
+            if char == '(':
+                current_depth += 1
+                max_depth = max(max_depth, current_depth)
+            elif char == ')':
+                current_depth -= 1
+        result.append(max_depth)
+    return result
+```","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/9,qwen3:8b,0.657,,compile_ok,,"```python
+    result = []
+    current_max = float('-inf')
+    for num in numbers:
+        current_max = max(current_max, num)
+        result.append(current_max)
+    return result
+```","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/11,qwen3:8b,0.616,,compile_ok,,"```python
+    result = []
+    for x, y in zip(a, b):
+        result.append('0' if x == y else '1')
+    return ''.join(result)
+```","
+    pass
+","
+    pass
+",failed: ,False
+HumanEval/12,qwen3:8b,0.618,,compile_ok,,"if not strings:
+        return None
+    max_len = max(len(s) for s in strings)
+    for s in strings:
+        if len(s) == max_len:
+            return s","
+    pass
+","
+    pass
+",failed: ,False

@@ -1,0 +1,26 @@
+task_id,model,elapsed_sec,error,passed,result,prompt,raw_response,code,tests
+11,qwen3:8b,5.154,,True,,Write a python function to remove first and last occurrence of a given character from the string.,"def remove_Occ(s, char):
+    first = s.find(char)
+    if first == -1:
+        return s
+    last = s.rfind(char)
+    return s[:first] + s[first+1:last] + s[last+1:]","def remove_Occ(s, char):
+    first = s.find(char)
+    if first == -1:
+        return s
+    last = s.rfind(char)
+    return s[:first] + s[first+1:last] + s[last+1:]","[""assert remove_Occ(\""hello\"",\""l\"") == \""heo\"""", ""assert remove_Occ(\""abcda\"",\""a\"") == \""bcd\"""", ""assert remove_Occ(\""PHP\"",\""P\"") == \""H\""""]"
+12,qwen3:8b,0.37,,True,,Write a function to sort a given matrix in ascending order according to the sum of its rows.,"def sort_matrix(matrix):
+    return sorted(matrix, key=lambda row: sum(row))","def sort_matrix(matrix):
+    return sorted(matrix, key=lambda row: sum(row))","[""assert sort_matrix([[1, 2, 3], [2, 4, 5], [1, 1, 1]])==[[1, 1, 1], [1, 2, 3], [2, 4, 5]]"", ""assert sort_matrix([[1, 2, 3], [-2, 4, -5], [1, -1, 1]])==[[-2, 4, -5], [1, -1, 1], [1, 2, 3]]"", ""assert sort_matrix([[5,8,9],[6,4,3],[2,1,4]])==[[2, 1, 4], [6, 4, 3], [5, 8, 9]]""]"
+14,qwen3:8b,1.086,,True,,Write a python function to find the volume of a triangular prism.,"def find_Volume(base_length, height, prism_length):
+    return (base_length * height // 2) * prism_length
+
+assert find_Volume(10,8,6) == 240
+assert find_Volume(3,2,2) == 6
+assert find_Volume(1,2,1) == 1","def find_Volume(base_length, height, prism_length):
+    return (base_length * height // 2) * prism_length
+
+assert find_Volume(10,8,6) == 240
+assert find_Volume(3,2,2) == 6
+assert find_Volume(1,2,1) == 1","[""assert find_Volume(10,8,6) == 240"", ""assert find_Volume(3,2,2) == 6"", ""assert find_Volume(1,2,1) == 1""]"

@@ -1,0 +1,5 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,empty_patch,error,interpretation
+astropy__astropy-7746,ollama_chat/qwen3:8b,general_prompt,0,0,0,0,1,"General prompt found astropy/wcs/wcs.py but entered an empty git diff loop without applying a patch."
+astropy__astropy-7746,manual_repaired_astropy7746_wcs_empty_arrays_v1,repair_v1,0,0,0,1,0,"First repair did not apply because the searched source block did not exactly match the actual code, resulting in an empty patch."
+astropy__astropy-7746,manual_repaired_astropy7746_wcs_empty_arrays_v2,repair_v2,1,0,1,0,0,"Handled empty list-of-arrays and single-array input locally, and WCS tests passed, but hidden SWE-bench expectations were not fully satisfied."
+astropy__astropy-7746,manual_repaired_astropy7746_wcs_empty_arrays_v3,repair_v3,1,1,0,0,0,"Returned early for empty axes before broadcast and handled empty single-array forms, avoiding wcslib calls; SWE-bench passed."

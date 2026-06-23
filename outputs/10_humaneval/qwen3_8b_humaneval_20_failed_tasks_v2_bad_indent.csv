@@ -1,0 +1,361 @@
+task_id,model,elapsed_sec,error,raw_response,completion_gen,completion_eval,result,passed
+HumanEval/0,qwen3:8b,0.832,,"    for i in range(len(numbers)):
+        for j in range(i + 1, len(numbers)):
+            if abs(numbers[i] - numbers[j]) < threshold:
+                return True
+    return False","
+    for i in range(len(numbers)):
+            for j in range(i + 1, len(numbers)):
+                if abs(numbers[i] - numbers[j]) < threshold:
+                    return True
+        return False
+","
+    for i in range(len(numbers)):
+            for j in range(i + 1, len(numbers)):
+                if abs(numbers[i] - numbers[j]) < threshold:
+                    return True
+        return False
+","failed: unindent does not match any outer indentation level (<string>, line 17)",False
+HumanEval/1,qwen3:8b,1.33,,"    result = []
+    current_group = []
+    depth = 0
+    for char in paren_string.replace(' ', ''):
+        if char == '(':
+            depth += 1
+            current_group.append(char)
+        elif char == ')':
+            depth -= 1
+            current_group.append(char)
+            if depth == 0:
+                result.append(''.join(current_group))
+                current_group = []
+    return result","
+    result = []
+        current_group = []
+        depth = 0
+        for char in paren_string.replace(' ', ''):
+            if char == '(':
+                depth += 1
+                current_group.append(char)
+            elif char == ')':
+                depth -= 1
+                current_group.append(char)
+                if depth == 0:
+                    result.append(''.join(current_group))
+                    current_group = []
+        return result
+","
+    result = []
+        current_group = []
+        depth = 0
+        for char in paren_string.replace(' ', ''):
+            if char == '(':
+                depth += 1
+                current_group.append(char)
+            elif char == ')':
+                depth -= 1
+                current_group.append(char)
+                if depth == 0:
+                    result.append(''.join(current_group))
+                    current_group = []
+        return result
+","failed: unexpected indent (<string>, line 14)",False
+HumanEval/3,qwen3:8b,0.515,,"    balance = 0
+    for op in operations:
+        balance += op
+        if balance < 0:
+            return True
+    return False","
+    balance = 0
+        for op in operations:
+            balance += op
+            if balance < 0:
+                return True
+        return False
+","
+    balance = 0
+        for op in operations:
+            balance += op
+            if balance < 0:
+                return True
+        return False
+","failed: unexpected indent (<string>, line 15)",False
+HumanEval/4,qwen3:8b,0.462,,"    mean = sum(numbers) / len(numbers)
+    return sum(abs(x - mean) for x in numbers) / len(numbers)","
+    mean = sum(numbers) / len(numbers)
+        return sum(abs(x - mean) for x in numbers) / len(numbers)
+","
+    mean = sum(numbers) / len(numbers)
+        return sum(abs(x - mean) for x in numbers) / len(numbers)
+","failed: unexpected indent (<string>, line 15)",False
+HumanEval/5,qwen3:8b,0.599,,"    result = []
+    for i, num in enumerate(numbers):
+        result.append(num)
+        if i < len(numbers) - 1:
+            result.append(delimeter)
+    return result","
+    result = []
+        for i, num in enumerate(numbers):
+            result.append(num)
+            if i < len(numbers) - 1:
+                result.append(delimeter)
+        return result
+","
+    result = []
+        for i, num in enumerate(numbers):
+            result.append(num)
+            if i < len(numbers) - 1:
+                result.append(delimeter)
+        return result
+","failed: unexpected indent (<string>, line 13)",False
+HumanEval/6,qwen3:8b,1.497,,"    max_depth = 0
+    current_depth = 0
+    result = []
+    groups = paren_string.split()
+    for group in groups:
+        for char in group:
+            if char == '(':
+                current_depth += 1
+                max_depth = max(max_depth, current_depth)
+            elif char == ')':
+                current_depth = max(0, current_depth - 1)
+        result.append(max_depth)
+        current_depth = 0
+        max_depth = 0
+    return result","
+    max_depth = 0
+        current_depth = 0
+        result = []
+        groups = paren_string.split()
+        for group in groups:
+            for char in group:
+                if char == '(':
+                    current_depth += 1
+                    max_depth = max(max_depth, current_depth)
+                elif char == ')':
+                    current_depth = max(0, current_depth - 1)
+            result.append(max_depth)
+            current_depth = 0
+            max_depth = 0
+        return result
+","
+    max_depth = 0
+        current_depth = 0
+        result = []
+        groups = paren_string.split()
+        for group in groups:
+            for char in group:
+                if char == '(':
+                    current_depth += 1
+                    max_depth = max(max_depth, current_depth)
+                elif char == ')':
+                    current_depth = max(0, current_depth - 1)
+            result.append(max_depth)
+            current_depth = 0
+            max_depth = 0
+        return result
+","failed: unexpected indent (<string>, line 14)",False
+HumanEval/8,qwen3:8b,0.568,,"    total_sum = sum(numbers)
+    total_product = 1
+    for num in numbers:
+        total_product *= num
+    return (total_sum, total_product)","
+    total_sum = sum(numbers)
+        total_product = 1
+        for num in numbers:
+            total_product *= num
+        return (total_sum, total_product)
+","
+    total_sum = sum(numbers)
+        total_product = 1
+        for num in numbers:
+            total_product *= num
+        return (total_sum, total_product)
+","failed: unexpected indent (<string>, line 14)",False
+HumanEval/9,qwen3:8b,0.589,,"    result = []
+    current_max = float('-inf')
+    for num in numbers:
+        current_max = max(current_max, num)
+        result.append(current_max)
+    return result","
+    result = []
+        current_max = float('-inf')
+        for num in numbers:
+            current_max = max(current_max, num)
+            result.append(current_max)
+        return result
+","
+    result = []
+        current_max = float('-inf')
+        for num in numbers:
+            current_max = max(current_max, num)
+            result.append(current_max)
+        return result
+","failed: unexpected indent (<string>, line 12)",False
+HumanEval/11,qwen3:8b,0.652,,"    result = []
+    for x, y in zip(a, b):
+        if x != y:
+            result.append('1')
+        else:
+            result.append('0')
+    return ''.join(result)","
+    result = []
+        for x, y in zip(a, b):
+            if x != y:
+                result.append('1')
+            else:
+                result.append('0')
+        return ''.join(result)
+","
+    result = []
+        for x, y in zip(a, b):
+            if x != y:
+                result.append('1')
+            else:
+                result.append('0')
+        return ''.join(result)
+","failed: unexpected indent (<string>, line 12)",False
+HumanEval/12,qwen3:8b,0.631,,"    if not strings:
+        return None
+    max_len = max(len(s) for s in strings)
+    for s in strings:
+        if len(s) == max_len:
+            return s","
+    if not strings:
+            return None
+        max_len = max(len(s) for s in strings)
+        for s in strings:
+            if len(s) == max_len:
+                return s
+","
+    if not strings:
+            return None
+        max_len = max(len(s) for s in strings)
+        for s in strings:
+            if len(s) == max_len:
+                return s
+","failed: unindent does not match any outer indentation level (<string>, line 17)",False
+HumanEval/13,qwen3:8b,0.358,,"    while b:
+        a, b = b, a % b
+    return abs(a)","
+    while b:
+            a, b = b, a % b
+        return abs(a)
+","
+    while b:
+            a, b = b, a % b
+        return abs(a)
+","failed: unindent does not match any outer indentation level (<string>, line 13)",False
+HumanEval/14,qwen3:8b,0.479,,"    result = []
+    for i in range(1, len(string) + 1):
+        result.append(string[:i])
+    return result","
+    result = []
+        for i in range(1, len(string) + 1):
+            result.append(string[:i])
+        return result
+","
+    result = []
+        for i in range(1, len(string) + 1):
+            result.append(string[:i])
+        return result
+","failed: unexpected indent (<string>, line 11)",False
+HumanEval/17,qwen3:8b,0.926,,"    notes = music_string.split()
+    result = []
+    for note in notes:
+        if note == 'o':
+            result.append(4)
+        elif note == 'o|':
+            result.append(2)
+        elif note == '.|':
+            result.append(1)
+    return result","
+    notes = music_string.split()
+        result = []
+        for note in notes:
+            if note == 'o':
+                result.append(4)
+            elif note == 'o|':
+                result.append(2)
+            elif note == '.|':
+                result.append(1)
+        return result
+","
+    notes = music_string.split()
+        result = []
+        for note in notes:
+            if note == 'o':
+                result.append(4)
+            elif note == 'o|':
+                result.append(2)
+            elif note == '.|':
+                result.append(1)
+        return result
+","failed: unexpected indent (<string>, line 19)",False
+HumanEval/18,qwen3:8b,0.546,,"while True:
+    start = string.find(substring)
+    if start == -1:
+        break
+    string = string[start + 1:]
+    yield 1","
+    while True:
+        start = string.find(substring)
+        if start == -1:
+            break
+        string = string[start + 1:]
+        yield 1
+","
+    while True:
+        start = string.find(substring)
+        if start == -1:
+            break
+        string = string[start + 1:]
+        yield 1
+",failed: ,False
+HumanEval/19,qwen3:8b,1.551,,"    numbers_list = numbers.split()
+    number_map = {
+        'zero': '0',
+        'one': '1',
+        'two': '2',
+        'three': '3',
+        'four': '4',
+        'five': '5',
+        'six': '6',
+        'seven': '7',
+        'eight': '8',
+        'nine': '9'
+    }
+    sorted_numbers = sorted(numbers_list, key=lambda x: number_map[x])
+    return ' '.join(sorted_numbers)","
+    numbers_list = numbers.split()
+        number_map = {
+            'zero': '0',
+            'one': '1',
+            'two': '2',
+            'three': '3',
+            'four': '4',
+            'five': '5',
+            'six': '6',
+            'seven': '7',
+            'eight': '8',
+            'nine': '9'
+        }
+        sorted_numbers = sorted(numbers_list, key=lambda x: number_map[x])
+        return ' '.join(sorted_numbers)
+","
+    numbers_list = numbers.split()
+        number_map = {
+            'zero': '0',
+            'one': '1',
+            'two': '2',
+            'three': '3',
+            'four': '4',
+            'five': '5',
+            'six': '6',
+            'seven': '7',
+            'eight': '8',
+            'nine': '9'
+        }
+        sorted_numbers = sorted(numbers_list, key=lambda x: number_map[x])
+        return ' '.join(sorted_numbers)
+","failed: unexpected indent (<string>, line 13)",False

@@ -1,0 +1,39 @@
+diff --git a/sympy/printing/ccode.py b/sympy/printing/ccode.py
+index 30a07a7b59..13b8295ee1 100644
+--- a/sympy/printing/ccode.py
++++ b/sympy/printing/ccode.py
+@@ -218,6 +218,11 @@ def _print_ITE(self, expr):
+         _piecewise = Piecewise((expr.args[1], expr.args[0]), (expr.args[2], True))
+         return self._print(_piecewise)
+ 
++    def _print_sinc(self, expr):
++        from sympy.functions import Piecewise, sin
++        arg = expr.args[0]
++        return self._print(Piecewise((sin(arg)/arg, arg != S.Zero), (S.One, True)))
++
+     def _print_MatrixElement(self, expr):
+         return "{0}[{1}]".format(expr.parent, expr.j +
+                 expr.i*expr.parent.shape[1])
+diff --git a/sympy/printing/tests/test_ccode.py b/sympy/printing/tests/test_ccode.py
+index d8e449d853..a3b04a865c 100644
+--- a/sympy/printing/tests/test_ccode.py
++++ b/sympy/printing/tests/test_ccode.py
+@@ -1,6 +1,6 @@
+ from sympy.core import (pi, oo, symbols, Rational, Integer,
+                         GoldenRatio, EulerGamma, Catalan, Lambda, Dummy, Eq)
+-from sympy.functions import (Piecewise, sin, cos, Abs, exp, ceiling, sqrt,
++from sympy.functions import (Piecewise, sin, cos, sinc, Abs, exp, ceiling, sqrt,
+                              gamma, sign)
+ from sympy.sets import Range
+ from sympy.logic import ITE
+@@ -120,6 +120,10 @@ def test_ccode_boolean():
+     assert ccode((x | y) & z) == "z && (x || y)"
+ 
+ 
++
++def test_ccode_sinc():
++    assert ccode(sinc(x)) == "((x != 0) ? (\n   sin(x)/x\n)\n: (\n   1\n))"
++
+ def test_ccode_Piecewise():
+     expr = Piecewise((x, x < 1), (x**2, True))
+     assert ccode(expr) == (

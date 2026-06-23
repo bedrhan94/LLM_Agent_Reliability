@@ -1,0 +1,4 @@
+model,benchmark,task_count,run_label,adapter_description,passed_count,failed_count,pass_at_1,notes
+qwen3:8b,HumanEval-20,20,v1_simple_adapter,initial body-cleaning adapter,17,3,0.85,best observed run; some syntax failures remained
+qwen3:8b,HumanEval-20,20,v3_compile_checked,compile-checked postprocess adapter,14,6,0.70,postprocess improved syntax checking but output changed
+qwen3:8b,HumanEval-20,20,v4_normalized_adapter,more aggressive normalization adapter,7,13,0.35,over-normalization/prompt sensitivity observed

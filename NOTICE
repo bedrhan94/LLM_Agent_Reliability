@@ -1,0 +1,18 @@
+RAPS — Reliability Assessment of Patch-generating LLM Software-repair agents
+
+Licensed under the Apache License, Version 2.0.
+
+This project builds on and evaluates against the following third-party
+open-source components, each under its own license:
+
+- SWE-bench (https://github.com/princeton-nlp/SWE-bench) — benchmark and
+  evaluation harness.
+- mini-swe-agent (https://github.com/SWE-agent/mini-swe-agent) — agent
+  scaffold used to run model-based repair attempts.
+- Ollama (https://ollama.com) — local model serving used to run the
+  evaluated open-weight models.
+- Qwen2.5-Coder and Qwen3 model families (Alibaba Cloud) — open-weight
+  models evaluated in this study, served locally via Ollama.
+
+This NOTICE file is provided for informational purposes only and does not
+modify the Apache License 2.0 terms under which this repository is released.

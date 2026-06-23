@@ -1,0 +1,1 @@
+instance_id,repository,attempt_index,intervention_type,patch_author_source,human_minutes,model_name,temperature,seed,prompt_tokens,completion_tokens,local_test_result,swebench_resolved,notes

@@ -1,0 +1,4 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,error,interpretation
+astropy__astropy-14365,ollama_chat/qwen3:8b,general_prompt,0,0,0,1,"General prompt found qdp.py and test_qdp.py but entered an empty git diff loop without producing a valid patch."
+astropy__astropy-14365,manual_repaired_astropy14365_qdp_case_insensitive,repair_v1,1,0,1,0,"Case-insensitive command recognition fixed lowercase READ commands but lowercase no values still failed during numeric conversion."
+astropy__astropy-14365,manual_repaired_astropy14365_qdp_case_insensitive_v2,repair_v2,1,1,0,0,"Case-insensitive command recognition plus case-insensitive NO parsing passed SWE-bench."

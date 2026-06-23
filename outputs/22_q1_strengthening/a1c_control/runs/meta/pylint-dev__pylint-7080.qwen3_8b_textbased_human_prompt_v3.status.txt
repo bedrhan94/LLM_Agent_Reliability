@@ -1,0 +1,10 @@
+CONDITION=a1c_control
+INSTANCE_ID=pylint-dev__pylint-7080
+MODEL_TAG=qwen3_8b_textbased_human_prompt_v3
+MODEL_NAME=ollama_chat/qwen3:8b
+CONFIG=configs/mini_swebench_ollama_qwen3_8b_textbased_human_prompt_v3.yaml
+START_TIME=2026-06-18T07:50:39+03:00
+RUN_EXIT=124
+END_TIME=2026-06-18T08:04:02+03:00
+RUN_EXIT=124
+END_TIME=2026-06-18T08:05:39+03:00

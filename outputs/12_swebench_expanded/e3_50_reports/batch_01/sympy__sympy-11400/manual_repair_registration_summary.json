@@ -1,0 +1,22 @@
+{
+  "instance_id": "sympy__sympy-11400",
+  "batch": "batch_01",
+  "manual_repair": "manual_ccode_sinc_v4",
+  "resolved": true,
+  "repair_attempts": 4,
+  "run_id": "e3_batch01_sympy11400_manual_ccode_sinc_v4",
+  "model_name": "e3_manual_repaired_sympy_ccode_sinc_v4",
+  "copied_files": [
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/e3_manual_repaired_sympy_ccode_sinc_v4.e3_batch01_sympy11400_manual_ccode_sinc_v4.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/eval.sh",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/report.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/test_output.txt",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/run_instance.log",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/sympy__sympy-11400/patch.diff"
+  ],
+  "failed_attempts_archived": [
+    "v1_unresolved",
+    "v2_unresolved",
+    "v3_unresolved"
+  ]
+}

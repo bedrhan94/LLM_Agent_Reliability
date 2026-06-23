@@ -1,0 +1,9 @@
+INSTANCE_ID=matplotlib__matplotlib-18869
+START_TIME=2026-05-10T14:11:49+03:00
+LOG_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_logs/matplotlib__matplotlib-18869.qwen3_8b_general.log
+TRAJ_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/matplotlib__matplotlib-18869.qwen3_8b_general.traj.json
+RUN_TIMEOUT_SECONDS=900
+Cleaning old minisweagent containers...
+Running mini-extra swebench-single...
+RUN_EXIT=1
+END_TIME=2026-05-10T14:16:57+03:00

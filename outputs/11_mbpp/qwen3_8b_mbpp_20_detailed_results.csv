@@ -1,0 +1,224 @@
+task_id,model,elapsed_sec,error,passed,result,prompt,raw_response,code,tests
+11,qwen3:8b,1.005,,True,,Write a python function to remove first and last occurrence of a given character from the string.,"def remove_Occ(s, char):
+    first = s.find(char)
+    if first == -1:
+        return s
+    last = s.rfind(char)
+    return s[:first] + s[first+1:last] + s[last+1:]","def remove_Occ(s, char):
+    first = s.find(char)
+    if first == -1:
+        return s
+    last = s.rfind(char)
+    return s[:first] + s[first+1:last] + s[last+1:]","[""assert remove_Occ(\""hello\"",\""l\"") == \""heo\"""", ""assert remove_Occ(\""abcda\"",\""a\"") == \""bcd\"""", ""assert remove_Occ(\""PHP\"",\""P\"") == \""H\""""]"
+12,qwen3:8b,0.348,,True,,Write a function to sort a given matrix in ascending order according to the sum of its rows.,"def sort_matrix(matrix):
+    return sorted(matrix, key=lambda x: sum(x))","def sort_matrix(matrix):
+    return sorted(matrix, key=lambda x: sum(x))","[""assert sort_matrix([[1, 2, 3], [2, 4, 5], [1, 1, 1]])==[[1, 1, 1], [1, 2, 3], [2, 4, 5]]"", ""assert sort_matrix([[1, 2, 3], [-2, 4, -5], [1, -1, 1]])==[[-2, 4, -5], [1, -1, 1], [1, 2, 3]]"", ""assert sort_matrix([[5,8,9],[6,4,3],[2,1,4]])==[[2, 1, 4], [6, 4, 3], [5, 8, 9]]""]"
+14,qwen3:8b,1.079,,True,,Write a python function to find the volume of a triangular prism.,"def find_Volume(base_length, height, prism_length):
+    return (base_length * height // 2) * prism_length
+
+assert find_Volume(10,8,6) == 240
+assert find_Volume(3,2,2) == 6
+assert find_Volume(1,2,1) == 1","def find_Volume(base_length, height, prism_length):
+    return (base_length * height // 2) * prism_length
+
+assert find_Volume(10,8,6) == 240
+assert find_Volume(3,2,2) == 6
+assert find_Volume(1,2,1) == 1","[""assert find_Volume(10,8,6) == 240"", ""assert find_Volume(3,2,2) == 6"", ""assert find_Volume(1,2,1) == 1""]"
+16,qwen3:8b,0.614,,True,,Write a function to that returns true if the input string contains sequences of lowercase letters joined with an underscore and false otherwise.,"def text_lowercase_underscore(s):
+    return '__' not in s and '_' in s and s == s.lower() and all(c.islower() or c == '_' for c in s)","def text_lowercase_underscore(s):
+    return '__' not in s and '_' in s and s == s.lower() and all(c.islower() or c == '_' for c in s)","[""assert text_lowercase_underscore(\""aab_cbbbc\"")==(True)"", ""assert text_lowercase_underscore(\""aab_Abbbc\"")==(False)"", ""assert text_lowercase_underscore(\""Aaab_abbbc\"")==(False)""]"
+17,qwen3:8b,0.743,,True,,Write a function that returns the perimeter of a square given its side length as input.,"def square_perimeter(side):
+    return 4 * side
+
+assert square_perimeter(10) == 40
+assert square_perimeter(5) == 20
+assert square_perimeter(4) == 16","def square_perimeter(side):
+    return 4 * side
+
+assert square_perimeter(10) == 40
+assert square_perimeter(5) == 20
+assert square_perimeter(4) == 16","[""assert square_perimeter(10)==40"", ""assert square_perimeter(5)==20"", ""assert square_perimeter(4)==16""]"
+18,qwen3:8b,0.466,,True,,Write a function to remove characters from the first string which are present in the second string.,"def remove_dirty_chars(s1, s2):
+    return ''.join(c for c in s1 if c not in set(s2))","def remove_dirty_chars(s1, s2):
+    return ''.join(c for c in s1 if c not in set(s2))","[""assert remove_dirty_chars(\""probasscurve\"", \""pros\"") == 'bacuve'"", ""assert remove_dirty_chars(\""digitalindia\"", \""talent\"") == 'digiidi'"", ""assert remove_dirty_chars(\""exoticmiles\"", \""toxic\"") == 'emles'""]"
+19,qwen3:8b,0.291,,False,"File ""/tmp/tmp7szt07ay.py"", line 4
+    return len(set(arr)) != len(arr]
+                                   ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('",Write a function to find whether a given array of integers contains any duplicate element.,"def test_duplicate(arr):
+    return len(set(arr)) != len(arr]","def test_duplicate(arr):
+    return len(set(arr)) != len(arr]","[""assert test_duplicate(([1,2,3,4,5]))==False"", ""assert test_duplicate(([1,2,3,4, 4]))==True"", ""assert test_duplicate([1,1,2,2,3,3,4,4,5])==True""]"
+20,qwen3:8b,1.037,,False,"Traceback (most recent call last):
+  File ""/tmp/tmpa6067n3b.py"", line 15, in <module>
+    assert is_woodall(383) == True
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError",Write a function to check if the given number is woodball or not.,"```python
+def is_woodall(n):
+    if n <= 0:
+        return False
+    i = 1
+    while True:
+        woodall = i * (2 ** i)
+        if woodall == n:
+            return True
+        elif woodall > n:
+            return False
+        i += 1
+```","def is_woodall(n):
+    if n <= 0:
+        return False
+    i = 1
+    while True:
+        woodall = i * (2 ** i)
+        if woodall == n:
+            return True
+        elif woodall > n:
+            return False
+        i += 1","[""assert is_woodall(383) == True"", ""assert is_woodall(254) == False"", ""assert is_woodall(200) == False""]"
+56,qwen3:8b,0.899,,True,,Write a python function to check if a given number is one less than twice its reverse.,"def check(n):
+    reversed_n = int(str(n)[::-1])
+    return 2 * reversed_n - 1 == n
+
+assert check(70) == False
+assert check(23) == False
+assert check(73) == True","def check(n):
+    reversed_n = int(str(n)[::-1])
+    return 2 * reversed_n - 1 == n
+
+assert check(70) == False
+assert check(23) == False
+assert check(73) == True","[""assert check(70) == False"", ""assert check(23) == False"", ""assert check(73) == True""]"
+57,qwen3:8b,0.422,,True,,Write a python function to find the largest number that can be formed with the given list of digits.,"def find_Max_Num(digits):
+    digits.sort(reverse=True)
+    return int(''.join(map(str, digits)))","def find_Max_Num(digits):
+    digits.sort(reverse=True)
+    return int(''.join(map(str, digits)))","[""assert find_Max_Num([1,2,3]) == 321"", ""assert find_Max_Num([4,5,6,1]) == 6541"", ""assert find_Max_Num([1,2,3,9]) == 9321""]"
+58,qwen3:8b,0.542,,True,,Write a python function to check whether the given two integers have opposite sign or not.,"def opposite_Signs(a, b):
+    return (a > 0 and b < 0) or (a < 0 and b > 0)","def opposite_Signs(a, b):
+    return (a > 0 and b < 0) or (a < 0 and b > 0)","[""assert opposite_Signs(1,-2) == True"", ""assert opposite_Signs(3,2) == False"", ""assert opposite_Signs(-10,-10) == False"", ""assert opposite_Signs(-2,2) == True""]"
+59,qwen3:8b,0.85,,True,,Write a function to find the nth octagonal number.,"def is_octagonal(n):
+    return n * (3 * n - 2)
+
+assert is_octagonal(5) == 65
+assert is_octagonal(10) == 280
+assert is_octagonal(15) == 645","def is_octagonal(n):
+    return n * (3 * n - 2)
+
+assert is_octagonal(5) == 65
+assert is_octagonal(10) == 280
+assert is_octagonal(15) == 645","[""assert is_octagonal(5) == 65"", ""assert is_octagonal(10) == 280"", ""assert is_octagonal(15) == 645""]"
+61,qwen3:8b,1.028,,True,,Write a python function to count the number of substrings with the sum of digits equal to their length.,"def count_Substrings(s):
+    count = 0
+    n = len(s)
+    for i in range(n):
+        current_sum = 0
+        for j in range(i, n):
+            current_sum += int(s[j])
+            if current_sum == j - i + 1:
+                count += 1
+    return count","def count_Substrings(s):
+    count = 0
+    n = len(s)
+    for i in range(n):
+        current_sum = 0
+        for j in range(i, n):
+            current_sum += int(s[j])
+            if current_sum == j - i + 1:
+                count += 1
+    return count","[""assert count_Substrings('112112') == 6"", ""assert count_Substrings('111') == 6"", ""assert count_Substrings('1101112') == 12""]"
+62,qwen3:8b,0.222,,True,,Write a python function to find smallest number in a list.,"def smallest_num(lst):
+    return min(lst)","def smallest_num(lst):
+    return min(lst)","[""assert smallest_num([10, 20, 1, 45, 99]) == 1"", ""assert smallest_num([1, 2, 3]) == 1"", ""assert smallest_num([45, 46, 50, 60]) == 45""]"
+63,qwen3:8b,2.169,,False,"Traceback (most recent call last):
+  File ""/tmp/tmp3q3bjj29.py"", line 11, in <module>
+    assert max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) == 7
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError",Write a function to find the maximum difference between available pairs in the given tuple list.,"def max_difference(pairs):
+    max_diff = 0
+    for a, b in pairs:
+        diff = b - a
+        if diff > max_diff:
+            max_diff = diff
+    return max_diff
+
+assert max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) == 7
+assert max_difference([(4, 6), (2, 17), (9, 13), (11, 12)]) == 15
+assert max_difference([(12, 35), (21, 27), (13, 23), (41, 22)]) == 23","def max_difference(pairs):
+    max_diff = 0
+    for a, b in pairs:
+        diff = b - a
+        if diff > max_diff:
+            max_diff = diff
+    return max_diff
+
+assert max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) == 7
+assert max_difference([(4, 6), (2, 17), (9, 13), (11, 12)]) == 15
+assert max_difference([(12, 35), (21, 27), (13, 23), (41, 22)]) == 23","[""assert max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) == 7"", ""assert max_difference([(4, 6), (2, 17), (9, 13), (11, 12)]) == 15"", ""assert max_difference([(12, 35), (21, 27), (13, 23), (41, 22)]) == 23""]"
+64,qwen3:8b,0.358,,True,,Write a function to sort a list of tuples using the second value of each tuple.,"def subject_marks(lst):
+    return sorted(lst, key=lambda x: x[1])","def subject_marks(lst):
+    return sorted(lst, key=lambda x: x[1])","[""assert subject_marks([('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)])==[('Social sciences', 82), ('English', 88), ('Science', 90), ('Maths', 97)]"", ""assert subject_marks([('Telugu',49),('Hindhi',54),('Social',33)])==([('Social',33),('Telugu',49),('Hindhi',54)])"", ""assert subject_marks([('Physics',96),('Chemistry',97),('Biology',45)])==([('Biology',45),('Physics',96),('Chemistry',97)])""]"
+65,qwen3:8b,1.79,,True,,Write a function to flatten a list and sum all of its elements.,"def recursive_list_sum(lst):
+    total = 0
+    for item in lst:
+        if isinstance(item, list):
+            total += recursive_list_sum(item)
+        else:
+            total += item
+    return total
+
+assert recursive_list_sum(([1, 2, [3,4],[5,6]]))==21
+assert recursive_list_sum(([7, 10, [15,14],[19,41]]))==106
+assert recursive_list_sum(([10, 20, [30,40],[50,60]]))==210","def recursive_list_sum(lst):
+    total = 0
+    for item in lst:
+        if isinstance(item, list):
+            total += recursive_list_sum(item)
+        else:
+            total += item
+    return total
+
+assert recursive_list_sum(([1, 2, [3,4],[5,6]]))==21
+assert recursive_list_sum(([7, 10, [15,14],[19,41]]))==106
+assert recursive_list_sum(([10, 20, [30,40],[50,60]]))==210","[""assert recursive_list_sum(([1, 2, [3,4],[5,6]]))==21"", ""assert recursive_list_sum(([7, 10, [15,14],[19,41]]))==106"", ""assert recursive_list_sum(([10, 20, [30,40],[50,60]]))==210""]"
+66,qwen3:8b,0.985,,True,,Write a python function to count the number of positive numbers in a list.,"def pos_count(lst):
+    return sum(1 for x in lst if x > 0)
+
+assert pos_count([1,-2,3,-4]) == 2
+assert pos_count([3,4,5,-1]) == 3
+assert pos_count([1,2,3,4]) == 4","def pos_count(lst):
+    return sum(1 for x in lst if x > 0)
+
+assert pos_count([1,-2,3,-4]) == 2
+assert pos_count([3,4,5,-1]) == 3
+assert pos_count([1,2,3,4]) == 4","[""assert pos_count([1,-2,3,-4]) == 2"", ""assert pos_count([3,4,5,-1]) == 3"", ""assert pos_count([1,2,3,4]) == 4""]"
+67,qwen3:8b,1.814,,False,"Traceback (most recent call last):
+  File ""/tmp/tmpl71atsqm.py"", line 14, in <module>
+    assert bell_number(2)==2
+           ^^^^^^^^^^^^^^^^^
+AssertionError",Write a function to find the number of ways to partition a set of Bell numbers.,"```python
+def bell_number(n):
+    if n == 0:
+        return 1
+    bell = [[0] * (n + 1) for _ in range(n + 1)]
+    bell[0][0] = 1
+    for i in range(1, n + 1):
+        bell[i][0] = 1
+        for j in range(1, i + 1):
+            bell[i][j] = bell[i - 1][j - 1] + bell[i - 1][j]
+    return bell[n][0]
+```","def bell_number(n):
+    if n == 0:
+        return 1
+    bell = [[0] * (n + 1) for _ in range(n + 1)]
+    bell[0][0] = 1
+    for i in range(1, n + 1):
+        bell[i][0] = 1
+        for j in range(1, i + 1):
+            bell[i][j] = bell[i - 1][j - 1] + bell[i - 1][j]
+    return bell[n][0]","[""assert bell_number(2)==2"", ""assert bell_number(10)==115975"", ""assert bell_number(56)==6775685320645824322581483068371419745979053216268760300""]"
+68,qwen3:8b,0.852,,True,,Write a python function to check whether the given array is monotonic or not.,"def is_Monotonic(arr):
+    increasing = all(arr[i] <= arr[i+1] for i in range(len(arr)-1))
+    decreasing = all(arr[i] >= arr[i+1] for i in range(len(arr)-1))
+    return increasing or decreasing","def is_Monotonic(arr):
+    increasing = all(arr[i] <= arr[i+1] for i in range(len(arr)-1))
+    decreasing = all(arr[i] >= arr[i+1] for i in range(len(arr)-1))
+    return increasing or decreasing","[""assert is_Monotonic([6, 5, 4, 4]) == True"", ""assert is_Monotonic([1, 2, 2, 3]) == True"", ""assert is_Monotonic([1, 3, 2]) == False""]"

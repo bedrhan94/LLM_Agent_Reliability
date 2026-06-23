@@ -1,0 +1,8 @@
+CONDITION=a1b_run2
+INSTANCE_ID=django__django-11019
+MODEL_TAG=qwen25coder_7b_human_prompt_v3_run2
+MODEL_NAME=ollama_chat/qwen2.5-coder:7b
+CONFIG=configs/mini_swebench_ollama_qwen25coder_7b_human_prompt_v3.yaml
+START_TIME=2026-06-18T18:23:44+03:00
+RUN_EXIT=1
+END_TIME=2026-06-18T18:24:17+03:00

@@ -1,0 +1,20 @@
+{"task_id": "HumanEval/0", "completion": "\n    pass\n"}
+{"task_id": "HumanEval/1", "completion": "\n    paren_string = paren_string.replace(' ', '')\n    result = []\n    current_group = ''\n    balance = 0\n    for char in paren_string:\n        if char == '(':\n            balance += 1\n            current_group += char\n        elif char == ')':\n            balance -= 1\n            current_group += char\n            if balance == 0:\n                result.append(current_group)\n                current_group = ''\n    return result\n"}
+{"task_id": "HumanEval/2", "completion": "\nimport math\n\ndef truncate_number(number: float) -> float:\n    return number - math.floor(number)\n"}
+{"task_id": "HumanEval/3", "completion": "\n    pass\n"}
+{"task_id": "HumanEval/4", "completion": "\nimport statistics\n\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    mean = statistics.mean(numbers)\n    return sum(abs(x - mean) for x in numbers) / len(numbers)\n"}
+{"task_id": "HumanEval/5", "completion": "\n    numbers_with_delimiter = []\n    for i, num in enumerate(numbers):\n        numbers_with_delimiter.append(num)\n        if i < len(numbers) - 1:\n            numbers_with_delimiter.append(delimeter)\n    return numbers_with_delimiter\n"}
+{"task_id": "HumanEval/6", "completion": "\n    pass\n"}
+{"task_id": "HumanEval/7", "completion": "\n    return [s for s in strings if substring in s]\n"}
+{"task_id": "HumanEval/8", "completion": "\nsum_product = lambda numbers: (sum(numbers), 1 if not numbers else eval('*'.join(map(str, numbers))))\n"}
+{"task_id": "HumanEval/9", "completion": "\n    pass\n"}
+{"task_id": "HumanEval/10", "completion": "\n    for i in range(len(string), -1, -1):\n            if string[:i] == string[:i][::-1]:\n                return string + string[:-i][::-1]\n"}
+{"task_id": "HumanEval/11", "completion": "\n    pass\n"}
+{"task_id": "HumanEval/12", "completion": "\n    pass\n"}
+{"task_id": "HumanEval/13", "completion": "\ndef greatest_common_divisor(a: int, b: int) -> int:\n    while b:\n        a, b = b, a % b\n    return a\n"}
+{"task_id": "HumanEval/14", "completion": "\n    return [string[:i] for i in range(1, len(string) + 1)]\n"}
+{"task_id": "HumanEval/15", "completion": "\n    return ' '.join(str(i) for i in range(n + 1))\n"}
+{"task_id": "HumanEval/16", "completion": "\n    return len(set(string.lower()))\n"}
+{"task_id": "HumanEval/17", "completion": "\ndef parse_music(music_string: str) -> List[int]:\n    notes = music_string.split()\n    result = []\n    for note in notes:\n        if note == 'o':\n            result.append(4)\n        elif note == 'o|':\n            result.append(2)\n        elif note == '.|':\n            result.append(1)\n    return result\n"}
+{"task_id": "HumanEval/18", "completion": "\ndef how_many_times(string: str, substring: str) -> int:\n    count = 0\n    start = 0\n    while True:\n        start = string.find(substring, start)\n        if start == -1:\n            break\n        count += 1\n        start += 1\n    return count\n"}
+{"task_id": "HumanEval/19", "completion": "\n    numbers_list = numbers.split()\n    numeric_values = {'zero': 0, 'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9}\n    sorted_list = sorted(numbers_list, key=lambda x: numeric_values[x])\n    return ' '.join(sorted_list)\n"}

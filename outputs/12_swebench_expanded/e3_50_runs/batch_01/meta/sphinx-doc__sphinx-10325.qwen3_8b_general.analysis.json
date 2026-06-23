@@ -1,0 +1,17 @@
+{
+  "instance_id": "sphinx-doc__sphinx-10325",
+  "batch": "batch_01",
+  "model_tag": "qwen3_8b_general",
+  "run_exit": "1",
+  "log_path": "outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_logs/sphinx-doc__sphinx-10325.qwen3_8b_general.log",
+  "traj_path": "outputs/12_swebench_expanded/e3_50_runs/batch_01/raw_trajs/sphinx-doc__sphinx-10325.qwen3_8b_general.traj.json",
+  "patch_path": "outputs/12_swebench_expanded/e3_50_runs/batch_01/patches/sphinx-doc__sphinx-10325.qwen3_8b_general.patch",
+  "prediction_path": "outputs/12_swebench_expanded/e3_50_runs/batch_01/predictions/sphinx-doc__sphinx-10325.qwen3_8b_general.predictions.jsonl",
+  "has_patch": true,
+  "has_complete_marker": false,
+  "has_no_tool_warning": true,
+  "interrupted": true,
+  "general_outcome": "patch_produced_interrupted_no_submit",
+  "primary_failure_type": "no_complete_marker_or_manual_interrupt",
+  "patch_line_count": 13
+}

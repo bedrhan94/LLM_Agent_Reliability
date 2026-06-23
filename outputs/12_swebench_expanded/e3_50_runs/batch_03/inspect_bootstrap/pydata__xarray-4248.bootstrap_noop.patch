@@ -1,0 +1,8 @@
+diff --git a/xarray/core/formatting.py b/xarray/core/formatting.py
+--- a/xarray/core/formatting.py
++++ b/xarray/core/formatting.py
+@@ -1,3 +1,4 @@
++# SWE-bench inspect bootstrap no-op patch.
+ """
+ Formatting routines for __repr__.
+ """

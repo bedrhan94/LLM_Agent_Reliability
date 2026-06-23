@@ -1,0 +1,20 @@
+{
+  "batch": "batch_02",
+  "selected_count": 10,
+  "selected_instance_ids": [
+    "matplotlib__matplotlib-22711",
+    "psf__requests-3362",
+    "pydata__xarray-4094",
+    "pylint-dev__pylint-6506",
+    "pytest-dev__pytest-11148",
+    "scikit-learn__scikit-learn-10508",
+    "sphinx-doc__sphinx-10451",
+    "sympy__sympy-11870",
+    "django__django-11001",
+    "matplotlib__matplotlib-22835"
+  ],
+  "run_dir": "outputs/12_swebench_expanded/e3_50_runs/batch_02",
+  "report_dir": "outputs/12_swebench_expanded/e3_50_reports/batch_02",
+  "selected_ids_path": "outputs/12_swebench_expanded/e3_50_tables/batch_02_selected_instance_ids.txt",
+  "selected_table_path": "outputs/12_swebench_expanded/e3_50_tables/batch_02_selected_instances.csv"
+}

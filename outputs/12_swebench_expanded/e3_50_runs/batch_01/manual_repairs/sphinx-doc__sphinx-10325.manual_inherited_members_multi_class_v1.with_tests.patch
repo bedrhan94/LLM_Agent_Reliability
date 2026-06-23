@@ -1,0 +1,58 @@
+diff --git a/sphinx/ext/autodoc/__init__.py b/sphinx/ext/autodoc/__init__.py
+index 62631f7ff..db893d78c 100644
+--- a/sphinx/ext/autodoc/__init__.py
++++ b/sphinx/ext/autodoc/__init__.py
+@@ -109,12 +109,12 @@ def exclude_members_option(arg: Any) -> Union[object, Set[str]]:
+     return {x.strip() for x in arg.split(',') if x.strip()}
+ 
+ 
+-def inherited_members_option(arg: Any) -> Union[object, Set[str]]:
+-    """Used to convert the :members: option to auto directives."""
++def inherited_members_option(arg: Any) -> Set[str]:
++    """Used to convert the :inherited-members: option to auto directives."""
+     if arg in (None, True):
+-        return 'object'
++        return {'object'}
+     else:
+-        return arg
++        return {name.strip() for name in arg.split(',') if name.strip()}
+ 
+ 
+ def member_order_option(arg: Any) -> Optional[str]:
+@@ -682,7 +682,7 @@ class Documenter:
+         def is_filtered_inherited_member(name: str, obj: Any) -> bool:
+             if inspect.isclass(self.object):
+                 for cls in self.object.__mro__:
+-                    if cls.__name__ == self.options.inherited_members and cls != self.object:
++                    if (self.options.inherited_members and cls.__name__ in self.options.inherited_members and cls != self.object):
+                         # given member is a member of specified *super class*
+                         return True
+                     elif name in cls.__dict__:
+diff --git a/tests/test_ext_autodoc.py b/tests/test_ext_autodoc.py
+index 1f1c7e9e7..eee201e6b 100644
+--- a/tests/test_ext_autodoc.py
++++ b/tests/test_ext_autodoc.py
+@@ -12,7 +12,7 @@ import pytest
+ from docutils.statemachine import ViewList
+ 
+ from sphinx import addnodes
+-from sphinx.ext.autodoc import ALL, ModuleLevelDocumenter, Options
++from sphinx.ext.autodoc import ALL, ModuleLevelDocumenter, Options, inherited_members_option
+ from sphinx.ext.autodoc.directive import DocumenterBridge, process_documenter_options
+ from sphinx.testing.util import SphinxTestApp, Struct  # NOQA
+ from sphinx.util.docutils import LoggingReporter
+@@ -770,6 +770,14 @@ def test_autodoc_inherited_members(app):
+     ]
+ 
+ 
++def test_inherited_members_option_accepts_multiple_classes():
++    assert inherited_members_option(None) == {'object'}
++    assert inherited_members_option(True) == {'object'}
++    assert inherited_members_option('Base') == {'Base'}
++    assert inherited_members_option('Base, object') == {'Base', 'object'}
++    assert inherited_members_option('list, set, tuple') == {'list', 'set', 'tuple'}
++
++
+ @pytest.mark.sphinx('html', testroot='ext-autodoc')
+ def test_autodoc_inherited_members_Base(app):
+     options = {"members": None,

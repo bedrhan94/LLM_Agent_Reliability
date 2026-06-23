@@ -1,0 +1,17 @@
+{
+  "instance_id": "scikit-learn__scikit-learn-10297",
+  "batch": "batch_01",
+  "manual_repair": "manual_ridgeclassifiercv_store_cv_values_v1",
+  "resolved": true,
+  "repair_attempts": 1,
+  "run_id": "e3_batch01_sklearn10297_manual_ridgeclassifiercv_store_cv_values_v1",
+  "model_name": "e3_manual_repaired_sklearn_ridgeclassifiercv_store_cv_values_v1",
+  "copied_files": [
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/e3_manual_repaired_sklearn_ridgeclassifiercv_store_cv_values_v1.e3_batch01_sklearn10297_manual_ridgeclassifiercv_store_cv_values_v1.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/eval.sh",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/report.json",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/test_output.txt",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/run_instance.log",
+    "outputs/12_swebench_expanded/e3_50_reports/batch_01/scikit-learn__scikit-learn-10297/patch.diff"
+  ]
+}

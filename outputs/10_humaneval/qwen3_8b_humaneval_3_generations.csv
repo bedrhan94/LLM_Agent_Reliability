@@ -1,0 +1,44 @@
+task_id,model,elapsed_sec,error,raw_response,completion
+HumanEval/0,qwen3:8b,0.997,,"    for i in range(len(numbers)):
+        for j in range(i + 1, len(numbers)):
+            if abs(numbers[i] - numbers[j]) < threshold:
+                return True
+    return False","
+    for i in range(len(numbers)):
+        for j in range(i + 1, len(numbers)):
+            if abs(numbers[i] - numbers[j]) < threshold:
+                return True
+    return False
+"
+HumanEval/1,qwen3:8b,1.267,,"    result = []
+    current_group = []
+    depth = 0
+    for char in paren_string.replace(' ', ''):
+        if char == '(':
+            depth += 1
+            current_group.append(char)
+        elif char == ')':
+            depth -= 1
+            current_group.append(char)
+            if depth == 0:
+                result.append(''.join(current_group))
+                current_group = []
+    return result","
+    result = []
+    current_group = []
+    depth = 0
+    for char in paren_string.replace(' ', ''):
+        if char == '(':
+            depth += 1
+            current_group.append(char)
+        elif char == ')':
+            depth -= 1
+            current_group.append(char)
+            if depth == 0:
+                result.append(''.join(current_group))
+                current_group = []
+    return result
+"
+HumanEval/2,qwen3:8b,0.184,,    return number - int(number),"
+    return number - int(number)
+"

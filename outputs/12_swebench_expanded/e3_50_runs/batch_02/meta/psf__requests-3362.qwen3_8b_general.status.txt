@@ -1,0 +1,6 @@
+INSTANCE_ID=psf__requests-3362
+START_TIME=2026-05-12T09:28:05+03:00
+LOG_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_02/raw_logs/psf__requests-3362.qwen3_8b_general.log
+TRAJ_PATH=outputs/12_swebench_expanded/e3_50_runs/batch_02/raw_trajs/psf__requests-3362.qwen3_8b_general.traj.json
+Cleaning old minisweagent containers...
+Running mini-extra swebench-single...

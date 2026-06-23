@@ -1,0 +1,13 @@
+reliability_score_v1:
+  functional_correctness: 0.40
+  regression_safety: 0.20
+  security_hygiene: 0.15
+  patch_minimality: 0.15
+  reproducibility: 0.10
+
+patch_risk_index:
+  changed_files_weight: 0.25
+  changed_lines_weight: 0.25
+  test_file_touch_weight: 0.20
+  security_warning_weight: 0.20
+  complexity_delta_weight: 0.10

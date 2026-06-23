@@ -1,0 +1,3 @@
+a2_provenance_block,instances,resolved_verified,patch_file_available,eval_report_only,interpretation
+expanded30_e3_batches_01_03,30,30,30,0,Expanded E3 repair artifacts with patch files
+pilot20_manual_targeted_repairs,20,20,0,20,Pilot targeted/manual repairs with resolved evaluation evidence; repaired patch files not fully recoverable

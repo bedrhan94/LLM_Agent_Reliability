@@ -1,0 +1,8 @@
+case_id,model_or_setting,patch_type,completed,resolved,unresolved,empty_patch,error,interpretation
+mwaskom__seaborn-3407,ollama_chat/qwen3:8b,general_prompt,0,0,0,0,1,"General prompt initially failed structured tool-call behavior and then entered an empty-diff loop after locating axisgrid.py."
+mwaskom__seaborn-3407,manual_repaired_seaborn3407_pairplot_multiindex_v1,repair_v1,1,0,1,0,0,"Changing direct data selection to loc did not fix MultiIndex tuple handling."
+mwaskom__seaborn-3407,manual_repaired_seaborn3407_pairplot_multiindex_v2,repair_v2,1,0,1,0,0,"Helper-based column access improved some paths but failed when diagonal variables became numpy arrays."
+mwaskom__seaborn-3407,manual_repaired_seaborn3407_pairplot_multiindex_v3,repair_v3,1,0,1,0,0,"Flattening MultiIndex columns did not satisfy the hidden PairGrid expectation."
+mwaskom__seaborn-3407,manual_repaired_seaborn3407_pairplot_multiindex_v5,repair_v5,1,0,1,0,0,"Object array slice assignment still left hidden comparison behavior unresolved."
+mwaskom__seaborn-3407,manual_repaired_seaborn3407_pairplot_multiindex_v6,repair_v6,1,0,1,0,0,"Tuple values were preserved and local smoke passed, but diag_vars remained a numpy array, causing ambiguous truth-value comparison."
+mwaskom__seaborn-3407,manual_repaired_seaborn3407_pairplot_multiindex_v7,repair_v7,1,1,0,0,0,"PairGrid now keeps diag_vars as a Python list, preserving MultiIndex tuple column labels and satisfying the hidden test."

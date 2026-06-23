@@ -1,0 +1,2 @@
+benchmark,split,model,task_count,passed_count,failed_count,pass_at_1,avg_elapsed_sec
+MBPP-3,test,qwen3:8b,3,3,0,1.0,2.2033333333333336

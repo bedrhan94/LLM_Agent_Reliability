@@ -1,0 +1,38 @@
+diff --git a/seaborn/axisgrid.py b/seaborn/axisgrid.py
+index 75349099..0c66f828 100644
+--- a/seaborn/axisgrid.py
++++ b/seaborn/axisgrid.py
+@@ -1357,6 +1357,12 @@ class PairGrid(Grid):
+             utils.despine(fig=fig)
+         self.tight_layout(pad=layout_pad)
+ 
++    def _get_column(self, key):
++        """Return a single data column, preserving tuple keys for MultiIndex."""
++        if isinstance(self.data.columns, pd.MultiIndex) and key in self.data.columns:
++            return self.data.loc[:, [key]].iloc[:, 0]
++        return self.data[key]
++
+     def map(self, func, **kwargs):
+         """Plot with the same function in every subplot.
+ 
+@@ -1487,9 +1493,9 @@ class PairGrid(Grid):
+             else:
+                 plt.sca(ax)
+ 
+-            vector = self.data[var]
++            vector = self._get_column(var)
+             if self._hue_var is not None:
+-                hue = self.data[self._hue_var]
++                hue = self._get_column(self._hue_var)
+             else:
+                 hue = None
+ 
+@@ -1516,7 +1522,7 @@ class PairGrid(Grid):
+         fixed_color = kwargs.pop("color", None)
+ 
+         for var, ax in zip(self.diag_vars, self.diag_axes):
+-            hue_grouped = self.data[var].groupby(self.hue_vals)
++            hue_grouped = self._get_column(var).groupby(self.hue_vals)
+ 
+             plot_kwargs = kwargs.copy()
+             if str(func.__module__).startswith("seaborn"):

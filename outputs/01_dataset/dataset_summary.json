@@ -1,0 +1,45 @@
+{
+  "swebench_lite": {
+    "hf_name": "SWE-bench/SWE-bench_Lite",
+    "split": "test",
+    "num_instances": 300,
+    "columns": [
+      "repo",
+      "instance_id",
+      "base_commit",
+      "patch",
+      "test_patch",
+      "problem_statement",
+      "hints_text",
+      "created_at",
+      "version",
+      "FAIL_TO_PASS",
+      "PASS_TO_PASS",
+      "environment_setup_commit"
+    ],
+    "first_instance_id": "astropy__astropy-12907",
+    "saved_to": "/home/user/llm_agent_reliability/data/processed/swebench_lite.jsonl"
+  },
+  "swebench_verified": {
+    "hf_name": "SWE-bench/SWE-bench_Verified",
+    "split": "test",
+    "num_instances": 500,
+    "columns": [
+      "repo",
+      "instance_id",
+      "base_commit",
+      "patch",
+      "test_patch",
+      "problem_statement",
+      "hints_text",
+      "created_at",
+      "version",
+      "FAIL_TO_PASS",
+      "PASS_TO_PASS",
+      "environment_setup_commit",
+      "difficulty"
+    ],
+    "first_instance_id": "astropy__astropy-12907",
+    "saved_to": "/home/user/llm_agent_reliability/data/processed/swebench_verified.jsonl"
+  }
+}
